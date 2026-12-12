@@ -1,0 +1,3949 @@
+{
+  "pg-1342": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL66554W",
+    "edition": "https://openlibrary.org/books/OL47044678M",
+    "title": "Pride and Prejudice",
+    "authors": [
+      "Jane Austen"
+    ],
+    "coverId": 14348537,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14348537-L.jpg?default=false",
+    "sha256": "fefb6f1a38036a245158001925a83bfac814b16a2312486d83aa435516d9010f",
+    "retrievedAt": "2026-11-28T10:01:11.864Z"
+  },
+  "pg-11": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL138052W",
+    "edition": "https://openlibrary.org/books/OL31754751M",
+    "title": "Alice's Adventures in Wonderland",
+    "authors": [
+      "Lewis Carroll"
+    ],
+    "coverId": 10527843,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10527843-L.jpg?default=false",
+    "sha256": "ed935dfacdbf60204559c17bade06b4fddfb0b3358f8d5bb35f293460d99f3dd",
+    "retrievedAt": "2026-11-28T10:01:15.312Z"
+  },
+  "pg-84": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL450063W",
+    "edition": "https://openlibrary.org/books/OL35649409M",
+    "title": "Frankenstein; or, The Modern Prometheus",
+    "authors": [
+      "Mary Shelley"
+    ],
+    "coverId": 12356249,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12356249-L.jpg?default=false",
+    "sha256": "378650c1ebe5fce4edbc26de717d08c354d655500208db777c4b2d37dfef3ccb",
+    "retrievedAt": "2026-11-28T10:01:18.320Z"
+  },
+  "pg-2701": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL102749W",
+    "edition": "https://openlibrary.org/books/OL31857229M",
+    "title": "Moby Dick",
+    "authors": [
+      "Herman Melville"
+    ],
+    "coverId": 10544254,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10544254-L.jpg?default=false",
+    "sha256": "3ffe2b0ca138df75b4eea7636181e42854a27182780568c15aa7183a35686ce8",
+    "retrievedAt": "2026-11-28T10:01:23.518Z"
+  },
+  "pg-98": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8193465W",
+    "edition": null,
+    "title": "A Tale of Two Cities",
+    "authors": [
+      "Charles Dickens"
+    ],
+    "coverId": 13301713,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13301713-L.jpg?default=false",
+    "sha256": "379135ce9d6bc29b3c9c5a8caaa6e0be25ce6c4de6ef8082f3710d2aefb0f403",
+    "retrievedAt": "2026-11-28T10:01:26.755Z"
+  },
+  "pg-2600": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL267171W",
+    "edition": null,
+    "title": "War and Peace",
+    "authors": [
+      "Leo Tolstoy"
+    ],
+    "coverId": 12621906,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12621906-L.jpg?default=false",
+    "sha256": "eea6c3084374f4fd6f6dac04b96c5eb56d243d6e79c63363204d5bea4507260e",
+    "retrievedAt": "2026-11-28T10:01:29.783Z"
+  },
+  "pg-345": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL85892W",
+    "edition": "https://openlibrary.org/books/OL35373336M",
+    "title": "Dracula",
+    "authors": [
+      "Bram Stoker"
+    ],
+    "coverId": 12216503,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12216503-L.jpg?default=false",
+    "sha256": "c363e566dfd59b77494625e2e08d6575b33030839b1539e6240571aa29056ee4",
+    "retrievedAt": "2026-11-28T10:01:32.410Z"
+  },
+  "pg-174": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8193416W",
+    "edition": null,
+    "title": "The Picture of Dorian Gray",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 14314858,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14314858-L.jpg?default=false",
+    "sha256": "c2ae22115b78cfd4bb5eae214a39550eb0c2c1f58c6149e47e620a904715d9c9",
+    "retrievedAt": "2026-11-28T10:01:35.274Z"
+  },
+  "pg-120": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24034W",
+    "edition": "https://openlibrary.org/books/OL40812029M",
+    "title": "Treasure Island",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 13859660,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13859660-L.jpg?default=false",
+    "sha256": "7b81a60deefde37752582d7985b20c2ffffdbc37f79270607332e21a3e8d5a8a",
+    "retrievedAt": "2026-11-28T10:01:38.472Z"
+  },
+  "pg-76": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL53908W",
+    "edition": "https://openlibrary.org/books/OL7062714M",
+    "title": "Adventures of Huckleberry Finn",
+    "authors": [
+      "Mark Twain"
+    ],
+    "coverId": 8157718,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8157718-L.jpg?default=false",
+    "sha256": "ebceb311372ec881eba5b7671d92e832c79c19e84b9360be0e88395b885452c7",
+    "retrievedAt": "2026-11-28T10:01:41.371Z"
+  },
+  "pg-74": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL27733567W",
+    "edition": "https://openlibrary.org/books/OL37856854M",
+    "title": "The Adventures of Tom Sawyer, complete",
+    "authors": [
+      "Mark Twain"
+    ],
+    "coverId": 12732870,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12732870-L.jpg?default=false",
+    "sha256": "127a188ad64ee6b20810221daefc8658e3698f124353cf3b3444d137352dbf9d",
+    "retrievedAt": "2026-11-28T10:01:44.133Z"
+  },
+  "pg-768": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL21177W",
+    "edition": "https://openlibrary.org/books/OL38586477M",
+    "title": "Wuthering Heights",
+    "authors": [
+      "Emily Brontë"
+    ],
+    "coverId": 12818862,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12818862-L.jpg?default=false",
+    "sha256": "29a2d88186cef6aa231db85fd9d58ebd91c177b7b16f7f7bb4678d7a5c75e201",
+    "retrievedAt": "2026-11-28T10:01:46.612Z"
+  },
+  "pg-1260": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL9167525W",
+    "edition": "https://openlibrary.org/books/OL9525721M",
+    "title": "Jane Eyre: An Autobiography",
+    "authors": [
+      "Charlotte Brontë"
+    ],
+    "coverId": 1737356,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1737356-L.jpg?default=false",
+    "sha256": "ef7b9b4e4da7271d13a965473748678518f450020743e53c5be6fd2675d3eb6f",
+    "retrievedAt": "2026-11-28T10:01:49.490Z"
+  },
+  "pg-158": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL66513W",
+    "edition": "https://openlibrary.org/books/OL13573615M",
+    "title": "Emma",
+    "authors": [
+      "Jane Austen"
+    ],
+    "coverId": 9278312,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9278312-L.jpg?default=false",
+    "sha256": "94e29c62940b0cf45f1fcdf40d098d990ce4001761641efd0733cd75bb9eb94a",
+    "retrievedAt": "2026-11-28T10:01:52.395Z"
+  },
+  "pg-161": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL66562W",
+    "edition": "https://openlibrary.org/books/OL14041582M",
+    "title": "Sense and Sensibility",
+    "authors": [
+      "Jane Austen"
+    ],
+    "coverId": 9278292,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9278292-L.jpg?default=false",
+    "sha256": "249b83e2c0ae444aefa476466935c65a63798d066176ce485b45d54bb353b598",
+    "retrievedAt": "2026-11-28T10:01:55.335Z"
+  },
+  "pg-105": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL66544W",
+    "edition": null,
+    "title": "Persuasion",
+    "authors": [
+      "Jane Austen"
+    ],
+    "coverId": 12824691,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12824691-L.jpg?default=false",
+    "sha256": "a9b0f1f3327a091232734922d94ec7b93ef3b8b622251a4b701777f4c6feba43",
+    "retrievedAt": "2026-11-28T10:01:57.967Z"
+  },
+  "pg-1259": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL36462W",
+    "edition": "https://openlibrary.org/books/OL51733435M",
+    "title": "Twenty Years After",
+    "authors": [
+      "Alexandre Dumas"
+    ],
+    "coverId": 14634038,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14634038-L.jpg?default=false",
+    "sha256": "e8d8c8f1ed978f2a59b92638cb04178f338bdbbf99f2be3fb08150bb30aad3b6",
+    "retrievedAt": "2026-11-28T11:10:11.002Z"
+  },
+  "pg-1400": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8721462W",
+    "edition": "https://openlibrary.org/books/OL45791004M",
+    "title": "Great Expectations",
+    "authors": [
+      "Charles Dickens"
+    ],
+    "coverId": 13322313,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13322313-L.jpg?default=false",
+    "sha256": "093d628c5630d2fa263a2d717f72f20862b2f67b705b416213cab5cc5be96f8b",
+    "retrievedAt": "2026-11-28T10:02:04.733Z"
+  },
+  "pg-46": {
+    "provider": "Standard Ebooks",
+    "source": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol",
+    "title": "A Christmas Carol",
+    "authors": [
+      "Charles Dickens"
+    ],
+    "relation": "Bìa ấn bản tiểu thuyết A Christmas Carol của Standard Ebooks; bản văn đọc theo Project Gutenberg.",
+    "imageUrl": "https://raw.githubusercontent.com/standardebooks/charles-dickens_a-christmas-carol/master/images/cover.jpg",
+    "sha256": "8a34e53dd42d8cb329f86c20e67928ebd67f23addd61675a287accf7240201fe",
+    "retrievedAt": "2026-11-28T11:37:12.602Z"
+  },
+  "pg-1184": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL43161739W",
+    "edition": "https://openlibrary.org/books/OL58783727M",
+    "title": "The Count of Monte Cristo",
+    "authors": [
+      "Alexandre Dumas"
+    ],
+    "coverId": 14937760,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14937760-L.jpg?default=false",
+    "sha256": "aeeb3f6ac580b8af8f8a0eda47020aa14b2da5af0c3238ebb5a3a4900834c4e3",
+    "retrievedAt": "2026-11-28T10:02:10.297Z"
+  },
+  "pg-72": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418128W",
+    "edition": "https://openlibrary.org/books/OL7524615M",
+    "title": "Thuvia, Maid of Mars",
+    "authors": [
+      "Edgar Rice Burroughs",
+      "Craig Trahan",
+      "Eric King",
+      "J. Allen St. John"
+    ],
+    "coverId": 284442,
+    "imageUrl": "https://covers.openlibrary.org/b/id/284442-L.jpg?default=false",
+    "sha256": "39a3979eb503f8229c22ade91ab1794bde6aef0ad9459154f8b6667f5f57023c",
+    "retrievedAt": "2026-11-28T10:02:13.349Z"
+  },
+  "pg-178": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL276325W",
+    "edition": "https://openlibrary.org/books/OL11876493M",
+    "title": "Confidence",
+    "authors": [
+      "Henry James"
+    ],
+    "coverId": 2838122,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2838122-L.jpg?default=false",
+    "sha256": "d06ff79e7010e2c25168086db10c7cc06dc45099961fd4ad434a2c4d2e79fe87",
+    "retrievedAt": "2026-11-28T10:02:16.362Z"
+  },
+  "pg-224": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL44987W",
+    "edition": "https://openlibrary.org/books/OL10393205M",
+    "title": "A Pair of Blue Eyes",
+    "authors": [
+      "Thomas Hardy"
+    ],
+    "coverId": 8246234,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8246234-L.jpg?default=false",
+    "sha256": "0d3d07aeb41ce7bf70a65f2ba32babbcd4b8271a5d27fba3f6cd375bc801d0e3",
+    "retrievedAt": "2026-11-28T10:02:19.559Z"
+  },
+  "pg-297": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL54891W",
+    "edition": "https://openlibrary.org/books/OL11685825M",
+    "title": "The Flirt",
+    "authors": [
+      "Booth Tarkington"
+    ],
+    "coverId": 2761806,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2761806-L.jpg?default=false",
+    "sha256": "b97eb54fd04e20a003f92d3e7b9581c72a8fd6718403b80fa1c6c5f56a5787c1",
+    "retrievedAt": "2026-11-28T10:02:22.073Z"
+  },
+  "pg-322": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL37787401W",
+    "edition": "https://openlibrary.org/books/OL50987807M",
+    "title": "St. Ives. Being the Adventures of a French Prisoner in England.",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 14893748,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14893748-L.jpg?default=false",
+    "sha256": "ae9de85e8e5ed744c28004703ae99361ac03bbd032dd7c5d0708bbef1a5056e7",
+    "retrievedAt": "2026-11-28T10:02:23.996Z"
+  },
+  "pg-327": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL247062W",
+    "edition": "https://openlibrary.org/books/OL11652221M",
+    "title": "The Princess Aline",
+    "authors": [
+      "Richard Harding Davis",
+      "C. D. Gibson"
+    ],
+    "coverId": 2751363,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2751363-L.jpg?default=false",
+    "sha256": "905e8ad5bfc3fdc17e019667d06cfd36e2a16a25750e044d760f994a46cdf00f",
+    "retrievedAt": "2026-11-28T10:02:27.096Z"
+  },
+  "pg-358": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL247067W",
+    "edition": "https://openlibrary.org/books/OL11838560M",
+    "title": "The Scarlet Car",
+    "authors": [
+      "Richard Harding Davis"
+    ],
+    "coverId": 2730595,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2730595-L.jpg?default=false",
+    "sha256": "5af1c0cfcf9a050524dd31f3cbffbe0d416d7a93d7761b3f1d3aff8d12c05a6d",
+    "retrievedAt": "2026-11-28T10:02:29.845Z"
+  },
+  "pg-361": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2775801W",
+    "edition": "https://openlibrary.org/books/OL6564457M",
+    "title": "Miss Billy Married",
+    "authors": [
+      "Eleanor Hodgman Porter"
+    ],
+    "coverId": 5828903,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5828903-L.jpg?default=false",
+    "sha256": "ff4970c8d7d7b9f49cf37acbbe40f3fa8304d44b4ba890237452ec49262d4acb",
+    "retrievedAt": "2026-11-28T10:02:32.337Z"
+  },
+  "pg-362": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2775802W",
+    "edition": "https://openlibrary.org/books/OL11876497M",
+    "title": "Miss Billy's Decision",
+    "authors": [
+      "Eleanor Hodgman Porter"
+    ],
+    "coverId": 2838126,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2838126-L.jpg?default=false",
+    "sha256": "de39d6e60f39ec591bfef86b33bb56def80dfd65e589935c7571d9391b57e567",
+    "retrievedAt": "2026-11-28T10:02:35.125Z"
+  },
+  "pg-372": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24149W",
+    "edition": "https://openlibrary.org/books/OL23412614M",
+    "title": "Prince Otto",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 8235351,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8235351-L.jpg?default=false",
+    "sha256": "bd2fc7a808d6c466a5c358e0e76ad873bb919baf204dab93f3047106e080afb1",
+    "retrievedAt": "2026-11-28T10:57:51.341Z"
+  },
+  "pg-393": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL5289607W",
+    "edition": "https://openlibrary.org/books/OL8402571M",
+    "title": "The Blue Lagoon",
+    "authors": [
+      "H. De Vere Stacpoole",
+      "Leonzio Russo"
+    ],
+    "coverId": 1747387,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1747387-L.jpg?default=false",
+    "sha256": "2135bfe19d5005d360e3b5aa175de0cd4197d471712e17d3b928095de1a36ff5",
+    "retrievedAt": "2026-11-28T10:02:43.063Z"
+  },
+  "pg-403": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL247075W",
+    "edition": "https://openlibrary.org/books/OL11880661M",
+    "title": "Soldiers of Fortune",
+    "authors": [
+      "Richard Harding Davis"
+    ],
+    "coverId": 2842313,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2842313-L.jpg?default=false",
+    "sha256": "2465c4d20f103cc6b79ed376865aafc11304df69e33dfa0861d62c1407efec83",
+    "retrievedAt": "2026-11-28T10:02:45.961Z"
+  },
+  "pg-428": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL464281W",
+    "edition": "https://openlibrary.org/books/OL11823953M",
+    "title": "Frivolous Cupid",
+    "authors": [
+      "Anthony Hope"
+    ],
+    "coverId": 2808354,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2808354-L.jpg?default=false",
+    "sha256": "6685cd331f9b897c4953651e66682cf214f56412b8fff8cce72dca5957085261",
+    "retrievedAt": "2026-11-28T10:02:48.709Z"
+  },
+  "pg-431": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL29327W",
+    "edition": "https://openlibrary.org/books/OL7239612M",
+    "title": "The Fortune Hunter",
+    "authors": [
+      "David Graham Phillips"
+    ],
+    "coverId": 5557253,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5557253-L.jpg?default=false",
+    "sha256": "c09f3f2e3c5f6369ef36ff773bcb598df31c0185b21a9ecb31ddb9339d5385f6",
+    "retrievedAt": "2026-11-28T10:02:51.462Z"
+  },
+  "pg-461": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL13090694W",
+    "edition": "https://openlibrary.org/books/OL20432975M",
+    "title": "The Quest of the Golden Girl: A Romance",
+    "authors": [
+      "Richard Le Gallienne"
+    ],
+    "coverId": 9801964,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9801964-L.jpg?default=false",
+    "sha256": "1ee19429b86909a2f8e277e7cd7378902b51080c954297318cb0660ac42fb6b5",
+    "retrievedAt": "2026-11-28T10:02:54.171Z"
+  },
+  "pg-468": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1132652W",
+    "edition": "https://openlibrary.org/books/OL20492114M",
+    "title": "Manon Lescaut",
+    "authors": [
+      "Abbé Prévost"
+    ],
+    "coverId": 8236918,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8236918-L.jpg?default=false",
+    "sha256": "9096b1b3fc7bce4e4dbfe913e8bfa87af0c4429e0715f3c3deedf00c02c5f22d",
+    "retrievedAt": "2026-11-28T10:02:56.935Z"
+  },
+  "pg-469": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL230291W",
+    "edition": "https://openlibrary.org/books/OL9518281M",
+    "title": "The Duchesse of Langeais",
+    "authors": [
+      "Honoré de Balzac"
+    ],
+    "coverId": 1844368,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1844368-L.jpg?default=false",
+    "sha256": "cc2e558a0d358b201c5e964b54a87483fe35f5848e29b47780a6ac9653316a18",
+    "retrievedAt": "2026-11-28T10:02:59.709Z"
+  },
+  "pg-481": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL19783505W",
+    "edition": "https://openlibrary.org/books/OL26995377M",
+    "title": "In the Bishop's Carriage",
+    "authors": [
+      "Miriam Michelson"
+    ],
+    "coverId": 8589889,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8589889-L.jpg?default=false",
+    "sha256": "1eb50a3a032bf8fc0a693ddcbcb10d99a1970ebbe5ac4d1499754bfb0630454e",
+    "retrievedAt": "2026-11-28T10:03:02.482Z"
+  },
+  "pg-491": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1797254W",
+    "edition": "https://openlibrary.org/books/OL14039489M",
+    "title": "Rezánov",
+    "authors": [
+      "Gertrude Atherton"
+    ],
+    "coverId": 5789589,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5789589-L.jpg?default=false",
+    "sha256": "9db8ea819bb2f39d9aeefd867716123fca97836f558e615ec516c40f6d47cf3a",
+    "retrievedAt": "2026-11-28T10:03:05.232Z"
+  },
+  "pg-524": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL52258W",
+    "edition": "https://openlibrary.org/books/OL23278119M",
+    "title": "Ann Veronica",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "coverId": 8242750,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8242750-L.jpg?default=false",
+    "sha256": "b03d1d92bf3af4a2d67d96745377bdecdfa16275fafb68c132f0445f71660059",
+    "retrievedAt": "2026-11-28T10:57:52.736Z"
+  },
+  "pg-209": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL276386W",
+    "edition": "https://openlibrary.org/books/OL9492220M",
+    "title": "The Turn of the Screw",
+    "authors": [
+      "Henry James"
+    ],
+    "coverId": 181493,
+    "imageUrl": "https://covers.openlibrary.org/b/id/181493-L.jpg?default=false",
+    "sha256": "d5c3021fffed244d0f4ff1480385d298b1c09819b2dad8d5ae3252abf204fd65",
+    "retrievedAt": "2026-11-28T10:03:12.488Z"
+  },
+  "pg-43": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24156W",
+    "edition": "https://openlibrary.org/books/OL3682767M",
+    "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 295773,
+    "imageUrl": "https://covers.openlibrary.org/b/id/295773-L.jpg?default=false",
+    "sha256": "77343abfd4f1bb2f2f43949273d13cdb319004e04f767d14611570b0cf9233a7",
+    "retrievedAt": "2026-11-28T10:03:15.191Z"
+  },
+  "pg-2852": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262454W",
+    "edition": null,
+    "title": "The Hound of the Baskervilles",
+    "authors": [
+      "Arthur Conan Doyle"
+    ],
+    "coverId": 8063264,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8063264-L.jpg?default=false",
+    "sha256": "8f7b617f29aafa13e6bea35b0df53feebeaa3a68ce34f41ef3dc8d15455458d4",
+    "retrievedAt": "2026-11-28T10:03:18.002Z"
+  },
+  "pg-244": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262496W",
+    "edition": "https://openlibrary.org/books/OL47068254M",
+    "title": "A Study in Scarlet",
+    "authors": [
+      "Arthur Conan Doyle"
+    ],
+    "coverId": 13405534,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13405534-L.jpg?default=false",
+    "sha256": "2f649438c4303500f73c9de2d82409ef4a603dc7d7e3254ec3c2312812054535",
+    "retrievedAt": "2026-11-28T10:03:20.829Z"
+  },
+  "pg-2147": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL273540W",
+    "title": "The Works of Edgar Allan Poe in Five Volumes - Volume One (Balloon-Hoax / Four Beasts in One / Gold-Bug / Ms. Found in a Bottle / Murders in the Rue Morgue / Mystery of Marie Roget / Oval Portrait / Unparalleled Adventure of One Hans Pfaall)",
+    "authors": [
+      "Edgar Allan Poe"
+    ],
+    "coverId": 11657982,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/11657982-L.jpg?default=false",
+    "sha256": "a9b65a241ca02c475ddfb22b60bb255c8d4ea58cc8ba9caa539726b8eee23253",
+    "retrievedAt": "2026-11-28T11:10:13.777Z"
+  },
+  "pg-108": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262477W",
+    "edition": "https://openlibrary.org/books/OL7173235M",
+    "title": "The Return of Sherlock Holmes",
+    "authors": [
+      "Arthur Conan Doyle"
+    ],
+    "coverId": 9246467,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9246467-L.jpg?default=false",
+    "sha256": "96c9c434cfc3fa7ad3427d74a45ea573880a804ee30cf8e4b2042b3598d4438c",
+    "retrievedAt": "2026-11-28T10:03:27.811Z"
+  },
+  "pg-93": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL54147W",
+    "edition": "https://openlibrary.org/books/OL27465153M",
+    "title": "Tom Sawyer, Detective",
+    "authors": [
+      "Mark Twain"
+    ],
+    "coverId": 8923621,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8923621-L.jpg?default=false",
+    "sha256": "562a233b877031b0250b04e538ffa7cca80028e5719dbc1aeaef20217c448209",
+    "retrievedAt": "2026-11-28T10:03:30.635Z"
+  },
+  "pg-155": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL176092W",
+    "edition": "https://openlibrary.org/books/OL11424127M",
+    "title": "The Moonstone",
+    "authors": [
+      "Wilkie Collins"
+    ],
+    "coverId": 8237041,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8237041-L.jpg?default=false",
+    "sha256": "e00868102c0445455892685c4f580b800da1c132638c578d5d31f52b54695da4",
+    "retrievedAt": "2026-11-28T10:03:33.467Z"
+  },
+  "pg-170": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL176025W",
+    "edition": "https://openlibrary.org/books/OL11975311M",
+    "title": "The Haunted Hotel",
+    "authors": [
+      "Wilkie Collins"
+    ],
+    "coverId": 2890291,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2890291-L.jpg?default=false",
+    "sha256": "7b3732cc3cee4d4920366f712ad7494c1e3f931d65c3592c77268bba55bc6dc2",
+    "retrievedAt": "2026-11-28T10:03:38.430Z"
+  },
+  "pg-175": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24380174W",
+    "edition": "https://openlibrary.org/books/OL32285925M",
+    "title": "The Phantom of the Opera",
+    "authors": [
+      "Gaston Leroux"
+    ],
+    "coverId": 10912611,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10912611-L.jpg?default=false",
+    "sha256": "4ed30c098869f4a0479a6b1e585e0cb08ef76ca95895e0c11e0936931db9d2e9",
+    "retrievedAt": "2026-11-28T10:03:42.213Z"
+  },
+  "pg-204": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL76341W",
+    "title": "The Innocence of Father Brown (Father Brown Mystery)",
+    "authors": [
+      "G. K. (Gilbert Keith) Chesterton"
+    ],
+    "coverId": 94081,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/94081-L.jpg?default=false",
+    "sha256": "e0f61cf5dedf5a5f5927d7fd0b7d45fd0353a3028074224cf2b7d9c93584acb0",
+    "retrievedAt": "2026-11-28T11:10:26.706Z"
+  },
+  "pg-223": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL76483W",
+    "edition": "https://openlibrary.org/books/OL10854016M",
+    "title": "The Wisdom of Father Brown",
+    "authors": [
+      "Gilbert Keith Chesterton"
+    ],
+    "coverId": 2598178,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2598178-L.jpg?default=false",
+    "sha256": "9d9f6282df57e144f0b186fa685ff4607d5795236f99e0aef334b0df75f66c24",
+    "retrievedAt": "2026-11-28T10:03:49.122Z"
+  },
+  "pg-305": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1064333W",
+    "edition": "https://openlibrary.org/books/OL23291465M",
+    "title": "The count's millions",
+    "authors": [
+      "Émile Gaboriau"
+    ],
+    "coverId": 5734584,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5734584-L.jpg?default=false",
+    "sha256": "d9678cb2004d2f063b6dc4bfee91620e4977fcea04b3f8517f3db327f3edb619",
+    "retrievedAt": "2026-11-28T10:03:51.817Z"
+  },
+  "pg-331": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418238W",
+    "edition": "https://openlibrary.org/books/OL6412513M",
+    "title": "The Mucker",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 5818820,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5818820-L.jpg?default=false",
+    "sha256": "c2cbd0875c2189268c98a6f223b5ac54a6594309bf3bd017431f53ec0a96e0ec",
+    "retrievedAt": "2026-11-28T10:03:54.508Z"
+  },
+  "pg-355": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262564W",
+    "edition": "https://openlibrary.org/books/OL7148509M",
+    "title": "The Parasite",
+    "authors": [
+      "Arthur Conan Doyle"
+    ],
+    "coverId": 9988015,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9988015-L.jpg?default=false",
+    "sha256": "16ad12df143f5e9cff012c56a67e8a7e5ec6d5a704295c8e21aeb89eb1cde30b",
+    "retrievedAt": "2026-11-28T10:03:59.849Z"
+  },
+  "pg-363": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418230W",
+    "edition": "https://openlibrary.org/books/OL11678308M",
+    "title": "The Oakdale Affair",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 2754260,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2754260-L.jpg?default=false",
+    "sha256": "253428e37b360c3d5393df93efa8703382623a3b6041b067c4b553232faf8811",
+    "retrievedAt": "2026-11-28T10:04:02.550Z"
+  },
+  "pg-389": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3388961W",
+    "edition": "https://openlibrary.org/books/OL8651720M",
+    "title": "The Great God Pan",
+    "authors": [
+      "Arthur Machen"
+    ],
+    "coverId": 921610,
+    "imageUrl": "https://covers.openlibrary.org/b/id/921610-L.jpg?default=false",
+    "sha256": "100525a11020c03da3280d0c2e76bd6ccc4260169f4b54453bc1907c5cde80d1",
+    "retrievedAt": "2026-11-28T10:04:05.457Z"
+  },
+  "pg-446": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL16734835W",
+    "edition": "https://openlibrary.org/books/OL24243751M",
+    "title": "A book of remarkable criminals",
+    "authors": [
+      "Henry Brodribb Irving"
+    ],
+    "coverId": 6488408,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6488408-L.jpg?default=false",
+    "sha256": "41564a0f52bc4d24ea901ac35399706ed535c75e07c0fa766d6fe2273c76118b",
+    "retrievedAt": "2026-11-28T10:04:09.425Z"
+  },
+  "pg-509": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2895510W",
+    "edition": "https://openlibrary.org/books/OL11877244M",
+    "title": "The Purcell Papers Volume 1",
+    "authors": [
+      "Sheridan Le Fanu"
+    ],
+    "coverId": 2838879,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2838879-L.jpg?default=false",
+    "sha256": "6f1a7a352700a2cdcf962801fb1be2d68fe441ed41e02542a0af993fef4b9d84",
+    "retrievedAt": "2026-11-28T10:04:12.361Z"
+  },
+  "pg-510": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2895511W",
+    "edition": "https://openlibrary.org/books/OL11877378M",
+    "title": "The Purcell Papers Volume 2",
+    "authors": [
+      "Sheridan Le Fanu",
+      "Joseph Perceval le Fanu"
+    ],
+    "coverId": 2839014,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2839014-L.jpg?default=false",
+    "sha256": "0f6756c51852e174efe6f83c32dde1979feb813c3f2d9fdf4db067a0f7a8c579",
+    "retrievedAt": "2026-11-28T10:04:15.254Z"
+  },
+  "pg-55": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL18417W",
+    "edition": "https://openlibrary.org/books/OL8155451M",
+    "title": "The Wonderful Wizard of Oz",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 552443,
+    "imageUrl": "https://covers.openlibrary.org/b/id/552443-L.jpg?default=false",
+    "sha256": "b46385a325658872d1b54d453fda3357f4da46c48fbc4382179dc7ad29550f5e",
+    "retrievedAt": "2026-11-28T10:58:00.244Z"
+  },
+  "pg-16": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL21508538W",
+    "edition": "https://openlibrary.org/books/OL30008317M",
+    "title": "Peter and Wendy",
+    "authors": [
+      "J. M. Barrie"
+    ],
+    "coverId": 13173773,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13173773-L.jpg?default=false",
+    "sha256": "5ca411778568a85994ae597a25f1af7051798a48f220a515202987220029077b",
+    "retrievedAt": "2026-11-28T10:58:04.032Z"
+  },
+  "pg-215": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14942956W",
+    "edition": "https://openlibrary.org/books/OL35698302M",
+    "title": "The Call of the Wild",
+    "authors": [
+      "Jack London"
+    ],
+    "coverId": 12393037,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12393037-L.jpg?default=false",
+    "sha256": "4701646ac6c974db73f023277d14b9c3fcba879c77c833ed356974a2f45ed642",
+    "retrievedAt": "2026-11-28T10:04:25.214Z"
+  },
+  "pg-236": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL19870W",
+    "edition": "https://openlibrary.org/books/OL12951812M",
+    "title": "The Jungle Book",
+    "authors": [
+      "Rudyard Kipling"
+    ],
+    "coverId": 3344204,
+    "imageUrl": "https://covers.openlibrary.org/b/id/3344204-L.jpg?default=false",
+    "sha256": "8c0ecd35323998c9d9bfc5f81477b1bf0991268fdcee70944bd8365191157001",
+    "retrievedAt": "2026-11-28T10:04:28.639Z"
+  },
+  "pg-521": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24715453W",
+    "edition": "https://openlibrary.org/books/OL32808620M",
+    "title": "The Life And Adventures Of Robinson Crusoe",
+    "authors": [
+      "Daniel Defoe"
+    ],
+    "coverId": 11440960,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11440960-L.jpg?default=false",
+    "sha256": "d74a83ee29f9daf9a1b18fa38392f4b3b8dfa76525589c9033fb3f6bb369297f",
+    "retrievedAt": "2026-11-28T10:04:32.020Z"
+  },
+  "pg-103": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24776232W",
+    "edition": "https://openlibrary.org/books/OL32902621M",
+    "title": "Around the World in Eighty Days",
+    "authors": [
+      "Jules Verne",
+      "George Makepeace Towle"
+    ],
+    "coverId": 11531296,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11531296-L.jpg?default=false",
+    "sha256": "14c1e7ddca5506cda86ce485afa37c987a45fb4de25070a6499488bac91d7225",
+    "retrievedAt": "2026-11-28T10:04:35.827Z"
+  },
+  "pg-60": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1253285W",
+    "edition": "https://openlibrary.org/books/OL3318204M",
+    "title": "The Scarlet Pimpernel",
+    "authors": [
+      "Emma Orczy"
+    ],
+    "coverId": 479102,
+    "imageUrl": "https://covers.openlibrary.org/b/id/479102-L.jpg?default=false",
+    "sha256": "2d4f68714895da2c65420d8d5588e72d128c0523b75187cf4ad71121aafa1616",
+    "retrievedAt": "2026-11-28T10:58:05.289Z"
+  },
+  "pg-62": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418187W",
+    "edition": "https://openlibrary.org/books/OL9506915M",
+    "title": "A Princess of Mars",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 207226,
+    "imageUrl": "https://covers.openlibrary.org/b/id/207226-L.jpg?default=false",
+    "sha256": "575c608b99d689f71581ce60c54cd3216042b3f71458f8d36cc17257f8afd86f",
+    "retrievedAt": "2026-11-28T10:04:42.357Z"
+  },
+  "pg-68": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418137W",
+    "edition": "https://openlibrary.org/books/OL9769357M",
+    "title": "The warlord of Mars #3",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 207141,
+    "imageUrl": "https://covers.openlibrary.org/b/id/207141-L.jpg?default=false",
+    "sha256": "a9366ba7a3383719ec3f0bb66040491517d50f01fa4ef3b003fff2458a018c5e",
+    "retrievedAt": "2026-11-28T10:58:06.681Z"
+  },
+  "pg-78": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418251W",
+    "edition": "https://openlibrary.org/books/OL24371680M",
+    "title": "Tarzan of the Apes",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 6608849,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6608849-L.jpg?default=false",
+    "sha256": "67fc1469c26280420f845595d0a5cd81dc35ee8d4c6810a06bfced3edca68fe5",
+    "retrievedAt": "2026-11-28T10:04:49.242Z"
+  },
+  "pg-81": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418249W",
+    "edition": "https://openlibrary.org/books/OL7028421M",
+    "title": "The Return of Tarzan",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 8239514,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8239514-L.jpg?default=false",
+    "sha256": "d2b068fc4bbbc4cf186b564c74a59d3d9b876e615c85e0ffad64877b57822a21",
+    "retrievedAt": "2026-11-28T10:04:52.151Z"
+  },
+  "pg-85": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL46487155W",
+    "edition": "https://openlibrary.org/books/OL63079258M",
+    "title": "The Beasts of Tarzan",
+    "authors": [
+      "Edgar Rice Burroughs",
+      "Karl Wurf"
+    ],
+    "coverId": 15281277,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15281277-L.jpg?default=false",
+    "sha256": "b72051971f33e13ae64dc3c03f351d33499d57ced9ff1de287017f1087d2edd0",
+    "retrievedAt": "2026-11-28T10:58:09.299Z"
+  },
+  "pg-90": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418250W",
+    "edition": null,
+    "title": "The Son of Tarzan",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 9243231,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9243231-L.jpg?default=false",
+    "sha256": "296a53227b511393d539e94bf662190b31b71cb68863e8fa4ffe32919dceacff",
+    "retrievedAt": "2026-11-28T10:04:59.391Z"
+  },
+  "pg-91": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL413674W",
+    "edition": "https://openlibrary.org/books/OL6970935M",
+    "title": "Tom Sawyer Abroad",
+    "authors": [
+      "Mark Twain"
+    ],
+    "coverId": 9162125,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9162125-L.jpg?default=false",
+    "sha256": "2377649c6dcb42873dc2181cd0a09675ebd167210b592e08313dc0e98378498a",
+    "retrievedAt": "2026-11-28T10:05:02.139Z"
+  },
+  "pg-92": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418248W",
+    "edition": "https://openlibrary.org/books/OL7213088M",
+    "title": "Tarzan and the Jewels of Opar",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 8235276,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8235276-L.jpg?default=false",
+    "sha256": "95a7ebee7da0a62879ddbaf6ec7c05be337ede36b19e34ee1c6a18c979580ce3",
+    "retrievedAt": "2026-11-28T10:05:05.265Z"
+  },
+  "pg-95": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL245401W",
+    "edition": "https://openlibrary.org/books/OL7357137M",
+    "title": "The Prisoner of Zenda",
+    "authors": [
+      "Anthony Hope",
+      "Gary Hoppenstand",
+      "Diane Mowat",
+      "Alan Marks",
+      "Francesc Ràfols",
+      "Andrew Pugsley",
+      "Summer M. Hogan",
+      "Summer Hogan",
+      "Smidgen Press",
+      "Charles Dana Gibson",
+      "Daniel Lanza Barba",
+      "Javier Fornell Fernandez",
+      "Stephen Colbourn",
+      "Katy Jackson",
+      "James Wilby",
+      "Robinson, M."
+    ],
+    "coverId": 105814,
+    "imageUrl": "https://covers.openlibrary.org/b/id/105814-L.jpg?default=false",
+    "sha256": "36af07768fc17594c6694e6413054fb9850592b8f2b54e719ca01ebb541f750e",
+    "retrievedAt": "2026-11-28T10:05:07.968Z"
+  },
+  "pg-96": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL20256423W",
+    "edition": "https://openlibrary.org/books/OL27454506M",
+    "title": "The Monster Men",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 8913122,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8913122-L.jpg?default=false",
+    "sha256": "b1aca24b84f60c4083947a1d248a2670b3d41f0d4df6c3c0444a64194aaa5ab3",
+    "retrievedAt": "2026-11-28T10:05:11.724Z"
+  },
+  "pg-106": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418246W",
+    "edition": "https://openlibrary.org/books/OL8365150M",
+    "title": "Jungle Tales of Tarzan",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 748010,
+    "imageUrl": "https://covers.openlibrary.org/b/id/748010-L.jpg?default=false",
+    "sha256": "474988f61a7c896095c224a7b1f4ca6e96a3ad0a1ac2e8af98741965e25b5318",
+    "retrievedAt": "2026-11-28T10:05:14.585Z"
+  },
+  "pg-123": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1417907W",
+    "edition": "https://openlibrary.org/books/OL24197469M",
+    "title": "At the Earth's Core",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 9317372,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9317372-L.jpg?default=false",
+    "sha256": "c03053e23971e87384bfbd7793b52a83aca802929cb5cedf93a2cfa4bd256389",
+    "retrievedAt": "2026-11-28T10:05:17.520Z"
+  },
+  "pg-128": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL29464513W",
+    "title": "Arabian Nights",
+    "authors": [
+      "Andrew Lang"
+    ],
+    "coverId": 11716374,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/11716374-L.jpg?default=false",
+    "sha256": "2f430ce5d5c400b2c440bbc98433d45724c43016e13d562cc6d05904f1111095",
+    "retrievedAt": "2026-11-28T11:10:30.761Z"
+  },
+  "pg-6130": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL36997893W",
+    "edition": "https://openlibrary.org/books/OL49950451M",
+    "title": "The Iliad",
+    "authors": [
+      "Homer",
+      "Emily Wilson"
+    ],
+    "coverId": 14546467,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14546467-L.jpg?default=false",
+    "sha256": "b57565378459221b8c8cfb6f4261598cbd973361370b50c54661557ffd507536",
+    "retrievedAt": "2026-11-28T10:05:24.051Z"
+  },
+  "pg-1727": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL32939015W",
+    "edition": "https://openlibrary.org/books/OL44786814M",
+    "title": "The Odyssey.",
+    "authors": [
+      "HOMER."
+    ],
+    "coverId": 15028634,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15028634-L.jpg?default=false",
+    "sha256": "797b16448095651bbd4ce9fa4c501c38e797428ea30c1b1f577205c43ac9eb72",
+    "retrievedAt": "2026-11-28T10:58:12.771Z"
+  },
+  "pg-41": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL63985W",
+    "edition": "https://openlibrary.org/books/OL7053656M",
+    "title": "The Legend of Sleepy Hollow",
+    "authors": [
+      "Washington Irving"
+    ],
+    "coverId": 8243083,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8243083-L.jpg?default=false",
+    "sha256": "c71f360990aa744af6f387649bb581dfca203a47c773a00563b0e42bb0ce4247",
+    "retrievedAt": "2026-11-28T10:05:30.910Z"
+  },
+  "pg-19": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL495872W",
+    "edition": "https://openlibrary.org/books/OL24243041M",
+    "title": "The song of Hiawatha",
+    "authors": [
+      "Henry Wadsworth Longfellow",
+      "Jeff Ulmer",
+      "Alex A. Blum"
+    ],
+    "coverId": 8237825,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8237825-L.jpg?default=false",
+    "sha256": "3b5d88f903682361a82df6747ab15925183cf2d2e7618b3b7e726277686b156b",
+    "retrievedAt": "2026-11-28T10:05:33.686Z"
+  },
+  "pg-54": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL18396W",
+    "edition": "https://openlibrary.org/books/OL7244470M",
+    "title": "The Marvelous Land of Oz",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 12648656,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12648656-L.jpg?default=false",
+    "sha256": "43c68aefca3faa07f9e9a7f8de0bc1d749bac765545733bc7a5624a93b84805d",
+    "retrievedAt": "2026-11-28T10:58:16.043Z"
+  },
+  "pg-163": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL30056W",
+    "edition": "https://openlibrary.org/books/OL8407858M",
+    "title": "Flower Fables",
+    "authors": [
+      "Louisa May Alcott"
+    ],
+    "coverId": 755980,
+    "imageUrl": "https://covers.openlibrary.org/b/id/755980-L.jpg?default=false",
+    "sha256": "130c312aa2fada20a6583117f0b04941e410b8f6080f527156a643d55c6a0d8f",
+    "retrievedAt": "2026-11-28T10:05:40.303Z"
+  },
+  "pg-169": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL47750W",
+    "edition": "https://openlibrary.org/books/OL5690866M",
+    "title": "The Well at the World's End",
+    "authors": [
+      "William Morris",
+      "William Morris"
+    ],
+    "coverId": 2404583,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2404583-L.jpg?default=false",
+    "sha256": "e6df5f9b99808847667261482d6612dbeb9235436195f143beb58fcca9f460a9",
+    "retrievedAt": "2026-11-28T10:05:45.579Z"
+  },
+  "pg-228": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL10702987W",
+    "edition": "https://openlibrary.org/books/OL24620756M",
+    "title": "The Aeneid",
+    "authors": [
+      "Publius Vergilius Maro"
+    ],
+    "coverId": 6715695,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6715695-L.jpg?default=false",
+    "sha256": "57cfbafe2715cfbea0545dfc0c92589a16ad41fa9a9a56fbc36eabd3b63343d6",
+    "retrievedAt": "2026-11-28T10:58:17.099Z"
+  },
+  "pg-234": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL47726W",
+    "edition": "https://openlibrary.org/books/OL23286113M",
+    "title": "Child Christopher and Goldilind the Fair",
+    "authors": [
+      "William Morris"
+    ],
+    "coverId": 6029812,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6029812-L.jpg?default=false",
+    "sha256": "4cf7fd6457a3a7d673d043ddbf023bd114289efc15e28428c7c5c5944b727f93",
+    "retrievedAt": "2026-11-28T10:05:52.626Z"
+  },
+  "pg-338": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL5478556W",
+    "edition": "https://openlibrary.org/books/OL6910064M",
+    "title": "Old Indian legends",
+    "authors": [
+      "Zitkála-Šá"
+    ],
+    "coverId": 5856917,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5856917-L.jpg?default=false",
+    "sha256": "6e34733769d74168df7b84680bbefa6a807bbea816ba54dbec2907dd2dc41231",
+    "retrievedAt": "2026-11-28T10:05:55.334Z"
+  },
+  "pg-400": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1516279W",
+    "edition": "https://openlibrary.org/books/OL23439812M",
+    "title": "Helen of Troy, and other poems",
+    "authors": [
+      "Sara Teasdale"
+    ],
+    "coverId": 6157827,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6157827-L.jpg?default=false",
+    "sha256": "3d2f25e4a0696565339c9bcce9a32f21129b87a93cc30f413640db2e40c1c42c",
+    "retrievedAt": "2026-11-28T10:05:58.132Z"
+  },
+  "pg-413": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24099W",
+    "edition": "https://openlibrary.org/books/OL6552740M",
+    "title": "Ballads",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 5826057,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5826057-L.jpg?default=false",
+    "sha256": "eff7aa8f3938c6ec24cbe2c6b1664a34b234ed8f078eebe70bc50f14a832411c",
+    "retrievedAt": "2026-11-28T10:06:00.603Z"
+  },
+  "pg-419": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262380W",
+    "edition": "https://openlibrary.org/books/OL10683190M",
+    "title": "The Magic of Oz",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 5071176,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5071176-L.jpg?default=false",
+    "sha256": "92bfc23c6f5942f797f54e8db550cea4eb8a26f2cc0980e34e74c2c9464fac1f",
+    "retrievedAt": "2026-11-28T10:58:19.789Z"
+  },
+  "pg-420": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL18412W",
+    "edition": "https://openlibrary.org/books/OL7207092M",
+    "title": "Dorothy and the Wizard in Oz",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 12648659,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12648659-L.jpg?default=false",
+    "sha256": "a446448d4fda9dcc2ff025b1b88768426f7875935a3b52dd0a4398cb2b3e7257",
+    "retrievedAt": "2026-11-28T10:58:22.766Z"
+  },
+  "pg-436": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262383W",
+    "edition": "https://openlibrary.org/books/OL11876398M",
+    "title": "The Master Key",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 2838027,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2838027-L.jpg?default=false",
+    "sha256": "94ec18d76aa974c7f19c0596948c79cabf3c422843749ab17f841bbb91c9feb1",
+    "retrievedAt": "2026-11-28T10:58:25.510Z"
+  },
+  "pg-459": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69689W",
+    "edition": "https://openlibrary.org/books/OL8962948M",
+    "title": "The White People",
+    "authors": [
+      "Frances Hodgson Burnett"
+    ],
+    "coverId": 2037343,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2037343-L.jpg?default=false",
+    "sha256": "26e9d74cc5827216d354e3afa4b4c003fedc0946df48a4e245dd9a2c0de3b0e1",
+    "retrievedAt": "2026-11-28T10:06:13.366Z"
+  },
+  "pg-485": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262390W",
+    "edition": "https://openlibrary.org/books/OL7169485M",
+    "title": "The Road to Oz",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 8243922,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8243922-L.jpg?default=false",
+    "sha256": "ad894ed7f920df8070ba6c79cdf344f49a5b2e2c473a1060a935ef3a137449c9",
+    "retrievedAt": "2026-11-28T10:58:28.461Z"
+  },
+  "pg-503": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1088770W",
+    "edition": "https://openlibrary.org/books/OL28427931M",
+    "title": "The Blue Fairy Book",
+    "authors": [
+      "Andrew Lang"
+    ],
+    "coverId": 10323665,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10323665-L.jpg?default=false",
+    "sha256": "c2449aad392f14c837ce6b530e44f1c1aaca2d5a5258c2d264e2d0e0909df283",
+    "retrievedAt": "2026-11-28T10:06:19.958Z"
+  },
+  "pg-511": {
+    "provider": "Internet Archive",
+    "source": "https://archive.org/details/purcellpapers02fanugoog",
+    "title": "The Purcell papers ",
+    "authors": [
+      "Joseph Sheridan Le Fanu"
+    ],
+    "volume": "3",
+    "relation": "Bìa bản quét tập 3 The Purcell Papers; bản văn đọc theo Project Gutenberg.",
+    "imageUrl": "https://archive.org/download/purcellpapers02fanugoog/__ia_thumb.jpg",
+    "sha256": "7e189ce595be09515c58b5ff76a2e8b8cd9da21c5d9951a808b6a6b50f605507",
+    "retrievedAt": "2026-11-28T11:23:52.178Z"
+  },
+  "pg-517": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL18409W",
+    "edition": "https://openlibrary.org/books/OL3417469M",
+    "title": "The Emerald City of Oz",
+    "authors": [
+      "L. Frank Baum"
+    ],
+    "coverId": 1473556,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1473556-L.jpg?default=false",
+    "sha256": "af7ca786f16c3608af075da4e5bb1ef430fdf6e81d0ba2f381ff74f0917e0970",
+    "retrievedAt": "2026-11-28T10:58:33.891Z"
+  },
+  "pg-369": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418241W",
+    "edition": "https://openlibrary.org/books/OL57819682M",
+    "title": "The Outlaw Of Torn",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 14902151,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14902151-L.jpg?default=false",
+    "sha256": "447f1e4d582e7a734b55386b9b0755a6327fe50e5bf64ec47a1f9e3c54d7ca5d",
+    "retrievedAt": "2026-11-28T11:10:35.437Z"
+  },
+  "pg-456": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL52225W",
+    "edition": "https://openlibrary.org/books/OL11824095M",
+    "title": "The Door in the Wall and Other Stories",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "coverId": 2808497,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2808497-L.jpg?default=false",
+    "sha256": "59f4a19827d0d5f43b3168bca29526966758a60d6b850f951f9379462cfae627",
+    "retrievedAt": "2026-11-28T10:58:36.116Z"
+  },
+  "pg-551": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418232W",
+    "edition": "https://openlibrary.org/books/OL3559522M",
+    "title": "The land that time forgot",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 605906,
+    "imageUrl": "https://covers.openlibrary.org/b/id/605906-L.jpg?default=false",
+    "sha256": "fab0c4770d3d16883bb50f3b39647a7b384c5f5d41989b9e698893c27cc28951",
+    "retrievedAt": "2026-11-28T10:06:37.260Z"
+  },
+  "pg-552": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418228W",
+    "edition": "https://openlibrary.org/books/OL8105742M",
+    "title": "The People That Time Forgot",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 539586,
+    "imageUrl": "https://covers.openlibrary.org/b/id/539586-L.jpg?default=false",
+    "sha256": "ad2b6f67431a0e636b606070595628cf8833ae2832e30486dd268d12256a87e5",
+    "retrievedAt": "2026-11-28T10:06:40.249Z"
+  },
+  "pg-553": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418233W",
+    "edition": "https://openlibrary.org/books/OL8881787M",
+    "title": "Out of Time's Abyss",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 1993519,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1993519-L.jpg?default=false",
+    "sha256": "d4ed51eded7c79cea0e8e780a56408dd4af02001ddcdd0930a128bf24e9586db",
+    "retrievedAt": "2026-11-28T10:06:42.997Z"
+  },
+  "pg-604": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL5960415W",
+    "title": "Gullivar of Mars",
+    "authors": [
+      "Edwin Lester Arnold"
+    ],
+    "coverId": 573770,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/573770-L.jpg?default=false",
+    "sha256": "3ea68caae9514dede1c5b31f790e71a1910b5d4b7f0088b768f188db52011c5e",
+    "retrievedAt": "2026-11-28T11:10:38.318Z"
+  },
+  "pg-605": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418237W",
+    "edition": "https://openlibrary.org/books/OL8365511M",
+    "title": "Pellucidar",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 1726821,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1726821-L.jpg?default=false",
+    "sha256": "9aa3d705352a42341e4b84a836c7a28f23654a567828ad38c65e5af5842ef180",
+    "retrievedAt": "2026-11-28T10:06:49.584Z"
+  },
+  "pg-624": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL7998545W",
+    "edition": "https://openlibrary.org/books/OL10416500M",
+    "title": "Looking Backward, 2000 to 1887",
+    "authors": [
+      "Edward Bellamy"
+    ],
+    "coverId": 2468290,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2468290-L.jpg?default=false",
+    "sha256": "dc7bea0fcc23ff76b47c3388e3c94e27815196ccd2a57c387051fc0ebeaacb42",
+    "retrievedAt": "2026-11-28T10:06:52.289Z"
+  },
+  "pg-765": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL4104767W",
+    "edition": "https://openlibrary.org/books/OL7038452M",
+    "title": "The Moon Pool",
+    "authors": [
+      "A. Merritt"
+    ],
+    "coverId": 9317374,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9317374-L.jpg?default=false",
+    "sha256": "e5291e3995bba55cceeeae2819b5363888a2f71562961a1863d79ffa9acb094e",
+    "retrievedAt": "2026-11-28T10:58:39.377Z"
+  },
+  "pg-775": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL52151W",
+    "title": "When the Sleeper Awakes",
+    "authors": [
+      "H. G. (Herbert George) Wells"
+    ],
+    "coverId": 574886,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/574886-L.jpg?default=false",
+    "sha256": "a999f9cc2d04b30c2bb80442e23ea1b4149bbf35a841d762f5bc2097c95bb987",
+    "retrievedAt": "2026-11-28T11:10:40.438Z"
+  },
+  "pg-1013": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL52260W",
+    "edition": "https://openlibrary.org/books/OL14876093M",
+    "title": "The First Men in the Moon",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "coverId": 8081288,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8081288-L.jpg?default=false",
+    "sha256": "f3250e4213de3c1e2a06aba092d3145ee169d83c8e1e5fb69f6592e0439e5a4a",
+    "retrievedAt": "2026-11-28T10:58:42.329Z"
+  },
+  "pg-1059": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL52257W",
+    "edition": "https://openlibrary.org/books/OL23362305M",
+    "title": "The World Set Free",
+    "authors": [
+      "H. G. Wells",
+      "Ellen Marriage"
+    ],
+    "coverId": 8246099,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8246099-L.jpg?default=false",
+    "sha256": "51d305d759a778c061fbbe63952ef822d05a9b1ec502396a38ff394cf10899ce",
+    "retrievedAt": "2026-11-28T10:58:43.518Z"
+  },
+  "pg-1153": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1418244W",
+    "edition": "https://openlibrary.org/books/OL9807730M",
+    "title": "The Chessmen of Mars",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "coverId": 1930755,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1930755-L.jpg?default=false",
+    "sha256": "ec297d7f6c12941536474da259e0880c108aaa25b76fedf6d8668c08b806aa4f",
+    "retrievedAt": "2026-11-28T10:07:08.761Z"
+  },
+  "pg-1268": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL17596501W",
+    "edition": "https://openlibrary.org/books/OL26199834M",
+    "title": "The mysterious island",
+    "authors": [
+      "Jules Verne"
+    ],
+    "coverId": 7883120,
+    "imageUrl": "https://covers.openlibrary.org/b/id/7883120-L.jpg?default=false",
+    "sha256": "e63104db5a88b4ca5041e6631b46453b56919af793312fe139e59775b8a3a007",
+    "retrievedAt": "2026-11-28T10:07:11.030Z"
+  },
+  "pg-1329": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL235280W",
+    "edition": "https://openlibrary.org/books/OL11975722M",
+    "title": "A Voyage to Arcturus",
+    "authors": [
+      "David Lindsay",
+      "David Lindsay"
+    ],
+    "coverId": 2890702,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2890702-L.jpg?default=false",
+    "sha256": "d85bc87da1ab381e588dd29b1583d0140cb05f62aaff2dab6ccbad8645aa9fa6",
+    "retrievedAt": "2026-11-28T10:07:14.080Z"
+  },
+  "pg-1353": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1099663W",
+    "edition": "https://openlibrary.org/books/OL8422438M",
+    "title": "Off on a Comet! a Journey through Planetary Space",
+    "authors": [
+      "Jules Verne"
+    ],
+    "coverId": 756553,
+    "imageUrl": "https://covers.openlibrary.org/b/id/756553-L.jpg?default=false",
+    "sha256": "d4972815e6037326b5f7db32cc3921f8e466f729bfcf67c98fbc0e5dd7d4f95c",
+    "retrievedAt": "2026-11-28T10:07:17.003Z"
+  },
+  "pg-1743": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL16786466W",
+    "edition": "https://openlibrary.org/books/OL25409834M",
+    "title": "Twelve stories, and a dream",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "coverId": 7222311,
+    "imageUrl": "https://covers.openlibrary.org/b/id/7222311-L.jpg?default=false",
+    "sha256": "ea22305011ec967e9db45ad550390f86e09f09400be7dcc1e455db81f3fe22fb",
+    "retrievedAt": "2026-11-28T10:58:43.938Z"
+  },
+  "pg-3479": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL4104765W",
+    "edition": "https://openlibrary.org/books/OL3571451M",
+    "title": "The metal monster",
+    "authors": [
+      "A. Merritt"
+    ],
+    "coverId": 732831,
+    "imageUrl": "https://covers.openlibrary.org/b/id/732831-L.jpg?default=false",
+    "sha256": "8c9df9734f9e707b3fc378556a002ba7bf16fb3512517625c054ab00e33738c3",
+    "retrievedAt": "2026-11-28T10:58:45.267Z"
+  },
+  "pg-3748": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL20572117W",
+    "edition": "https://openlibrary.org/books/OL27818440M",
+    "title": "Journey into the Interior of the Earth.",
+    "authors": [
+      "Jules Verne",
+      "Frederick Amadeus Malleson"
+    ],
+    "coverId": 9214151,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9214151-L.jpg?default=false",
+    "sha256": "296fc00e5ef37086dd3418c07b45f52908da0340fdfcd6bd897986559d2745e3",
+    "retrievedAt": "2026-11-28T10:58:48.567Z"
+  },
+  "pg-35": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL52267W",
+    "edition": "https://openlibrary.org/books/OL27553880M",
+    "title": "The Time Machine",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "coverId": 9009316,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9009316-L.jpg?default=false",
+    "sha256": "1c935ce92ca282702badd1284778950f9503e576c0923094eee747799ce74008",
+    "retrievedAt": "2026-11-28T10:58:49.563Z"
+  },
+  "pg-514": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL29983W",
+    "edition": "https://openlibrary.org/books/OL27300715M",
+    "title": "Little Women",
+    "authors": [
+      "Louisa May Alcott"
+    ],
+    "coverId": 8775559,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8775559-L.jpg?default=false",
+    "sha256": "363edc02ccbe30fa9361170ee1a9caf5cde3cf0d862b8af2561cc35f4ef6e2fb",
+    "retrievedAt": "2026-11-28T10:07:36.381Z"
+  },
+  "pg-45": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL77746W",
+    "edition": null,
+    "title": "Anne of Green Gables",
+    "authors": [
+      "Lucy Maud Montgomery"
+    ],
+    "coverId": 14641084,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14641084-L.jpg?default=false",
+    "sha256": "0bb27ed5948023e6d14937ede9925438e993fbba1a0c95e61b20679e56a034a2",
+    "retrievedAt": "2026-11-28T10:07:41.423Z"
+  },
+  "pg-289": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL28570037W",
+    "edition": "https://openlibrary.org/books/OL40046991M",
+    "title": "The Wind in the Willows",
+    "authors": [
+      "Kenneth Grahame"
+    ],
+    "coverId": 13335427,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13335427-L.jpg?default=false",
+    "sha256": "1ded33dedce715dbee4cdf28b38388c3cf90532dd1ad32356c2ad05ffc96e686",
+    "retrievedAt": "2026-11-28T10:07:47.990Z"
+  },
+  "pg-12": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL151406W",
+    "edition": "https://openlibrary.org/books/OL21298716M",
+    "title": "Through the Looking-Glass",
+    "authors": [
+      "Lewis Carroll"
+    ],
+    "coverId": 11272464,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11272464-L.jpg?default=false",
+    "sha256": "0d8370027b91539520c0302b3bbee26284f19e8179fea29f7add3c84a8d965a2",
+    "retrievedAt": "2026-11-28T10:07:53.599Z"
+  },
+  "pg-13": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL151447W",
+    "edition": "https://openlibrary.org/books/OL13447334M",
+    "title": "The Hunting of the Snark",
+    "authors": [
+      "Lewis Carroll"
+    ],
+    "coverId": 8243028,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8243028-L.jpg?default=false",
+    "sha256": "9475459db645a3cabe54ec2ce14754e57fba65cc03e76c05146ea23e1eca503c",
+    "retrievedAt": "2026-11-28T10:07:59.870Z"
+  },
+  "pg-47": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL77744W",
+    "edition": "https://openlibrary.org/books/OL33059944M",
+    "title": "Anne of Avonlea",
+    "authors": [
+      "Lucy Maud Montgomery"
+    ],
+    "coverId": 14638062,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14638062-L.jpg?default=false",
+    "sha256": "b5e230c8a86b804157051977e0d0fce489be453d68417a1866f131b28785708f",
+    "retrievedAt": "2026-11-28T10:08:04.059Z"
+  },
+  "pg-51": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL77748W",
+    "edition": "https://openlibrary.org/books/OL40272709M",
+    "title": "Anne of the Island",
+    "authors": [
+      "Lucy Maud Montgomery"
+    ],
+    "coverId": 14639028,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14639028-L.jpg?default=false",
+    "sha256": "880e8ec07e6193b2f60426fd9acc7fe11fdb87c9696acb7d90395037a83627c2",
+    "retrievedAt": "2026-11-28T10:08:06.974Z"
+  },
+  "pg-113": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69612W",
+    "edition": "https://openlibrary.org/books/OL37044748M",
+    "title": "The Secret Garden",
+    "authors": [
+      "Frances Hodgson Burnett"
+    ],
+    "coverId": 12622062,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12622062-L.jpg?default=false",
+    "sha256": "89d61c2833de7a8b249f419cce413d4e45f718efd072636314dec3fcc230d4bb",
+    "retrievedAt": "2026-11-28T10:08:10.082Z"
+  },
+  "pg-125": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL42384W",
+    "edition": null,
+    "title": "A Girl of the Limberlost",
+    "authors": [
+      "Gene Stratton-Porter"
+    ],
+    "coverId": 8999923,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8999923-L.jpg?default=false",
+    "sha256": "e52a6a42c53920d4dc6045372eb10ddd6a94e71daef6d69dd64e4e3d1468268b",
+    "retrievedAt": "2026-11-28T10:08:13.436Z"
+  },
+  "pg-136": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24165W",
+    "edition": null,
+    "title": "A Child's Garden of Verses",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 8777530,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8777530-L.jpg?default=false",
+    "sha256": "f1dd702827bf35aef0e9bf4734860f616d24e6f563df9019680ee76bed7a62e3",
+    "retrievedAt": "2026-11-28T10:08:16.176Z"
+  },
+  "pg-137": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69626W",
+    "edition": "https://openlibrary.org/books/OL7143984M",
+    "title": "Sara Crewe",
+    "authors": [
+      "Frances Hodgson Burnett"
+    ],
+    "coverId": 8271607,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8271607-L.jpg?default=false",
+    "sha256": "10a7ff47807d5eb5c6523e6fec6bef3cc839d5ee05b5bd2fb7805cdc0b487276",
+    "retrievedAt": "2026-11-28T10:08:21.386Z"
+  },
+  "pg-146": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24226479W",
+    "edition": "https://openlibrary.org/books/OL32023281M",
+    "title": "A Little Princess; Being the Whole Story of Sara Crewe Now Told for the First Time",
+    "authors": [
+      "Frances Hodgson Burnett"
+    ],
+    "coverId": 10689540,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10689540-L.jpg?default=false",
+    "sha256": "0122fd76a4b19f3e89d957c06e18663de9c43720633bf690a881f15f11ce30bd",
+    "retrievedAt": "2026-11-28T10:08:24.101Z"
+  },
+  "pg-157": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL4322177W",
+    "edition": "https://openlibrary.org/books/OL7208416M",
+    "title": "Daddy-Long-Legs",
+    "authors": [
+      "Jean Webster"
+    ],
+    "coverId": 8266414,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8266414-L.jpg?default=false",
+    "sha256": "0b6ff220d7c9f31601e2f35687647cca2dddd8c0b18eefff309d061342f1739b",
+    "retrievedAt": "2026-11-28T10:08:26.996Z"
+  },
+  "pg-225": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15451W",
+    "edition": "https://openlibrary.org/books/OL22850014M",
+    "title": "At the Back of the North Wind",
+    "authors": [
+      "George MacDonald"
+    ],
+    "coverId": 8245161,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8245161-L.jpg?default=false",
+    "sha256": "24dde55c0fc8c875fa5f508931b9a14b25721df5725739d2966f412c3734f897",
+    "retrievedAt": "2026-11-28T10:08:29.883Z"
+  },
+  "pg-270": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69601W",
+    "edition": "https://openlibrary.org/books/OL7151565M",
+    "title": "Dream days",
+    "authors": [
+      "Kenneth Grahame",
+      "Ernest H. Shepard"
+    ],
+    "coverId": 5915025,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5915025-L.jpg?default=false",
+    "sha256": "562c3143c127be4a057f656303981392ed95567d31daf686c90611b086a61b43",
+    "retrievedAt": "2026-11-28T10:08:32.978Z"
+  },
+  "pg-271": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL34689251W",
+    "edition": "https://openlibrary.org/books/OL58600167M",
+    "title": "Black Beauty the Autobiography of a Horse",
+    "authors": [
+      "Anna Sewell"
+    ],
+    "coverId": 14911025,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14911025-L.jpg?default=false",
+    "sha256": "63a1ea4b9935d8c8d495964856d6fce54e1112dd0d648e331336e1d62bd8cefb",
+    "retrievedAt": "2026-11-28T10:08:34.901Z"
+  },
+  "pg-286": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8125089W",
+    "edition": "https://openlibrary.org/books/OL11647560M",
+    "title": "Laddie, a True Blue Story",
+    "authors": [
+      "Gene Stratton-Porter"
+    ],
+    "coverId": 2748703,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2748703-L.jpg?default=false",
+    "sha256": "9d84333fa9f6b23fdb99de788fc220446b1630901d332b65e41a1c061a02bcad",
+    "retrievedAt": "2026-11-28T10:08:37.837Z"
+  },
+  "pg-291": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69603W",
+    "edition": "https://openlibrary.org/books/OL24152076M",
+    "title": "The Golden Age",
+    "authors": [
+      "Kenneth Grahame",
+      "Ernest H. Shepard"
+    ],
+    "coverId": 6330294,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6330294-L.jpg?default=false",
+    "sha256": "7d878e5d0882f236f16354b5965d927b1ff80bca3cc1797c2c5dfc6507e4a812",
+    "retrievedAt": "2026-11-28T10:08:40.755Z"
+  },
+  "pg-293": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2341706W",
+    "edition": "https://openlibrary.org/books/OL8471768M",
+    "title": "Paul Prescott's Charge",
+    "authors": [
+      "Horatio Alger, Jr."
+    ],
+    "coverId": 763221,
+    "imageUrl": "https://covers.openlibrary.org/b/id/763221-L.jpg?default=false",
+    "sha256": "7670b5d478ff32b6bcfa3d66a8cae03f97fc37eb0244ef6d5e44dda9bc0f5e28",
+    "retrievedAt": "2026-11-28T10:08:44.150Z"
+  },
+  "pg-296": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2341708W",
+    "edition": "https://openlibrary.org/books/OL8877316M",
+    "title": "The Cash Boy",
+    "authors": [
+      "Horatio Alger, Jr."
+    ],
+    "coverId": 872709,
+    "imageUrl": "https://covers.openlibrary.org/b/id/872709-L.jpg?default=false",
+    "sha256": "12243a29491e382812949be32678d302b341098d7ac8949dd56b624778c407f4",
+    "retrievedAt": "2026-11-28T10:08:46.986Z"
+  },
+  "pg-1232": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1089297W",
+    "edition": "https://openlibrary.org/books/OL37826838M",
+    "title": "The Prince",
+    "authors": [
+      "Niccolò Machiavelli"
+    ],
+    "coverId": 12726168,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12726168-L.jpg?default=false",
+    "sha256": "80e502ffa1e03012957a923037b673ce7207a330d3c00c81094f3b772d016a85",
+    "retrievedAt": "2026-11-28T10:08:49.980Z"
+  },
+  "pg-2853": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL17850738W",
+    "edition": "https://openlibrary.org/books/OL8502037M",
+    "title": "Quo Vadis",
+    "authors": [
+      "Henryk Sienkiewicz"
+    ],
+    "coverId": 1826847,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1826847-L.jpg?default=false",
+    "sha256": "447a495a6d719a48379782322b7ffc88269ac79a3d8eac72ce45475b1aa8f278",
+    "retrievedAt": "2026-11-28T10:08:55.425Z"
+  },
+  "pg-9": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL64758W",
+    "title": "...First and second inaugural addresses, message, July 5, 1861",
+    "authors": [
+      "Abraham Lincoln"
+    ],
+    "coverId": 14850331,
+    "relation": "Bìa tuyển tập có chứa bài diễn văn; nội dung đọc là bài diễn văn thứ nhất.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/14850331-L.jpg?default=false",
+    "sha256": "1296ca55a2ade0688373eeb70b67d9a27277af5b754f7ceb387187cf777bd271",
+    "retrievedAt": "2026-11-28T11:10:42.216Z"
+  },
+  "pg-18": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL22453065W",
+    "edition": "https://openlibrary.org/books/OL5992909M",
+    "title": "The Federalist papers",
+    "authors": [
+      "Alexander Hamilton",
+      "Roy P. Fairfield"
+    ],
+    "coverId": 15201458,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15201458-L.jpg?default=false",
+    "sha256": "46fd62b61857708340d8e03edc49f4af09e8d9a5364686128d67b6a6974c60b2",
+    "retrievedAt": "2026-11-28T10:09:00.850Z"
+  },
+  "pg-23": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69178W",
+    "title": "Narrative of the life of Frederick Douglass",
+    "authors": [
+      "Frederick Douglass"
+    ],
+    "coverId": 8247724,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8247724-L.jpg?default=false",
+    "sha256": "f2c6e1abb2ebf9158013eca3db4a11bed71226b31c8d3d13eaeedafd4e683530",
+    "retrievedAt": "2026-11-28T11:10:44.549Z"
+  },
+  "pg-59": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24261132W",
+    "edition": "https://openlibrary.org/books/OL32093880M",
+    "title": "Discourse on the method of rightly conducting one 's reason and of seeking truth in the sciences",
+    "authors": [
+      "René Descartes"
+    ],
+    "coverId": 10749028,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10749028-L.jpg?default=false",
+    "sha256": "f2e31065f9851bc788719558db74c2f9e80fdb8445b3cd0d20f4692642fa074c",
+    "retrievedAt": "2026-11-28T10:09:08.765Z"
+  },
+  "pg-61": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL36109370W",
+    "edition": "https://openlibrary.org/books/OL50624242M",
+    "title": "The Communist Manifesto",
+    "authors": [
+      "Karl Marx",
+      "Frederick Engels",
+      "Phil Gasper"
+    ],
+    "coverId": 15139661,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15139661-L.jpg?default=false",
+    "sha256": "85cd9508ea0cde5afcbdc28ae3d4ea5b3983eceef563352e0d9a6ea6846e505b",
+    "retrievedAt": "2026-11-28T10:09:12.466Z"
+  },
+  "pg-73": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL33007079W",
+    "edition": "https://openlibrary.org/books/OL44864892M",
+    "title": "The Red Badge of Courage : An Episode of the American Civil War",
+    "authors": [
+      "Stephen Crane"
+    ],
+    "coverId": 13111773,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13111773-L.jpg?default=false",
+    "sha256": "b327ab865a03ef884119f60686bc1c0b4c9a34d44de3c0a6d2275ceb1f1ddde3",
+    "retrievedAt": "2026-11-28T10:09:15.952Z"
+  },
+  "pg-82": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL863808W",
+    "edition": "https://openlibrary.org/books/OL3305062M",
+    "title": "Ivanhoe",
+    "authors": [
+      "Sir Walter Scott"
+    ],
+    "coverId": 314235,
+    "imageUrl": "https://covers.openlibrary.org/b/id/314235-L.jpg?default=false",
+    "sha256": "61faad9d5c221bcc52b267476ba0236509d925bcdfb903107b6408ca0492b469",
+    "retrievedAt": "2026-11-28T10:09:21.497Z"
+  },
+  "pg-99": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14935398W",
+    "edition": "https://openlibrary.org/books/OL53611453M",
+    "title": "Collected Articles of Frederick Douglass",
+    "authors": [
+      "Frederick Douglass"
+    ],
+    "coverId": 14812183,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14812183-L.jpg?default=false",
+    "sha256": "36f507c3046f23d7ca0c8ee436c2cfa64180085986f73a7f4908b38ef752051e",
+    "retrievedAt": "2026-11-28T10:09:23.496Z"
+  },
+  "pg-135": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1063588W",
+    "edition": "https://openlibrary.org/books/OL24225109M",
+    "title": "Les Misérables",
+    "authors": [
+      "Victor Hugo"
+    ],
+    "coverId": 12721865,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12721865-L.jpg?default=false",
+    "sha256": "9ae4a66faf008c2d11393643703f848a0b774a71638deb61934d6f357d50819a",
+    "retrievedAt": "2026-11-28T10:09:26.901Z"
+  },
+  "pg-145": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL20867W",
+    "edition": "https://openlibrary.org/books/OL7455461M",
+    "title": "Middlemarch",
+    "authors": [
+      "George Eliot"
+    ],
+    "coverId": 252882,
+    "imageUrl": "https://covers.openlibrary.org/b/id/252882-L.jpg?default=false",
+    "sha256": "ce9b79f4029edaca94ac9e59118382af59066bc21faaeec11b40d0bbd29441e3",
+    "retrievedAt": "2026-11-28T10:09:29.734Z"
+  },
+  "pg-147": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL60358W",
+    "edition": "https://openlibrary.org/books/OL7204177M",
+    "title": "Common Sense",
+    "authors": [
+      "Thomas Paine",
+      "Thomas Paine"
+    ],
+    "coverId": 5921030,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5921030-L.jpg?default=false",
+    "sha256": "5fffafbabdee2107240e5e44a042d09862f9b16d8734e9f3f500ff551503aeae",
+    "retrievedAt": "2026-11-28T10:09:32.424Z"
+  },
+  "pg-148": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL26492W",
+    "edition": "https://openlibrary.org/books/OL7134689M",
+    "title": "The Autobiography of Benjamin Franklin",
+    "authors": [
+      "Benjamin Franklin"
+    ],
+    "coverId": 5647361,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5647361-L.jpg?default=false",
+    "sha256": "3608e425da7b5a0dca0e90bdcd475b88343cf2f9605e8dccca5831be42cf5b15",
+    "retrievedAt": "2026-11-28T10:09:35.432Z"
+  },
+  "pg-168": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL10513352W",
+    "edition": "https://openlibrary.org/books/OL43184647M",
+    "title": "The history and practice of the art of photography",
+    "authors": [
+      "Henry Hunt Snelling"
+    ],
+    "coverId": 14475398,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14475398-L.jpg?default=false",
+    "sha256": "1c70e52bcbe5425eac9b7d4a096d0164400d57540a609429471cee2dc542aa28",
+    "retrievedAt": "2026-11-28T10:09:38.283Z"
+  },
+  "pg-202": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69179W",
+    "edition": "https://openlibrary.org/books/OL44923181M",
+    "title": "My bondage and my freedom",
+    "authors": [
+      "Frederick Douglass"
+    ],
+    "coverId": 14847114,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14847114-L.jpg?default=false",
+    "sha256": "f08e49e6b42b02b4965017196ce1ab95d095a4afac1a87442acd714fd3620d9a",
+    "retrievedAt": "2026-11-28T10:09:40.212Z"
+  },
+  "pg-272": {
+    "provider": "Internet Archive",
+    "source": "https://archive.org/details/einsendbriefvomd0000luth",
+    "title": "Ein Sendbrief vom Dolmetschen = An open letter on translating",
+    "authors": [
+      "Martin Luther"
+    ],
+    "relation": "Bìa ấn bản tham khảo được lưu tại Internet Archive; bản văn trong ứng dụng theo Project Gutenberg.",
+    "imageUrl": "https://archive.org/download/einsendbriefvomd0000luth/__ia_thumb.jpg",
+    "sha256": "4c063087d0e85a25adea7e3fbcc9e55521290eb54d4bb33efe50fbfc46b418e6",
+    "retrievedAt": "2026-11-28T11:13:32.314Z"
+  },
+  "pg-273": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL795454W",
+    "edition": "https://openlibrary.org/books/OL9631453M",
+    "title": "The Smalcald Articles",
+    "authors": [
+      "Martin Luther"
+    ],
+    "coverId": 1803714,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1803714-L.jpg?default=false",
+    "sha256": "1f60f26bd2303b528a571bc99add49d4a8caf7bbd6c23da5203debe5ce351efd",
+    "retrievedAt": "2026-11-28T10:09:46.762Z"
+  },
+  "pg-274": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL795570W",
+    "title": "Luther's ninety-five theses",
+    "authors": [
+      "Martin Luther"
+    ],
+    "coverId": 560871,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/560871-L.jpg?default=false",
+    "sha256": "e3e6fb728683337623791d24bd35b51120707f067a719b3b2c40ad73a8a53bba",
+    "retrievedAt": "2026-11-28T11:10:47.166Z"
+  },
+  "pg-275": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8324925W",
+    "edition": "https://openlibrary.org/books/OL8472464M",
+    "title": "The Augsburg Confession",
+    "authors": [
+      "Philipp Melanchthon"
+    ],
+    "coverId": 1801918,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1801918-L.jpg?default=false",
+    "sha256": "4940d4690287ac55b6119a7fa8e26f2e57f7d5bc760c9feed98b767c3930bfc2",
+    "retrievedAt": "2026-11-28T10:58:59.415Z"
+  },
+  "pg-1497": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL45528036W",
+    "edition": "https://openlibrary.org/books/OL62016791M",
+    "title": "The Republic",
+    "authors": [
+      "Plato"
+    ],
+    "coverId": 15223028,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15223028-L.jpg?default=false",
+    "sha256": "4927fc6b983f4e4c19c91538ba44cc5f2b1a1737522a189eba68dc5d69518d57",
+    "retrievedAt": "2026-11-28T10:59:01.469Z"
+  },
+  "pg-1998": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL98115W",
+    "edition": "https://openlibrary.org/books/OL8422463M",
+    "title": "Thus Spake Zarathustra A book for all and none",
+    "authors": [
+      "Friedrich Nietzsche"
+    ],
+    "coverId": 756575,
+    "imageUrl": "https://covers.openlibrary.org/b/id/756575-L.jpg?default=false",
+    "sha256": "69319f9084ba5c94b47bc7e1c1b4a54617271d1e1936282d9eeb95a5d96d74c6",
+    "retrievedAt": "2026-11-28T10:09:59.888Z"
+  },
+  "pg-205": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL55649W",
+    "edition": "https://openlibrary.org/books/OL32611725M",
+    "title": "Walden",
+    "authors": [
+      "Henry David Thoreau"
+    ],
+    "coverId": 11248037,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11248037-L.jpg?default=false",
+    "sha256": "1091c5d86dbfdce3af00ba8941d8fe86c09227ff2da49f9c52267145c16dca9c",
+    "retrievedAt": "2026-11-28T10:59:04.823Z"
+  },
+  "pg-70": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL54132W",
+    "edition": "https://openlibrary.org/books/OL6598036M",
+    "title": "What Is Man? and Other Essays",
+    "authors": [
+      "Mark Twain"
+    ],
+    "coverId": 6071484,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6071484-L.jpg?default=false",
+    "sha256": "8c3dfa57b57583af88e88ca92cb9a83d9c1c886ea6ef5c98d0575057ecd0c979",
+    "retrievedAt": "2026-11-28T10:10:06.946Z"
+  },
+  "pg-71": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL34597952W",
+    "edition": "https://openlibrary.org/books/OL46915173M",
+    "title": "On the Duty of Civil Disobedience",
+    "authors": [
+      "Henry David Thoreau"
+    ],
+    "coverId": 14502962,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14502962-L.jpg?default=false",
+    "sha256": "71b43ceeb8adcc451471ae84db130287dc6dd37fbb93e3a54111b8783ec71d83",
+    "retrievedAt": "2026-11-28T10:10:09.805Z"
+  },
+  "pg-130": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL76350W",
+    "edition": "https://openlibrary.org/books/OL6474423M",
+    "title": "Orthodoxy",
+    "authors": [
+      "Gilbert Keith Chesterton"
+    ],
+    "coverId": 6268135,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6268135-L.jpg?default=false",
+    "sha256": "51021ed76fb06e1ca7f17bd43be9a157433855e7eb40bc7597cc3739bff41d87",
+    "retrievedAt": "2026-11-28T10:10:12.387Z"
+  },
+  "pg-246": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24806377W",
+    "edition": "https://openlibrary.org/books/OL7436571M",
+    "title": "The Rubaiyat of Omar Khayyam",
+    "authors": [
+      "Omar Khayyam"
+    ],
+    "coverId": 11574508,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11574508-L.jpg?default=false",
+    "sha256": "f0d094bb7520ffba3bf55e3ad725c9ece3108013fa8ee0e35370e42a421af06a",
+    "retrievedAt": "2026-11-28T10:10:15.338Z"
+  },
+  "pg-360": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL960281W",
+    "edition": "https://openlibrary.org/books/OL51733587M",
+    "title": "What Is Property?",
+    "authors": [
+      "P.-J. (Pierre-Joseph) Proudhon"
+    ],
+    "coverId": 14634202,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14634202-L.jpg?default=false",
+    "sha256": "10cc7f44bed2d4e8d852764d2cc8cc27d5ea1354781da4d100e6137bb9985439",
+    "retrievedAt": "2026-11-28T11:10:51.542Z"
+  },
+  "pg-373": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL13090106W",
+    "edition": "https://openlibrary.org/books/OL20455557M",
+    "title": "Lay Morals And Other Papers",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 6008893,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6008893-L.jpg?default=false",
+    "sha256": "98b741640f8349bfc559e5f231227d683b93213b4e2b7a7f822ac60b3d81c167",
+    "retrievedAt": "2026-11-28T10:10:21.790Z"
+  },
+  "pg-418": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL795655W",
+    "edition": "https://openlibrary.org/books/OL8536667M",
+    "title": "A Treatise on Good Works",
+    "authors": [
+      "Martin Luther"
+    ],
+    "coverId": 767574,
+    "imageUrl": "https://covers.openlibrary.org/b/id/767574-L.jpg?default=false",
+    "sha256": "6bc39a9e8ea716f3223eeeb07eb0bdc38cad94998ca84829ecb269fee3fab384",
+    "retrievedAt": "2026-11-28T10:10:24.535Z"
+  },
+  "pg-439": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL262566W",
+    "edition": "https://openlibrary.org/books/OL13499008M",
+    "title": "The Vital Message",
+    "authors": [
+      "Arthur Conan Doyle"
+    ],
+    "coverId": 9987819,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9987819-L.jpg?default=false",
+    "sha256": "b67fefb1b3c502f15414b88ad986da0f288b68f99d0178e247bf40a205073a89",
+    "retrievedAt": "2026-11-28T10:10:27.504Z"
+  },
+  "pg-455": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24362138W",
+    "edition": "https://openlibrary.org/books/OL32260546M",
+    "title": "The University of Hard Knocks",
+    "authors": [
+      "Ralph Albert Parlette"
+    ],
+    "coverId": 10889716,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10889716-L.jpg?default=false",
+    "sha256": "9165a7f9ba30dcd49f044d497986e4afe369459fec241b07a432f7430e3c0602",
+    "retrievedAt": "2026-11-28T10:10:30.589Z"
+  },
+  "pg-470": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL76482W",
+    "edition": "https://openlibrary.org/books/OL8408307M",
+    "title": "Heretics",
+    "authors": [
+      "Gilbert Keith Chesterton"
+    ],
+    "coverId": 1754959,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1754959-L.jpg?default=false",
+    "sha256": "ee7462d7e0c2da2d73f903ebde1edc15f31b129e83cf340ca50ad26cdf1a384a",
+    "retrievedAt": "2026-11-28T10:10:33.452Z"
+  },
+  "pg-575": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL20440447W",
+    "edition": "https://openlibrary.org/books/OL27663793M",
+    "title": "The Essays or Counsels, Civil and Moral",
+    "authors": [
+      "Francis Bacon"
+    ],
+    "coverId": 9106534,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9106534-L.jpg?default=false",
+    "sha256": "e6385e12fd3cff861329c66a6ee7928d537a2226efd873f93c5a01cf21b0f1c4",
+    "retrievedAt": "2026-11-28T10:59:09.929Z"
+  },
+  "pg-586": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8307000W",
+    "edition": "https://openlibrary.org/books/OL11645493M",
+    "title": "Religio Medici, Hydriotaphia, and the Letter to a Friend",
+    "authors": [
+      "Thomas Browne"
+    ],
+    "coverId": 2746930,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2746930-L.jpg?default=false",
+    "sha256": "36d8b7b9f0300f6af6dd6fd682ba73bd8302f23bf005c026c3bc61fa1dd5d830",
+    "retrievedAt": "2026-11-28T10:10:40.352Z"
+  },
+  "pg-608": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL810614W",
+    "edition": "https://openlibrary.org/books/OL37800424M",
+    "title": "Areopagitica",
+    "authors": [
+      "John Milton"
+    ],
+    "coverId": 12707922,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12707922-L.jpg?default=false",
+    "sha256": "14330772a30a7b5af482d22e64d39501a7ca5457d638af6b449414d8d9981d9e",
+    "retrievedAt": "2026-11-28T10:59:12.781Z"
+  },
+  "pg-621": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL17420496W",
+    "edition": null,
+    "title": "The Varieties Of Religious Experience A Study In Human Nature",
+    "authors": [
+      "William James"
+    ],
+    "coverId": 7543486,
+    "imageUrl": "https://covers.openlibrary.org/b/id/7543486-L.jpg?default=false",
+    "sha256": "d42815a39898f43604b5421905ad84eb68acd9de350ca718625a1c12f3131cb2",
+    "retrievedAt": "2026-11-28T10:10:46.086Z"
+  },
+  "pg-626": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8718181W",
+    "edition": "https://openlibrary.org/books/OL8410502M",
+    "title": "The Love of Books.   The Philobiblon of Richard De Bury",
+    "authors": [
+      "Richard de Bury"
+    ],
+    "coverId": 1758119,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1758119-L.jpg?default=false",
+    "sha256": "d40b722a699b934dedcfb8a17f78ff9d7b25e2eb22b1ec46b2063439fdcc8475",
+    "retrievedAt": "2026-11-28T10:10:49.295Z"
+  },
+  "pg-652": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24523556W",
+    "edition": "https://openlibrary.org/books/OL32501999M",
+    "title": "Rasselas, Prince of Abyssinia",
+    "authors": [
+      "Samuel Johnson"
+    ],
+    "coverId": 11154509,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11154509-L.jpg?default=false",
+    "sha256": "eaaeb5749567819c5c8159041c6640ec8a2c5088f8c3986bf658434952e53c5a",
+    "retrievedAt": "2026-11-28T10:59:15.605Z"
+  },
+  "pg-683": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL19804974W",
+    "edition": "https://openlibrary.org/books/OL20615468M",
+    "title": "The compleat angler",
+    "authors": [
+      "Izaak Walton",
+      "Charles Cotton "
+    ],
+    "coverId": 8603301,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8603301-L.jpg?default=false",
+    "sha256": "b0573b09dbdcb13e2613d74edb4a4f4b892258d276a9ec105c8b3201b63780fc",
+    "retrievedAt": "2026-11-28T10:10:56.266Z"
+  },
+  "pg-695": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1130064W",
+    "edition": "https://openlibrary.org/books/OL23412953M",
+    "title": "Glaucus, or, The wonders of the shore",
+    "authors": [
+      "Charles Kingsley"
+    ],
+    "coverId": 6136650,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6136650-L.jpg?default=false",
+    "sha256": "25549c1fe3f3c8f42c6f19dd04ee5378b524dd049f13904fee4657cefc1d45bd",
+    "retrievedAt": "2026-11-28T10:10:59.038Z"
+  },
+  "pg-97": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL118388W",
+    "edition": "https://openlibrary.org/books/OL23189553M",
+    "title": "Flatland",
+    "authors": [
+      "Edwin Abbott Abbott"
+    ],
+    "coverId": 10069547,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10069547-L.jpg?default=false",
+    "sha256": "dc8550f535d408edb971c0a89784ff2d8a03a9e55770939f3471936d71961108",
+    "retrievedAt": "2026-11-28T10:11:04.310Z"
+  },
+  "pg-944": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL21487166W",
+    "edition": "https://openlibrary.org/books/OL29116999M",
+    "title": "The Voyage of the Beagle",
+    "authors": [
+      "Charles Darwin"
+    ],
+    "coverId": 10375623,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10375623-L.jpg?default=false",
+    "sha256": "ead32ec62cc3254b7652bfe8f4b2579176c9355a468f1ffc1e6296d59f49438a",
+    "retrievedAt": "2026-11-28T10:11:07.014Z"
+  },
+  "pg-1043": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL253047W",
+    "edition": "https://openlibrary.org/books/OL9864741M",
+    "title": "The Story of Evolution",
+    "authors": [
+      "Joseph McCabe"
+    ],
+    "coverId": 1844031,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1844031-L.jpg?default=false",
+    "sha256": "d1814b019141fd5f2a1aa60806b0256785332c670a1e4894a12c9a4c847ca6f3",
+    "retrievedAt": "2026-11-28T10:11:09.647Z"
+  },
+  "pg-1176": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15391956W",
+    "edition": "https://openlibrary.org/books/OL4225396M",
+    "title": "On horsemanship",
+    "authors": [
+      "Xenophon"
+    ],
+    "coverId": 4376582,
+    "imageUrl": "https://covers.openlibrary.org/b/id/4376582-L.jpg?default=false",
+    "sha256": "ab0ddacfa8323dc511f94c400fb855b338e3c3dec8ab23c6426dfb110f77be2e",
+    "retrievedAt": "2026-11-28T10:11:12.291Z"
+  },
+  "pg-1185": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1398327W",
+    "edition": "https://openlibrary.org/books/OL7097950M",
+    "title": "History of the conflict between religion and science",
+    "authors": [
+      "John William Draper",
+      "Nicolás Salmerón y Alonso"
+    ],
+    "coverId": 5617753,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5617753-L.jpg?default=false",
+    "sha256": "6e6a37672fe4c1d02a6a3fd40e26f743aed677c983e9866894ccdd306e8d52d6",
+    "retrievedAt": "2026-11-28T10:11:15.106Z"
+  },
+  "pg-1216": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3013389W",
+    "title": "Decline of Science in England",
+    "authors": [
+      "Charles Babbage"
+    ],
+    "coverId": 2757199,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/2757199-L.jpg?default=false",
+    "sha256": "be866d5f55ed573728a4487b5b1752318868c05afff2c0df4b878ceaac0c1225",
+    "retrievedAt": "2026-11-28T11:10:54.092Z"
+  },
+  "pg-1225": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1523353W",
+    "edition": "https://openlibrary.org/books/OL7043299M",
+    "title": "Faraday as a discoverer",
+    "authors": [
+      "John Tyndall"
+    ],
+    "coverId": 5571507,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5571507-L.jpg?default=false",
+    "sha256": "743ef583186b2168459097bd125572a3c6cfe626b69e9cf4d31cdfa96848ae83",
+    "retrievedAt": "2026-11-28T10:11:22.344Z"
+  },
+  "pg-1227": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL26130202W",
+    "edition": "https://openlibrary.org/books/OL35268220M",
+    "title": "The Expression of the Emotions in Man and Animals",
+    "authors": [
+      "Charles Darwin"
+    ],
+    "coverId": 12082158,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12082158-L.jpg?default=false",
+    "sha256": "c7203895bcf2cf6077c6e0d8fe8de84cabeb0e79dd340f81ae305351e7d41ae8",
+    "retrievedAt": "2026-11-28T10:11:25.765Z"
+  },
+  "pg-1228": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24541557W",
+    "edition": "https://openlibrary.org/books/OL32531059M",
+    "title": "On the Origin of Species by Means of Natural Selection, or, The Preservation of Favoured Races in the Struggle for Life",
+    "authors": [
+      "Charles Darwin"
+    ],
+    "coverId": 11180877,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11180877-L.jpg?default=false",
+    "sha256": "f46045374437b65756e842c39a255f2bd86ecaa2751072dc6184f894a650d7e3",
+    "retrievedAt": "2026-11-28T10:11:29.459Z"
+  },
+  "pg-1271": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL7106911W",
+    "edition": "https://openlibrary.org/books/OL8411711M",
+    "title": "Bygone Beliefs",
+    "authors": [
+      "H. Stanley Redgrove"
+    ],
+    "coverId": 1759454,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1759454-L.jpg?default=false",
+    "sha256": "429ef82ef2f08740b0e12dd4895740e95b0a0882130c1d7fc536a6ead6a1281c",
+    "retrievedAt": "2026-11-28T10:59:20.650Z"
+  },
+  "pg-1315": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1102944W",
+    "edition": "https://openlibrary.org/books/OL11876169M",
+    "title": "Autobiography and Selected Essays",
+    "authors": [
+      "Thomas Henry Huxley"
+    ],
+    "coverId": 2837796,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2837796-L.jpg?default=false",
+    "sha256": "a01510d9d23236b66b005db8466a21beee6344667e73349caca66b2d2b9c4aa7",
+    "retrievedAt": "2026-11-28T10:11:36.032Z"
+  },
+  "pg-1486": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1100411W",
+    "edition": "https://openlibrary.org/books/OL7145480M",
+    "title": "The unseen world, and other essays",
+    "authors": [
+      "John Fiske"
+    ],
+    "coverId": 5704468,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5704468-L.jpg?default=false",
+    "sha256": "923f0356e660d8752a6a0d2666c0e1de45bee584ca59257525d0ef0d2efcc033",
+    "retrievedAt": "2026-11-28T10:11:38.928Z"
+  },
+  "pg-1697": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1130053W",
+    "edition": "https://openlibrary.org/books/OL23627445M",
+    "title": "Madam How and Lady Why, or, First lessons in earth lore for children",
+    "authors": [
+      "Charles Kingsley"
+    ],
+    "coverId": 6016967,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6016967-L.jpg?default=false",
+    "sha256": "fba69b088e4137875b6c9bff5d3fd4d2f7a3a88caca238b4098d1731647b3ef8",
+    "retrievedAt": "2026-11-28T10:11:41.613Z"
+  },
+  "pg-1705": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8643340W",
+    "edition": "https://openlibrary.org/books/OL11975666M",
+    "title": "A History of Science Volume 1",
+    "authors": [
+      "Henry Smith Williams M.D. LL.D."
+    ],
+    "coverId": 2890646,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2890646-L.jpg?default=false",
+    "sha256": "15ba2b8a7efdb96f569eccc36745cda23fbd427c97010bd008116c9f97ad2091",
+    "retrievedAt": "2026-11-28T10:11:44.434Z"
+  },
+  "pg-1706": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8643341W",
+    "edition": "https://openlibrary.org/books/OL11975739M",
+    "title": "A History of Science Volume 2",
+    "authors": [
+      "Henry Smith Williams M.D. LL.D."
+    ],
+    "coverId": 2890719,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2890719-L.jpg?default=false",
+    "sha256": "3cf40cb680b6486929a84880c36759bb5df7d5f37ce6fa752a9102ea8359fb5f",
+    "retrievedAt": "2026-11-28T10:11:47.297Z"
+  },
+  "pg-1707": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8643342W",
+    "edition": "https://openlibrary.org/books/OL11975740M",
+    "title": "A History of Science Volume 3",
+    "authors": [
+      "Henry Smith Williams M.D. LL.D."
+    ],
+    "coverId": 2890720,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2890720-L.jpg?default=false",
+    "sha256": "bfc4a5de883c9360361ec5afb82208b7ae6bb3e922c161de4ff5588879bd43d4",
+    "retrievedAt": "2026-11-28T10:11:49.618Z"
+  },
+  "pg-1708": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8643343W",
+    "edition": "https://openlibrary.org/books/OL11975741M",
+    "title": "A History of Science Volume 4",
+    "authors": [
+      "Henry Smith Williams M.D. LL.D."
+    ],
+    "coverId": 2890721,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2890721-L.jpg?default=false",
+    "sha256": "fbf26a4a7ea916ff0bfa807b4d3d237795bfbea5dfcbb8d4d7fba24ace23d552",
+    "retrievedAt": "2026-11-28T10:11:51.932Z"
+  },
+  "pg-1887": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1809425W",
+    "edition": "https://openlibrary.org/books/OL22895151M",
+    "title": "The Life of the Spider",
+    "authors": [
+      "Jean-Henri Fabre",
+      "Alexander de Mattos"
+    ],
+    "coverId": 6060040,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6060040-L.jpg?default=false",
+    "sha256": "d4a5cfd12ed41fe25b35fafff16aeb5b2a7091069c3214a89970188e03e4984d",
+    "retrievedAt": "2026-11-28T10:11:54.577Z"
+  },
+  "pg-1909": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1558761W",
+    "edition": "https://openlibrary.org/books/OL11646397M",
+    "title": "Darwin and Modern Science",
+    "authors": [
+      "A. C. Seward"
+    ],
+    "coverId": 2747950,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2747950-L.jpg?default=false",
+    "sha256": "95f03c207b97ffb3115db484bb8301ebaedd3802a189ddf2f6618b1fe8661974",
+    "retrievedAt": "2026-11-28T10:59:21.702Z"
+  },
+  "pg-1934": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL575442W",
+    "edition": "https://openlibrary.org/books/OL1546348M",
+    "title": "Songs of innocence and of experience",
+    "authors": [
+      "William Blake"
+    ],
+    "coverId": 441955,
+    "imageUrl": "https://covers.openlibrary.org/b/id/441955-L.jpg?default=false",
+    "sha256": "830b19eebf0c4631e94e3ede0c8e441f2f440552f10d7b907c1cdf72dad5aba7",
+    "retrievedAt": "2026-11-28T10:12:01.337Z"
+  },
+  "pg-20": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL810991W",
+    "edition": "https://openlibrary.org/books/OL20425649M",
+    "title": "Paradise Lost",
+    "authors": [
+      "John Milton"
+    ],
+    "coverId": 5992814,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5992814-L.jpg?default=false",
+    "sha256": "b72fa6670280dad3237752c18c380a7ee5e04cdaa050f893d7665d84a59e39c7",
+    "retrievedAt": "2026-11-28T10:12:04.755Z"
+  },
+  "pg-58": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL810987W",
+    "edition": "https://openlibrary.org/books/OL13564188M",
+    "title": "Paradise Regained",
+    "authors": [
+      "John Milton"
+    ],
+    "coverId": 8245154,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8245154-L.jpg?default=false",
+    "sha256": "5b805bf04ea813ce11d16748b00ae6570ac16069e2a06a90be614271481f6a05",
+    "retrievedAt": "2026-11-28T10:12:07.553Z"
+  },
+  "pg-100": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24418304W",
+    "edition": "https://openlibrary.org/books/OL32343517M",
+    "title": "The Complete Works of William Shakespeare",
+    "authors": [
+      "William Shakespeare"
+    ],
+    "coverId": 10965199,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10965199-L.jpg?default=false",
+    "sha256": "6df22ddde7934464a29e40444bc17eb0cb7a9d6b7643faa9d71797cabd976c5c",
+    "retrievedAt": "2026-11-28T10:12:10.282Z"
+  },
+  "pg-109": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL482390W",
+    "edition": "https://openlibrary.org/books/OL1534076M",
+    "title": "Renascence, and other poems",
+    "authors": [
+      "Edna St. Vincent Millay"
+    ],
+    "coverId": 310964,
+    "imageUrl": "https://covers.openlibrary.org/b/id/310964-L.jpg?default=false",
+    "sha256": "a6b58ad06c4143aab1328f6d887dd29edc99aea7d7c53d5abae8d577e7e193df",
+    "retrievedAt": "2026-11-28T10:12:13.129Z"
+  },
+  "pg-151": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24634767W",
+    "edition": "https://openlibrary.org/books/OL32689346M",
+    "title": "The Rime Of The Ancient Mariner",
+    "authors": [
+      "Samuel Taylor Coleridge"
+    ],
+    "coverId": 11313826,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11313826-L.jpg?default=false",
+    "sha256": "4a817ab6cab0aa42f0861e2dcd03f0e503efc942eb5ca20ebd5e670abacebdf0",
+    "retrievedAt": "2026-11-28T10:12:16.489Z"
+  },
+  "pg-213": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3192163W",
+    "edition": "https://openlibrary.org/books/OL9838734M",
+    "title": "The man from Snowy River",
+    "authors": [
+      "Andrew Barton 'Banjo' Paterson"
+    ],
+    "coverId": 5019087,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5019087-L.jpg?default=false",
+    "sha256": "c780c8af408e6f0a8bdce0306b3a197dccb67d7121af0617bf9d0dc03c9b9b09",
+    "retrievedAt": "2026-11-28T10:12:19.050Z"
+  },
+  "pg-214": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1230157W",
+    "edition": "https://openlibrary.org/books/OL7070861M",
+    "title": "In the Days When the World Was Wide and Other Verses",
+    "authors": [
+      "Henry Lawson"
+    ],
+    "coverId": 5594179,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5594179-L.jpg?default=false",
+    "sha256": "62dcdb3b2ac1439622be238cbf3a3b00b8e65281467497e3a4c78516027254f9",
+    "retrievedAt": "2026-11-28T10:12:22.011Z"
+  },
+  "pg-230": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL33052851W",
+    "edition": "https://openlibrary.org/books/OL44916233M",
+    "title": "The Bucolics and Eclogues",
+    "authors": [
+      "Publius Vergilius Maro"
+    ],
+    "coverId": 13115898,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13115898-L.jpg?default=false",
+    "sha256": "2434462c445b494f5e9605135dff8b2ec40403d4181396c8b408e59b4ba155c4",
+    "retrievedAt": "2026-11-28T10:59:22.870Z"
+  },
+  "pg-232": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15237196W",
+    "title": "The Georgics of Virgil translated by Thomas Neville, ..",
+    "authors": [
+      "Virgil"
+    ],
+    "coverId": 2810356,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/2810356-L.jpg?default=false",
+    "sha256": "5d8daf6221b67be971ef8b8c11226bb5049069251a980b58277766caab01c8f5",
+    "retrievedAt": "2026-11-28T11:10:56.450Z"
+  },
+  "pg-257": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL279290W",
+    "edition": "https://openlibrary.org/books/OL7592494M",
+    "title": "Troilus and Criseyde",
+    "authors": [
+      "Geoffrey Chaucer"
+    ],
+    "coverId": 297680,
+    "imageUrl": "https://covers.openlibrary.org/b/id/297680-L.jpg?default=false",
+    "sha256": "8d066d8f76af3fbeaa39f63abd1ab3897f8eaa4f5f98a1aa0897adf594f4b50e",
+    "retrievedAt": "2026-11-28T10:12:31.691Z"
+  },
+  "pg-258": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL25291654W",
+    "edition": "https://openlibrary.org/books/OL33870237M",
+    "title": "Poems by Adam Lindsay Gordon",
+    "authors": [
+      "Adam Lindsay Gordon"
+    ],
+    "coverId": 11983679,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11983679-L.jpg?default=false",
+    "sha256": "eb38cb1bea4c2f7e18ffd3907cd0275162be42a52a086dc1361937763fd57efc",
+    "retrievedAt": "2026-11-28T10:12:34.510Z"
+  },
+  "pg-260": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL634451W",
+    "edition": "https://openlibrary.org/books/OL7089782M",
+    "title": "An introduction to the study of Robert Browning's poetry",
+    "authors": [
+      "Robert Browning"
+    ],
+    "coverId": 5610574,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5610574-L.jpg?default=false",
+    "sha256": "487b1641def1697c1e670d314980d813603d52284f5e6d8ba8317b0681d2bdd9",
+    "retrievedAt": "2026-11-28T10:12:37.535Z"
+  },
+  "pg-261": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2249098W",
+    "edition": "https://openlibrary.org/books/OL4746671M",
+    "title": "A dome of many-coloured glass",
+    "authors": [
+      "Amy Lowell"
+    ],
+    "coverId": 4619051,
+    "imageUrl": "https://covers.openlibrary.org/b/id/4619051-L.jpg?default=false",
+    "sha256": "c56dcd839a29a8e5d6d3517dd942d607bbdb8724bd59bc3113609b45d0530319",
+    "retrievedAt": "2026-11-28T10:12:40.384Z"
+  },
+  "pg-262": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15717459W",
+    "edition": "https://openlibrary.org/books/OL7056561M",
+    "title": "The collected poems of Rupert Brooke",
+    "authors": [
+      "Brooke, Rupert"
+    ],
+    "coverId": 5582490,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5582490-L.jpg?default=false",
+    "sha256": "ffce9b956a48722c95eca90e0908c326f2631d1fd4fba159a648f9265a8bc9bc",
+    "retrievedAt": "2026-11-28T10:12:43.256Z"
+  },
+  "pg-263": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL10646080W",
+    "edition": "https://openlibrary.org/books/OL32252124M",
+    "title": "Trees and other poems",
+    "authors": [
+      "Joyce Kilmer"
+    ],
+    "coverId": 10882092,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10882092-L.jpg?default=false",
+    "sha256": "34eccef941920fa9cf14344a3720681bbafb2090e74c95fe11fa0e0cffe8b00f",
+    "retrievedAt": "2026-11-28T10:12:45.905Z"
+  },
+  "pg-264": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3495837W",
+    "edition": "https://openlibrary.org/books/OL6602922M",
+    "title": "Main street, and other poems",
+    "authors": [
+      "Joyce Kilmer"
+    ],
+    "coverId": 5838300,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5838300-L.jpg?default=false",
+    "sha256": "049e80ac18a03e031b1eaf247401607839ed80c88f7397e7bdcd5ec456c41e35",
+    "retrievedAt": "2026-11-28T10:12:48.407Z"
+  },
+  "pg-266": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3646652W",
+    "edition": "https://openlibrary.org/books/OL7117904M",
+    "title": "Confessio amantis",
+    "authors": [
+      "John Gower",
+      "Sian Echard",
+      "Claire Fanger"
+    ],
+    "coverId": 5633784,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5633784-L.jpg?default=false",
+    "sha256": "1ab7239786b0f1d4bb8cfbb2aceadfc89f7648725045c7bc255a23d7efe69a7a",
+    "retrievedAt": "2026-11-28T10:12:53.651Z"
+  },
+  "pg-301": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8271329W",
+    "edition": "https://openlibrary.org/books/OL8877753M",
+    "title": "The Ballad of Reading Gaol",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 1990809,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1990809-L.jpg?default=false",
+    "sha256": "e4450f05c9afc97a8dabe6ee4962bf42631294e0b8913ec5b5406844b83383fd",
+    "retrievedAt": "2026-11-28T10:12:56.771Z"
+  },
+  "pg-304": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3192161W",
+    "edition": "https://openlibrary.org/books/OL11677129M",
+    "title": "Rio Grande's last race and other verses",
+    "authors": [
+      "Andrew Barton 'Banjo' Paterson"
+    ],
+    "coverId": 2753101,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2753101-L.jpg?default=false",
+    "sha256": "ee48c3229f2c8aa1cc0b69a3a06a8874e5d6e4fd8ea289a4402965d44eeead20",
+    "retrievedAt": "2026-11-28T10:12:59.473Z"
+  },
+  "pg-31": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL43851W",
+    "edition": "https://openlibrary.org/books/OL7355027M",
+    "title": "The Theban plays",
+    "authors": [
+      "Sophocles"
+    ],
+    "coverId": 103598,
+    "imageUrl": "https://covers.openlibrary.org/b/id/103598-L.jpg?default=false",
+    "sha256": "19af8c81f8a888a82f82f8e2bc1c5fb10f2df90e794278961153d118664637af",
+    "retrievedAt": "2026-11-28T10:59:28.106Z"
+  },
+  "pg-383": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL20528950W",
+    "edition": "https://openlibrary.org/books/OL27770158M",
+    "title": "She Stoops to Conquer; Or, The Mistakes of a Night A Comedy",
+    "authors": [
+      "Oliver Goldsmith"
+    ],
+    "coverId": 9179180,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9179180-L.jpg?default=false",
+    "sha256": "bfdfabefde9c0307db571fb391b1d47245780d012212ecb021bfb55dd56c6cb9",
+    "retrievedAt": "2026-11-28T10:13:06.264Z"
+  },
+  "pg-554": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL5956284W",
+    "edition": "https://openlibrary.org/books/OL5315790M",
+    "title": "The contrast",
+    "authors": [
+      "Tyler, Royall"
+    ],
+    "coverId": 4747885,
+    "imageUrl": "https://covers.openlibrary.org/b/id/4747885-L.jpg?default=false",
+    "sha256": "4e498933a68210c0dd47e6e866289523b2450a318883acab17b7e7dd8b3d037a",
+    "retrievedAt": "2026-11-28T10:13:08.941Z"
+  },
+  "pg-573": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL31379475W",
+    "edition": "https://openlibrary.org/books/OL58705058M",
+    "title": "Tales from Shakespeare",
+    "authors": [
+      "Charles and Mary Lamb"
+    ],
+    "coverId": 15074510,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15074510-L.jpg?default=false",
+    "sha256": "6f9fa72851eabb56342a58c2dea9d7af96bd4aff94b879decb551994e17fc32b",
+    "retrievedAt": "2026-11-28T10:13:11.876Z"
+  },
+  "pg-779": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL45757W",
+    "edition": "https://openlibrary.org/books/OL17628204M",
+    "title": "Doctor Faustus",
+    "authors": [
+      "Christopher Marlowe"
+    ],
+    "coverId": 8237009,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8237009-L.jpg?default=false",
+    "sha256": "9eea2e11cddf74f606174bd2c8464165e40a22d10c4f571385d1d02f3fb2fcbe",
+    "retrievedAt": "2026-11-28T10:59:31.174Z"
+  },
+  "pg-790": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14877446W",
+    "edition": "https://openlibrary.org/books/OL12394079M",
+    "title": "Lady Windermere's Fan",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 3075636,
+    "imageUrl": "https://covers.openlibrary.org/b/id/3075636-L.jpg?default=false",
+    "sha256": "c155d2fa96a667dfbf978b37d99a771e7334eb64802670f732e832048a5650b6",
+    "retrievedAt": "2026-11-28T10:13:18.465Z"
+  },
+  "pg-808": {
+    "provider": "Internet Archive",
+    "source": "https://archive.org/details/completeplaysofg0000vari_u0l0",
+    "title": "The Complete Plays of Gilbert and Sullivan",
+    "authors": [
+      "W. S. (William Schwenck) Gilbert"
+    ],
+    "relation": "Bìa ấn bản tham khảo được lưu tại Internet Archive; bản văn trong ứng dụng theo Project Gutenberg.",
+    "imageUrl": "https://archive.org/download/completeplaysofg0000vari_u0l0/__ia_thumb.jpg",
+    "sha256": "806866c05f2383bdd7f0306a8a12d737c2d17cdbff6c2dc9e5a4879eb4e0d68b",
+    "retrievedAt": "2026-11-28T11:13:40.396Z"
+  },
+  "pg-811": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL45757W",
+    "edition": "https://openlibrary.org/books/OL17628204M",
+    "title": "Doctor Faustus",
+    "authors": [
+      "Christopher Marlowe"
+    ],
+    "coverId": 8237009,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8237009-L.jpg?default=false",
+    "sha256": "9eea2e11cddf74f606174bd2c8464165e40a22d10c4f571385d1d02f3fb2fcbe",
+    "retrievedAt": "2026-11-28T10:59:36.503Z"
+  },
+  "pg-844": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL27776452W",
+    "edition": "https://openlibrary.org/books/OL9694914M",
+    "title": "The Importance of Being Earnest",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 1260453,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1260453-L.jpg?default=false",
+    "sha256": "2c2b0192721a45ea7db12c9695ee8f59d14893ce8d6382d316febbd8026895ce",
+    "retrievedAt": "2026-11-28T10:13:29.779Z"
+  },
+  "pg-854": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14877870W",
+    "edition": "https://openlibrary.org/books/OL7357213M",
+    "title": "A Woman of No Importance",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 8245246,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8245246-L.jpg?default=false",
+    "sha256": "a22dfadb90300beebfa3db9a3d0ef283f4f714219816ae5486dd5a982fd8e2c4",
+    "retrievedAt": "2026-11-28T10:13:32.814Z"
+  },
+  "pg-875": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14877860W",
+    "edition": "https://openlibrary.org/books/OL8490279M",
+    "title": "The Duchess of Padua",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 1811920,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1811920-L.jpg?default=false",
+    "sha256": "95e88f090d9dc64a040b396cc54082991c146fe5ef492c0b487823ce77079b82",
+    "retrievedAt": "2026-11-28T10:13:35.764Z"
+  },
+  "pg-885": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14877875W",
+    "edition": "https://openlibrary.org/books/OL7171941M",
+    "title": "An Ideal Husband",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "coverId": 8243333,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8243333-L.jpg?default=false",
+    "sha256": "e64416c3408b38457eca09c6ff7139f2624923572c05d314a9dff0cdebd634ea",
+    "retrievedAt": "2026-11-28T10:13:38.606Z"
+  },
+  "pg-901": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL45755W",
+    "edition": "https://openlibrary.org/books/OL19591695M",
+    "title": "The Jew of Malta",
+    "authors": [
+      "Christopher Marlowe"
+    ],
+    "coverId": 5482197,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5482197-L.jpg?default=false",
+    "sha256": "05fe20b27551387cf3a1e658dde482fd1a4569bacc91d4ba4d003cee09c621a8",
+    "retrievedAt": "2026-11-28T10:13:41.131Z"
+  },
+  "pg-905": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL197835W",
+    "edition": "https://openlibrary.org/books/OL11682220M",
+    "title": "Within the Law",
+    "authors": [
+      "Marvin Dana"
+    ],
+    "coverId": 2758152,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2758152-L.jpg?default=false",
+    "sha256": "e8f72910741b61b41b6d78f4c1687358ac8848be8a869bf6089130a71b7df6a5",
+    "retrievedAt": "2026-11-28T10:13:45.276Z"
+  },
+  "pg-943": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1066021W",
+    "edition": "https://openlibrary.org/books/OL12762156M",
+    "title": "Misalliance",
+    "authors": [
+      "George Bernard Shaw"
+    ],
+    "coverId": 3221743,
+    "imageUrl": "https://covers.openlibrary.org/b/id/3221743-L.jpg?default=false",
+    "sha256": "39acc0a643d6cffa2e97edd31aa05fd09937c9eb96b2f4ff94c104fe187ba969",
+    "retrievedAt": "2026-11-28T10:13:48.209Z"
+  },
+  "pg-994": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL27930W",
+    "edition": "https://openlibrary.org/books/OL7044349M",
+    "title": "Riders to the sea",
+    "authors": [
+      "J. M. Synge"
+    ],
+    "coverId": 5572394,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5572394-L.jpg?default=false",
+    "sha256": "8352909d91d97c5d8bed932a4764c118e0f7f6117d9f11ce97c3b032a3fdf2b8",
+    "retrievedAt": "2026-11-28T10:59:37.572Z"
+  },
+  "pg-1050": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1066389W",
+    "edition": "https://openlibrary.org/books/OL27610408M",
+    "title": "The dark lady of the sonnets",
+    "authors": [
+      "George Bernard Shaw"
+    ],
+    "coverId": 9060076,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9060076-L.jpg?default=false",
+    "sha256": "98fdda4ed2c3627d0dc3dedc20ad6ba520f2c441083bfeacf18f94db54fb6c2f",
+    "retrievedAt": "2026-11-28T10:13:54.839Z"
+  },
+  "pg-1094": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL412820W",
+    "edition": "https://openlibrary.org/books/OL11685363M",
+    "title": "Tamburlaine the Great  Part 1",
+    "authors": [
+      "Christopher Marlowe"
+    ],
+    "coverId": 2761325,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2761325-L.jpg?default=false",
+    "sha256": "77a9fc87963f8f7ebaf2fe02170f5abce59ef7665b8db8549dcbb15e6681c1e5",
+    "retrievedAt": "2026-11-28T10:13:57.332Z"
+  },
+  "pg-1097": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1066086W",
+    "edition": "https://openlibrary.org/books/OL12629467M",
+    "title": "Mrs. Warren's Profession",
+    "authors": [
+      "George Bernard Shaw"
+    ],
+    "coverId": 3145794,
+    "imageUrl": "https://covers.openlibrary.org/b/id/3145794-L.jpg?default=false",
+    "sha256": "5bfc7cfb7ea2be78985835a52e67e81183796425aac6f06a770c2e8e4213c249",
+    "retrievedAt": "2026-11-28T10:14:00.771Z"
+  },
+  "pg-1100": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL25532590W",
+    "title": "Henry VI, Part 1",
+    "authors": [
+      "William Shakespeare"
+    ],
+    "coverId": 12028971,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12028971-L.jpg?default=false",
+    "sha256": "d32c293f1d2d0ec60d55cf2560b1b68d9ae6445a31e9c67b247d13b61d9a6708",
+    "retrievedAt": "2026-11-28T11:10:59.206Z"
+  },
+  "pg-138": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1429860W",
+    "edition": "https://openlibrary.org/books/OL7017761M",
+    "title": "George Sand: some aspects of her life and writings",
+    "authors": [
+      "René Doumic"
+    ],
+    "coverId": 5739121,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5739121-L.jpg?default=false",
+    "sha256": "af7b4794420b68b600e3b063b44ce25efab77967ec2a84cff1a401bb1840ba36",
+    "retrievedAt": "2026-11-28T10:14:08.154Z"
+  },
+  "pg-280": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1833185W",
+    "edition": "https://openlibrary.org/books/OL8881893M",
+    "title": "Records of a Family of Engineers",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 1993632,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1993632-L.jpg?default=false",
+    "sha256": "899691a0f9794d18fcf75b6e50b84df38d4752c657a7efbe07aaafb98c4865ca",
+    "retrievedAt": "2026-11-28T10:14:11.832Z"
+  },
+  "pg-318": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL144798W",
+    "edition": "https://openlibrary.org/books/OL33331761M",
+    "title": "John Barleycorn",
+    "authors": [
+      "Jack London"
+    ],
+    "coverId": 11954493,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11954493-L.jpg?default=false",
+    "sha256": "dc1780344f32e1fe645dc2fc3737c01375172d44267e78c3795b142a32f29f35",
+    "retrievedAt": "2026-11-28T10:14:14.682Z"
+  },
+  "pg-333": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL6670752W",
+    "edition": "https://openlibrary.org/books/OL6726692M",
+    "title": "Robert Louis Stevenson",
+    "authors": [
+      "Sir Walter Alexander Raleigh"
+    ],
+    "coverId": 5852614,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5852614-L.jpg?default=false",
+    "sha256": "914406d6da6dc2273e07ce44b10b56e59e23f88940e68d1e9063dada00e7ab64",
+    "retrievedAt": "2026-11-28T10:14:17.704Z"
+  },
+  "pg-336": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8080717W",
+    "edition": "https://openlibrary.org/books/OL8491333M",
+    "title": "Indian Heroes and Great Chieftains",
+    "authors": [
+      "Charles A. Eastman"
+    ],
+    "coverId": 765600,
+    "imageUrl": "https://covers.openlibrary.org/b/id/765600-L.jpg?default=false",
+    "sha256": "b2954a0c68cda2697abcdf05aef314f185a283af1a095386f2a43ba6f7dc2bc7",
+    "retrievedAt": "2026-11-28T10:14:20.604Z"
+  },
+  "pg-337": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8080716W",
+    "edition": "https://openlibrary.org/books/OL9308508M",
+    "title": "Indian Boyhood",
+    "authors": [
+      "Charles A. Eastman"
+    ],
+    "coverId": 1846585,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1846585-L.jpg?default=false",
+    "sha256": "488b1566117e5d3718d5e7eef501901f90b9f34884accfbac521665d98fb0e8a",
+    "retrievedAt": "2026-11-28T10:14:23.565Z"
+  },
+  "pg-342": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL461995W",
+    "title": "Margaret Ogilvy, and others",
+    "authors": [
+      "J. M. (James Matthew) Barrie"
+    ],
+    "coverId": 5748062,
+    "relation": "Bìa tuyển tập có chứa Margaret Ogilvy.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/5748062-L.jpg?default=false",
+    "sha256": "2d5fe1b8946e270a321473ca0ab98be6ba1d1da78de1145576df1a2442372f0f",
+    "retrievedAt": "2026-11-28T11:11:01.731Z"
+  },
+  "pg-354": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3508055W",
+    "edition": "https://openlibrary.org/books/OL13445303M",
+    "title": "The Story of a Pioneer",
+    "authors": [
+      "Anna Howard Shaw"
+    ],
+    "coverId": 5926858,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5926858-L.jpg?default=false",
+    "sha256": "bf06e827fef024cc15467daae936bb10376c0a5b1e95be42aac3577d7b9d727c",
+    "retrievedAt": "2026-11-28T10:14:30.688Z"
+  },
+  "pg-377": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL7470850W",
+    "edition": "https://openlibrary.org/books/OL8408235M",
+    "title": "Kansas women in literature",
+    "authors": [
+      "Nettie Garmer Barker"
+    ],
+    "coverId": 1754886,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1754886-L.jpg?default=false",
+    "sha256": "bec62bf5e99345d9c71edd0f014dec8cb49593045439d6e81728870f3815970d",
+    "retrievedAt": "2026-11-28T10:14:33.300Z"
+  },
+  "pg-387": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15211776W",
+    "edition": "https://openlibrary.org/books/OL7143237M",
+    "title": "Vailima letters; being correspondence addressed by Robert Louis Stevenson to Sidney Colvin, November, 1890-October, 1894 ..",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 5702797,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5702797-L.jpg?default=false",
+    "sha256": "1b4e2e1b31a80e033f7144cda9ae46f40b6d101479213bd4c2c65bca8e1e1cc3",
+    "retrievedAt": "2026-11-28T10:14:35.981Z"
+  },
+  "pg-404": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL2321801W",
+    "edition": "https://openlibrary.org/books/OL11876165M",
+    "title": "Industrial Biography, Iron Workers and Tool Makers",
+    "authors": [
+      "Samuel Smiles"
+    ],
+    "coverId": 2837792,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2837792-L.jpg?default=false",
+    "sha256": "d17971ba740b60343b20298c5061edb3dfa05aea7dd0e58643849a4bc522a31a",
+    "retrievedAt": "2026-11-28T10:14:38.650Z"
+  },
+  "pg-405": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL247061W",
+    "edition": "https://openlibrary.org/books/OL11685238M",
+    "title": "Adventures and Letters of Richard Harding Davis",
+    "authors": [
+      "Richard Harding Davis",
+      "Charles Belmont Davis"
+    ],
+    "coverId": 2761193,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2761193-L.jpg?default=false",
+    "sha256": "b14aa13a71dd58714516d85191628b6f04861aeb4e9bd772477d9f5750862b46",
+    "retrievedAt": "2026-11-28T10:14:41.465Z"
+  },
+  "pg-412": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8471173M",
+    "edition": "https://openlibrary.org/books/OL8471173M",
+    "title": "John Jacob Astor",
+    "authors": [
+      "Elbert Hubbard"
+    ],
+    "coverId": 763126,
+    "imageUrl": "https://covers.openlibrary.org/b/id/763126-L.jpg?default=false",
+    "sha256": "52dd5a9acba095d7632fdbe9da91e6b004640e07ed21b23f78450292abe4edaa",
+    "retrievedAt": "2026-11-28T10:14:44.146Z"
+  },
+  "pg-497": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL229298W",
+    "edition": "https://openlibrary.org/books/OL11652286M",
+    "title": "Tracks of a Rolling Stone",
+    "authors": [
+      "Henry J. Coke"
+    ],
+    "coverId": 2751428,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2751428-L.jpg?default=false",
+    "sha256": "dcaf97ff933e06158499ab4187bf7e3b818b818cb7f8f98f15653b67bd2c7bd1",
+    "retrievedAt": "2026-11-28T10:59:44.815Z"
+  },
+  "pg-539": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL242019W",
+    "edition": "https://openlibrary.org/books/OL7033329M",
+    "title": "A.W. Kinglake",
+    "authors": [
+      "Tuckwell, William."
+    ],
+    "coverId": 5895096,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5895096-L.jpg?default=false",
+    "sha256": "d60767ca80afd6b4c5728d7ff96382a4efcdefe9597579488e40285082a2ee37",
+    "retrievedAt": "2026-11-28T10:14:52.254Z"
+  },
+  "pg-590": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL6625691W",
+    "edition": "https://openlibrary.org/books/OL11676072M",
+    "title": "Robert Louis Stevenson",
+    "authors": [
+      "Alexander H. Japp"
+    ],
+    "coverId": 2752195,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2752195-L.jpg?default=false",
+    "sha256": "2a0fa0988774f4d6207c9aa1e54d5eba84887055f47a97d31643fe202e3497aa",
+    "retrievedAt": "2026-11-28T10:14:57.253Z"
+  },
+  "pg-597": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL18050241W",
+    "edition": "https://openlibrary.org/books/OL23342261M",
+    "title": "The story of Burnt Njal",
+    "authors": [
+      "George Webbe Dasent",
+      "Rasmus Björn Anderson",
+      "James W. Buel"
+    ],
+    "coverId": 5739904,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5739904-L.jpg?default=false",
+    "sha256": "a039618d1ef2c44bd6982478bc12f71f987b573ebbb82047c134ee4f254fecd5",
+    "retrievedAt": "2026-11-28T10:15:02.159Z"
+  },
+  "pg-655": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL284371W",
+    "edition": "https://openlibrary.org/books/OL11979885M",
+    "title": "Life and Letters of Robert Browning",
+    "authors": [
+      "Robert Browning"
+    ],
+    "coverId": 2894876,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2894876-L.jpg?default=false",
+    "sha256": "ccf119f0a158949d08bfc88f9e5307f201c11ecbe6f1d5eba8fe38396d4da17a",
+    "retrievedAt": "2026-11-28T10:15:05.238Z"
+  },
+  "pg-674": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL22427087W",
+    "edition": "https://openlibrary.org/books/OL30518429M",
+    "title": "Plutarch's Lives; Volume 1",
+    "authors": [
+      "Plutarch"
+    ],
+    "coverId": 10457927,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10457927-L.jpg?default=false",
+    "sha256": "9eaf2b24021178dbac8f0d39d5f4dd17b39d5c682fe77e766fac23fc9a5bc143",
+    "retrievedAt": "2026-11-28T10:59:46.021Z"
+  },
+  "pg-687": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL39027W",
+    "edition": "https://openlibrary.org/books/OL7120034M",
+    "title": "A personal record",
+    "authors": [
+      "Joseph Conrad"
+    ],
+    "coverId": 8243602,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8243602-L.jpg?default=false",
+    "sha256": "647e3718694c762878a455d4a211533a2df0ee3f273b12d21c03a45b2e7be392",
+    "retrievedAt": "2026-11-28T10:15:11.782Z"
+  },
+  "pg-119": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL53918W",
+    "edition": "https://openlibrary.org/books/OL6928796M",
+    "title": "A Tramp Abroad",
+    "authors": [
+      "Mark Twain"
+    ],
+    "coverId": 9168741,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9168741-L.jpg?default=false",
+    "sha256": "0ea27afde3eb8bb55b65ad0abe1e92bf07623b2797d13fa3c4026b26f24c9307",
+    "retrievedAt": "2026-11-28T10:15:14.749Z"
+  },
+  "pg-282": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3289145W",
+    "edition": "https://openlibrary.org/books/OL7789356M",
+    "title": "Eothen, or, Traces of travel brought home from the East",
+    "authors": [
+      "Alexander William Kinglake"
+    ],
+    "coverId": 365689,
+    "imageUrl": "https://covers.openlibrary.org/b/id/365689-L.jpg?default=false",
+    "sha256": "da014f9042ecff3f06682f18b030e26411c891d875599e94ca61ef6e7388b9bd",
+    "retrievedAt": "2026-11-28T10:15:17.542Z"
+  },
+  "pg-326": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL6711490W",
+    "edition": "https://openlibrary.org/books/OL9516541M",
+    "title": "Steep Trails",
+    "authors": [
+      "John Reid Muir"
+    ],
+    "coverId": 1846584,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1846584-L.jpg?default=false",
+    "sha256": "c1c56a5f27368a151794be2043e1aeea734776b3bbee329880849518714bfeb5",
+    "retrievedAt": "2026-11-28T10:15:20.486Z"
+  },
+  "pg-365": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1917146W",
+    "edition": "https://openlibrary.org/books/OL7193921M",
+    "title": "The Land of Little Rain",
+    "authors": [
+      "Mary Austin"
+    ],
+    "coverId": 8245372,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8245372-L.jpg?default=false",
+    "sha256": "9e64c9c2b7ae2b7e6bc15ba136a9be09e6601ad5cfb7a39b6bef726fa4583563",
+    "retrievedAt": "2026-11-28T10:15:23.686Z"
+  },
+  "pg-382": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL25391W",
+    "edition": "https://openlibrary.org/books/OL6929397M",
+    "title": "Edinburgh Picturesque Notes",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 9578355,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9578355-L.jpg?default=false",
+    "sha256": "8e62844a5d9bd18c8997aa3360b558bb583998056ab9d46cde2b823511136e1a",
+    "retrievedAt": "2026-11-28T10:15:26.239Z"
+  },
+  "pg-415": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL244674W",
+    "title": "The Bible in Spain",
+    "authors": [
+      "George Borrow"
+    ],
+    "coverId": 897639,
+    "relation": "Bìa ấn bản cùng tác phẩm; bản văn và phân trang theo Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/897639-L.jpg?default=false",
+    "sha256": "ae252042dba4afbfabe749a8f1537d9bfbf36d066547edba18d83c0f601e465b",
+    "retrievedAt": "2026-11-28T11:11:04.343Z"
+  },
+  "pg-465": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1130408W",
+    "edition": "https://openlibrary.org/books/OL26590671M",
+    "title": "The mountains",
+    "authors": [
+      "Stewart Edward White"
+    ],
+    "coverId": 10934405,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10934405-L.jpg?default=false",
+    "sha256": "b5dddbb5ece32e1394b6550510d63b6a7a8fee2e644a57fdd03c2bccc1a787f8",
+    "retrievedAt": "2026-11-28T10:15:33.122Z"
+  },
+  "pg-516": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24143W",
+    "edition": "https://openlibrary.org/books/OL7978597M",
+    "title": "The Silverado Squatters",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 594985,
+    "imageUrl": "https://covers.openlibrary.org/b/id/594985-L.jpg?default=false",
+    "sha256": "036637b1c97cef2436b995017707c0e497f5f330a59582074d5123277689f1a9",
+    "retrievedAt": "2026-11-28T10:15:35.917Z"
+  },
+  "pg-534": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15923277W",
+    "edition": "https://openlibrary.org/books/OL23720799M",
+    "title": "An Inland voyage",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 8245458,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8245458-L.jpg?default=false",
+    "sha256": "d41e46c94a26d4ac961294c2fb68485ff35e83e0f0831c0ecbab898e2ff24842",
+    "retrievedAt": "2026-11-28T10:15:38.836Z"
+  },
+  "pg-535": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24124W",
+    "edition": "https://openlibrary.org/books/OL3432859M",
+    "title": "Travels with a donkey in the Cévennes",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 109032,
+    "imageUrl": "https://covers.openlibrary.org/b/id/109032-L.jpg?default=false",
+    "sha256": "3599fbc502b9c3586c5d592a115cb9e0b450368db7bfac62e5e4755ea8b89295",
+    "retrievedAt": "2026-11-28T10:15:41.739Z"
+  },
+  "pg-609": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL9786115W",
+    "edition": "https://openlibrary.org/books/OL11878246M",
+    "title": "America through the spectacles of an Oriental diplomat",
+    "authors": [
+      "Tingfang Wu"
+    ],
+    "coverId": 2839886,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2839886-L.jpg?default=false",
+    "sha256": "c5378c57fb736fd0cc2d9e846fd31f0824079511302b8f0a10887b76b7b27531",
+    "retrievedAt": "2026-11-28T10:15:44.477Z"
+  },
+  "pg-614": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL23990W",
+    "edition": "https://openlibrary.org/books/OL20599980M",
+    "title": "Across the plains with other memories and essays",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 10048033,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10048033-L.jpg?default=false",
+    "sha256": "5d9fe0df276e39a9ba9b5b11b512218c155b1fd4fd38b96cbb7684b804352d83",
+    "retrievedAt": "2026-11-28T10:15:47.884Z"
+  },
+  "pg-627": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL25395W",
+    "edition": "https://openlibrary.org/books/OL13521865M",
+    "title": "Essays of travel",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 5750296,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5750296-L.jpg?default=false",
+    "sha256": "aab0d354cae23bd538a155fbf37872ffb7b4346b6893d1215ae629d67390827c",
+    "retrievedAt": "2026-11-28T10:15:50.764Z"
+  },
+  "pg-648": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL244676W",
+    "edition": "https://openlibrary.org/books/OL8965308M",
+    "title": "Wild Wales",
+    "authors": [
+      "George Henry Borrow"
+    ],
+    "coverId": 897646,
+    "imageUrl": "https://covers.openlibrary.org/b/id/897646-L.jpg?default=false",
+    "sha256": "2204e77552422b926141655343fd788bb89cb423107e640d258e1c494e8b9967",
+    "retrievedAt": "2026-11-28T10:15:55.768Z"
+  },
+  "pg-650": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14869503W",
+    "edition": "https://openlibrary.org/books/OL24639698M",
+    "title": "Pictures from Italy",
+    "authors": [
+      "Charles Dickens"
+    ],
+    "coverId": 9280483,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9280483-L.jpg?default=false",
+    "sha256": "c26b21456364408285c6592a72ddcbe530f8b28c7dfbb05897012abe6db7251d",
+    "retrievedAt": "2026-11-28T10:15:58.723Z"
+  },
+  "pg-755": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1077887W",
+    "edition": "https://openlibrary.org/books/OL23308762M",
+    "title": "A lady's life in the Rocky Mountains",
+    "authors": [
+      "Isabella L. Bird"
+    ],
+    "coverId": 6042020,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6042020-L.jpg?default=false",
+    "sha256": "16f4f991b95529e80e6f0efcd6f9bbcc359c0d2247187dc11f5296fc8475ffe5",
+    "retrievedAt": "2026-11-28T10:59:51.810Z"
+  },
+  "pg-756": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL9708117W",
+    "edition": "https://openlibrary.org/books/OL11685244M",
+    "title": "Arizona Sketches",
+    "authors": [
+      "J. A. (Joseph Amasa) Munk"
+    ],
+    "coverId": 2761199,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2761199-L.jpg?default=false",
+    "sha256": "a4ae8c95a4be656197f25d76a64209a85c969977955a61344fc2d6a6c12f2738",
+    "retrievedAt": "2026-11-28T10:16:05.066Z"
+  },
+  "pg-804": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL679229W",
+    "edition": "https://openlibrary.org/books/OL7096249M",
+    "title": "A sentimental journey through France and Italy",
+    "authors": [
+      "Laurence Sterne"
+    ],
+    "coverId": 5616549,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5616549-L.jpg?default=false",
+    "sha256": "c5c9f4f1664e6f3cfb1c4c2d278ae93f065bd260ff0ea3cbfafa6e7b7742cb46",
+    "retrievedAt": "2026-11-28T10:16:07.993Z"
+  },
+  "pg-872": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL14869518W",
+    "edition": "https://openlibrary.org/books/OL9455662M",
+    "title": "Reprinted Pieces",
+    "authors": [
+      "Charles Dickens"
+    ],
+    "coverId": 1930646,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1930646-L.jpg?default=false",
+    "sha256": "afb9808e3fbf419b5775d8e65054c08c19065d21227ad81095ff61f6c107a16d",
+    "retrievedAt": "2026-11-28T10:16:10.749Z"
+  },
+  "pg-886": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8769214W",
+    "edition": "https://openlibrary.org/books/OL9320407M",
+    "title": "Letters from the Cape",
+    "authors": [
+      "Lucie Lady Duff Gordon"
+    ],
+    "coverId": 1747794,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1747794-L.jpg?default=false",
+    "sha256": "42756306d7d63f44c79162bb52c3012efeeae1d3420b688999e67fd5e5f8349a",
+    "retrievedAt": "2026-11-28T10:16:13.424Z"
+  },
+  "pg-1080": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8193352W",
+    "edition": "https://openlibrary.org/books/OL7652765M",
+    "title": "A Modest Proposal for Preventing the Children of Poor People in Ireland From Being a Burden on Their Parents or Country, and for Making Them Beneficial to the Publick",
+    "authors": [
+      "Jonathan Swift"
+    ],
+    "coverId": 315586,
+    "imageUrl": "https://covers.openlibrary.org/b/id/315586-L.jpg?default=false",
+    "sha256": "f42c63f983703dd6b0d6e538ae9ee71c3b63149787ae6f5034f2099d163b4a7e",
+    "retrievedAt": "2026-11-28T10:16:16.403Z"
+  },
+  "pg-281": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24148W",
+    "edition": "https://openlibrary.org/books/OL13496274M",
+    "title": "Father Damien",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 5927999,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5927999-L.jpg?default=false",
+    "sha256": "0e99acff10c639a8ced3b34a3080bdd32d438699e63b6697bcd037ad7f741056",
+    "retrievedAt": "2026-11-28T10:16:22.376Z"
+  },
+  "pg-319": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1794862W",
+    "edition": "https://openlibrary.org/books/OL6774677M",
+    "title": "The Ways of Men",
+    "authors": [
+      "Eliot Gregory"
+    ],
+    "coverId": 6261567,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6261567-L.jpg?default=false",
+    "sha256": "c9072a730123a9e7aadcb6fd3867effd80fddd15e220937f6f92f220d7ce1934",
+    "retrievedAt": "2026-11-28T10:16:25.419Z"
+  },
+  "pg-340": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL8080715W",
+    "edition": "https://openlibrary.org/books/OL8785832M",
+    "title": "The Soul of the Indian",
+    "authors": [
+      "Charles A. Eastman"
+    ],
+    "coverId": 1943805,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1943805-L.jpg?default=false",
+    "sha256": "a37f49c1c7452287a8bf2d168923e168f7b6df41aae757dcc6365362f38c3fbc",
+    "retrievedAt": "2026-11-28T10:16:30.575Z"
+  },
+  "pg-368": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL3920712W",
+    "edition": "https://openlibrary.org/books/OL6581822M",
+    "title": "Acres of diamonds",
+    "authors": [
+      "Russell Herman Conwell",
+      "Robert Shackleton - undifferentiated",
+      "John Wanamaker",
+      "Robert Collier",
+      "John Wanamaker"
+    ],
+    "coverId": 5833160,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5833160-L.jpg?default=false",
+    "sha256": "d299db6166472243c783a7f649e0d9758e74a5d7c5886f3b9f03335e07f3af60",
+    "retrievedAt": "2026-11-28T10:16:35.491Z"
+  },
+  "pg-371": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1131064W",
+    "edition": "https://openlibrary.org/books/OL23443669M",
+    "title": "Literary Blunders: A Chapter in the \"History of Human Error.\"",
+    "authors": [
+      "Henry Benjamin Wheatley"
+    ],
+    "coverId": 6160935,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6160935-L.jpg?default=false",
+    "sha256": "91009095869811d60ef40fd19a51f9b5815ba7dd26d2afef424809fc840f2e34",
+    "retrievedAt": "2026-11-28T10:16:38.388Z"
+  },
+  "pg-379": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15749873W",
+    "edition": "https://openlibrary.org/books/OL24661218M",
+    "title": "Worldly ways & byways",
+    "authors": [
+      "Eliot Gregory"
+    ],
+    "coverId": 6777742,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6777742-L.jpg?default=false",
+    "sha256": "49fcc0096e70087c817fb04cb092dae8d14ecb8b4dd6349357acbd36f6d6eca7",
+    "retrievedAt": "2026-11-28T10:16:41.151Z"
+  },
+  "pg-381": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24145W",
+    "edition": "https://openlibrary.org/books/OL7185562M",
+    "title": "Memories and portraits",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 8235420,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8235420-L.jpg?default=false",
+    "sha256": "8383c7a21250df861fdc3d9629c05c5ca3d9a4a943cc24288d2dd20cc594989a",
+    "retrievedAt": "2026-11-28T10:16:44.149Z"
+  },
+  "pg-386": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15923350W",
+    "edition": "https://openlibrary.org/books/OL24829568M",
+    "title": "Virginibus Puerisque, and other papers",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 6852527,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6852527-L.jpg?default=false",
+    "sha256": "033b8e3ebdb0abafdc25fb1d6a273c3e2e62e56a0e40229df8dc22de69355b31",
+    "retrievedAt": "2026-11-28T10:16:47.095Z"
+  },
+  "pg-414": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1176819W",
+    "edition": "https://openlibrary.org/books/OL7145734M",
+    "title": "The pageant of summer",
+    "authors": [
+      "Richard Jefferies"
+    ],
+    "coverId": 5704662,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5704662-L.jpg?default=false",
+    "sha256": "1bf2c9f3c6daef51468f3d49a7ff3b599f2bf7723c306d0853af1d26136447ae",
+    "retrievedAt": "2026-11-28T10:16:49.761Z"
+  },
+  "pg-443": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL726778W",
+    "edition": "https://openlibrary.org/books/OL10511768M",
+    "title": "The Love Affairs of a Bibliomaniac",
+    "authors": [
+      "Eugene Field"
+    ],
+    "coverId": 2485126,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2485126-L.jpg?default=false",
+    "sha256": "14c4cf09d7d2800d62fa684aaccc2b58a9997957c24f130fc23ee55a38e7a6d9",
+    "retrievedAt": "2026-11-28T10:16:53.185Z"
+  },
+  "pg-492": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24119W",
+    "edition": "https://openlibrary.org/books/OL7142562M",
+    "title": "Essays in the art of writing",
+    "authors": [
+      "Robert Louis Stevenson"
+    ],
+    "coverId": 5702314,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5702314-L.jpg?default=false",
+    "sha256": "625bace9206f7a481f11e2f3c398181beb414627c634a54122c7664f83558248",
+    "retrievedAt": "2026-11-28T10:16:56.093Z"
+  },
+  "pg-512": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL455350W",
+    "edition": "https://openlibrary.org/books/OL23639764M",
+    "title": "Mosses from an Old Manse",
+    "authors": [
+      "Nathaniel Hawthorne"
+    ],
+    "coverId": 9263396,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9263396-L.jpg?default=false",
+    "sha256": "354fc1c1884ee35d7864a18e754b4368734aacd3caefade31b695023667c138f",
+    "retrievedAt": "2026-11-28T10:16:58.818Z"
+  },
+  "pg-603": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL244673W",
+    "edition": "https://openlibrary.org/books/OL8965262M",
+    "title": "Letters of George Borrow to the British and Foreign Bible Society",
+    "authors": [
+      "George Henry Borrow",
+      "T. H. Darlow"
+    ],
+    "coverId": 2039764,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2039764-L.jpg?default=false",
+    "sha256": "733c19638c3f45e6cda9da28c25a92e728bde80c71f30d2c3d3ca2da93adf328",
+    "retrievedAt": "2026-11-28T10:17:01.579Z"
+  },
+  "pg-623": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL15213899W",
+    "edition": "https://openlibrary.org/books/OL8411359M",
+    "title": "The Battle of the Books and Other Short Pieces",
+    "authors": [
+      "Jonathan Swift"
+    ],
+    "coverId": 1759053,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1759053-L.jpg?default=false",
+    "sha256": "63b9332a45a7564a737b03ad133cb914aa2a382e27f43cd01618fcdd016161b3",
+    "retrievedAt": "2026-11-28T10:17:04.368Z"
+  },
+  "pg-625": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL651967W",
+    "edition": "https://openlibrary.org/books/OL5694858M",
+    "title": "Ponkapog papers",
+    "authors": [
+      "Thomas Bailey Aldrich"
+    ],
+    "coverId": 4519349,
+    "imageUrl": "https://covers.openlibrary.org/b/id/4519349-L.jpg?default=false",
+    "sha256": "5b98ea9400a15657e2db1ff9821aa77161592b9386b8f90a9d87dd352b03d3d4",
+    "retrievedAt": "2026-11-28T10:17:08.513Z"
+  },
+  "pg-636": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL24836916W",
+    "edition": "https://openlibrary.org/books/OL33009100M",
+    "title": "Memoirs Of Extraordinary Popular Delusions; Volume 1",
+    "authors": [
+      "Mackay, Charles"
+    ],
+    "coverId": 11662442,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11662442-L.jpg?default=false",
+    "sha256": "4ec6b17b8dfeb9ee99dce8e930b2e0a946714dfb2f2e43ecdeadd7a66e6a47aa",
+    "retrievedAt": "2026-11-28T10:17:12.450Z"
+  },
+  "pg-724": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL69087W",
+    "edition": "https://openlibrary.org/books/OL56479536M",
+    "title": "The Man of Letters as a Man of Business",
+    "authors": [
+      "William Dean Howells"
+    ],
+    "coverId": 14822235,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14822235-L.jpg?default=false",
+    "sha256": "1258a85d8e6f045f2f3c6cab1df346a12164ba3dd9306dd9752c814ffc02993b",
+    "retrievedAt": "2026-11-28T10:17:14.301Z"
+  },
+  "pg-726": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL27108367W",
+    "edition": "https://openlibrary.org/books/OL56482324M",
+    "title": "Psychological Counter-Current in Recent Fiction",
+    "authors": [
+      "William Dean Howells"
+    ],
+    "coverId": 14822239,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14822239-L.jpg?default=false",
+    "sha256": "267162358f0cd1e2eb51e831d9ceabe8c22d501853a72ca8a4e3ff106889836d",
+    "retrievedAt": "2026-11-28T10:59:53.814Z"
+  },
+  "pg-739": {
+    "provider": "Open Library",
+    "work": "https://openlibrary.org/works/OL1639706W",
+    "edition": "https://openlibrary.org/books/OL7038433M",
+    "title": "The works of Henry Clay",
+    "authors": [
+      "Henry Clay"
+    ],
+    "coverId": 5734854,
+    "relation": "Bìa tuyển tập The Works of Henry Clay. Nội dung trong ứng dụng là hai bài diễn văn On the Seminole War (1819) và On the Expunging Resolutions (1837), theo ấn bản Project Gutenberg.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/5734854-L.jpg?default=false",
+    "sha256": "14f042ef839f1e5674c105a46f37c83ee6017a9bdc1ed5f81e90cc9b3f989646",
+    "retrievedAt": "2026-11-28T11:26:31.961Z"
+  }
+}

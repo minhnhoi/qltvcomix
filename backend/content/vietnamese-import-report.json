@@ -1,0 +1,122 @@
+{
+  "books": 12,
+  "pages": 138,
+  "source": "Wikisource tiếng Việt",
+  "snapshotChecksumsVerified": true,
+  "generatedProse": false,
+  "cover": "Published edition artwork from public publisher, bookseller and archive pages; text and cover rights are separate.",
+  "coverSourcesManifest": "vietnamese-cover-sources.json",
+  "coverChecksumsVerified": true,
+  "generatedCoverArt": false,
+  "uniqueCoverImages": 12,
+  "titles": [
+    {
+      "title": "Truyện Kiều",
+      "slug": "vi-truyen-kieu",
+      "pageCount": 48,
+      "coverEdition": "Truyện Kiều",
+      "coverSource": "https://nxbkimdong.com.vn/truyen-kieu-26",
+      "coverRelation": "Bìa ấn bản Truyện Kiều của Nguyễn Du, Nhà xuất bản Kim Đồng. Bản văn và phân trang đọc theo bản chép Wikisource, không phải bản in này.",
+      "coverSha256": "f21df06559ad1c54abeda2547403e322c297c48b006aa44aede1b9d773cea851"
+    },
+    {
+      "title": "Lục Vân Tiên",
+      "slug": "vi-luc-van-tien",
+      "pageCount": 31,
+      "coverEdition": "Lục Vân Tiên truyện – Bản Nôm chép năm 1876 tại Paris",
+      "coverSource": "https://www.sachkhaiphong.com/luc-van-tien-truyen-ban-nom-chep-nam-1876-tai-paris-bia-mem-nguyen-dinh-chieu",
+      "coverRelation": "Bìa ấn bản Lục Vân Tiên truyện – Bản Nôm chép năm 1876 tại Paris của Nguyễn Đình Chiểu (NXB Đại học Sư phạm, 2025). Đây là ấn bản Nôm có phiên âm; bản đọc COMIX dùng bản Quốc ngữ từ Wikisource, không phải bản in này.",
+      "coverSha256": "4013be6cbb018998031c1d632dee64cde55d4baebf76e6b3b0af18df6fd94bc0"
+    },
+    {
+      "title": "Sống chết mặc bay",
+      "slug": "vi-song-chet-mac-bay",
+      "pageCount": 3,
+      "coverEdition": "Tác phẩm chọn lọc Phạm Duy Tốn",
+      "coverSource": "https://muabansachcu.vn/products/tac-pham-chon-loc-pham-duy-ton",
+      "coverRelation": "Ảnh bìa tuyển tập Tác phẩm chọn lọc Phạm Duy Tốn (NXB Văn Học, 2002) từ Momo Bookstore. Trang nhà sách xác nhận tập này có Sống chết mặc bay; COMIX chỉ cung cấp truyện ngắn Sống chết mặc bay từ Wikisource, không phải toàn bộ tuyển tập.",
+      "coverSha256": "04a6aa6c0a62c54ee6bce2b3d01faed9c4f57a34c909f0cf3acae227571d96b5"
+    },
+    {
+      "title": "Hai đứa trẻ",
+      "slug": "vi-hai-dua-tre",
+      "pageCount": 7,
+      "coverEdition": "Hai đứa trẻ – Tủ sách Văn học Việt Nam trong nhà trường",
+      "coverSource": "https://nhasachphuongnam.com/products/hai-dua-tre-1080",
+      "coverRelation": "Bìa tập Hai đứa trẻ của Thạch Lam, tủ sách Văn học Việt Nam trong nhà trường (NXB Văn Học, 2026, 180 trang). COMIX chỉ cung cấp truyện ngắn Hai đứa trẻ từ Wikisource, không phải toàn bộ tập sách.",
+      "coverSha256": "0f1ef20def69a70026a45b83e15805e8d889f3498fb0ab5a7211799329c4c2f6"
+    },
+    {
+      "title": "Gió lạnh đầu mùa",
+      "slug": "vi-gio-lanh-dau-mua",
+      "pageCount": 4,
+      "coverEdition": "Gió lạnh đầu mùa",
+      "coverSource": "https://nxbkimdong.com.vn/gio-lanh-dau-mua-26",
+      "coverRelation": "Bìa tập Gió lạnh đầu mùa của Thạch Lam, tủ sách Văn học trong nhà trường (NXB Kim Đồng, 204 trang). COMIX chỉ cung cấp truyện ngắn cùng tên từ Wikisource, không phải toàn bộ tập sách.",
+      "coverSha256": "618ef6cb3d988ea6ee0b1c063fb4ffc0a5c65bf008cdef8531af5386fbe65f0e"
+    },
+    {
+      "title": "Dưới bóng hoàng lan",
+      "slug": "vi-duoi-bong-hoang-lan",
+      "pageCount": 5,
+      "coverEdition": "Hai đứa trẻ",
+      "coverSource": "https://nhasachphuongnam.com/products/hai-dua-tre",
+      "coverRelation": "Bìa tuyển tập Hai đứa trẻ của Thạch Lam (NXB Văn Học). Nhà sách liệt kê Dưới bóng hoàng lan trong tập này; COMIX chỉ cung cấp truyện ngắn Dưới bóng hoàng lan từ Wikisource, không phải toàn bộ tuyển tập.",
+      "coverSha256": "d2a22dae7b6ede14171b660d08092166a13e471ecd06b4904308fcf8bd0e5e29"
+    },
+    {
+      "title": "Nhà mẹ Lê",
+      "slug": "vi-nha-me-le",
+      "pageCount": 5,
+      "coverEdition": "Tuyển tập Thạch Lam",
+      "coverSource": "https://nhasachphuongnam.com/products/tuyen-tap-thach-lam-0002",
+      "coverRelation": "Bìa Tuyển tập Thạch Lam (NXB Văn Học, Minh Long, 2025). Nhà sách liệt kê Nhà mẹ Lê trong tuyển tập; COMIX chỉ cung cấp truyện ngắn Nhà mẹ Lê từ Wikisource, không phải toàn bộ tuyển tập.",
+      "coverSha256": "171c6219ce95332fb757c1a2d9284297b94ccfcfe537b86b37571652ba20c1b4"
+    },
+    {
+      "title": "Cô hàng xén",
+      "slug": "vi-co-hang-xen",
+      "pageCount": 11,
+      "coverEdition": "Danh tác Việt Nam – Truyện ngắn Thạch Lam",
+      "coverSource": "https://nhasachphuongnam.com/products/danh-tac-viet-nam-truyen-ngan-thach-lam",
+      "coverRelation": "Bìa tập Danh tác Việt Nam – Truyện ngắn Thạch Lam. Lời giới thiệu của nhà sách nêu truyện Cô hàng xén; COMIX chỉ cung cấp truyện ngắn đó từ Wikisource, không phải toàn bộ tuyển tập.",
+      "coverSha256": "aa4f1f13c976491426a62f758bccd735f4f0edc57d59c4fd59738db81fbc0682"
+    },
+    {
+      "title": "Sợi tóc",
+      "slug": "vi-soi-toc",
+      "pageCount": 7,
+      "coverEdition": "Sợi tóc – Việt Nam danh tác (bìa cứng)",
+      "coverSource": "https://nhanam.vn/soi-toc-danh-tac-bia-cung-125-000",
+      "coverRelation": "Bìa tập Sợi tóc của Thạch Lam, bản bìa cứng Việt Nam danh tác do Nhã Nam phát hành. Trang nguồn liệt kê năm truyện, trong đó có Sợi tóc; COMIX chỉ cung cấp truyện ngắn cùng tên từ Wikisource, không phải toàn bộ tập sách.",
+      "coverSha256": "7b89587b1d9c01ecc96d3ceb4667f35c0399ed2274db25b9a8352327aed12b5c"
+    },
+    {
+      "title": "Một cơn giận",
+      "slug": "vi-mot-con-gian",
+      "pageCount": 5,
+      "coverEdition": "Danh tác Việt Nam – Hai đứa trẻ",
+      "coverSource": "https://nhasachphuongnam.com/products/hai-dua-tre-1",
+      "coverRelation": "Bìa tập Danh tác Việt Nam – Hai đứa trẻ của Thạch Lam (NXB Văn Học, 2025, 166 trang). Nhà sách liệt kê Một cơn giận trong tập này; COMIX chỉ cung cấp truyện ngắn Một cơn giận từ Wikisource, không phải toàn bộ tuyển tập.",
+      "coverSha256": "15173128374424b63367f508072c5bbb7573b4ee09554567a218d68f912c5dcd"
+    },
+    {
+      "title": "Đói",
+      "slug": "vi-doi",
+      "pageCount": 7,
+      "coverEdition": "Gió đầu mùa – Việt Nam danh tác",
+      "coverSource": "https://nhanam.vn/gio-dau-mua-danh-tac-tb-58-000",
+      "coverRelation": "Bìa tập Gió đầu mùa của Thạch Lam, bản Việt Nam danh tác do Nhã Nam phát hành. Đói là truyện trong tập Gió đầu mùa; COMIX chỉ cung cấp truyện ngắn Đói từ Wikisource, không phải toàn bộ tập sách.",
+      "coverSha256": "428d1680693ff438a526f6c72b14480fdc223806edba1b0070cafbaf87910754"
+    },
+    {
+      "title": "Trở về",
+      "slug": "vi-tro-ve",
+      "pageCount": 5,
+      "coverEdition": "Gió lạnh đầu mùa – Tập truyện ngắn",
+      "coverSource": "https://www.sachkhaiphong.com/gio-lanh-dau-mua-tap-truyen-ngan-thach-lam",
+      "coverRelation": "Bìa tập Gió lạnh đầu mùa – Tập truyện ngắn của Thạch Lam (NXB Văn Học, 2023, 220 trang). Trang nguồn liệt kê Trở về trong tập này; COMIX chỉ cung cấp truyện ngắn Trở về từ Wikisource, không phải toàn bộ tuyển tập.",
+      "coverSha256": "93ebe60245f44ee003bc31f1189e6bf4a431cd05adec6c31e34e3db6be5872cb"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "count": 300,
+  "uniqueSourceIds": 300,
+  "totalAppPages": 72519,
+  "genres": [
+    {
+      "name": "Văn học kinh điển",
+      "count": 20
+    },
+    {
+      "name": "Lãng mạn",
+      "count": 20
+    },
+    {
+      "name": "Trinh thám",
+      "count": 20
+    },
+    {
+      "name": "Phiêu lưu",
+      "count": 20
+    },
+    {
+      "name": "Kỳ ảo",
+      "count": 20
+    },
+    {
+      "name": "Khoa học viễn tưởng",
+      "count": 20
+    },
+    {
+      "name": "Thiếu nhi",
+      "count": 20
+    },
+    {
+      "name": "Lịch sử",
+      "count": 20
+    },
+    {
+      "name": "Triết học",
+      "count": 20
+    },
+    {
+      "name": "Khoa học",
+      "count": 20
+    },
+    {
+      "name": "Thơ ca",
+      "count": 20
+    },
+    {
+      "name": "Kịch",
+      "count": 20
+    },
+    {
+      "name": "Tiểu sử",
+      "count": 20
+    },
+    {
+      "name": "Du ký",
+      "count": 20
+    },
+    {
+      "name": "Tiểu luận",
+      "count": 20
+    }
+  ],
+  "language": "en",
+  "previewPages": 5,
+  "verified": "All text page files and covers exist; original text SHA256 matches source.json; publication year omitted where unavailable.",
+  "verifiedAt": "2026-11-28T07:34:43.126Z"
+}

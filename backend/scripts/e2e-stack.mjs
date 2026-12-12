@@ -1,0 +1,21 @@
+import { MongoMemoryReplSet } from 'mongodb-memory-server';
+import { existsSync } from 'node:fs';
+import { spawn } from 'node:child_process';
+import { once } from 'node:events';
+import { randomBytes } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+process.chdir(fileURLToPath(new URL('../../', import.meta.url)));
+const binary='C:/Program Files/MongoDB/Server/8.2/bin/mongod.exe';
+process.env.MONGOMS_SYSTEM_BINARY_VERSION_CHECK='false';
+const replica=await MongoMemoryReplSet.create({binary:existsSync(binary)?{systemBinary:binary}:{},instanceOpts:[{launchTimeout:60000}],replSet:{count:1,storageEngine:'wiredTiger'}});
+Object.assign(process.env,{NODE_ENV:'test',MONGODB_URI:replica.getUri('comix-e2e'),HOST:'127.0.0.1',PORT:'4010',CLIENT_ORIGIN:'http://127.0.0.1:4010',CLIENT_URL:'http://127.0.0.1:4010',API_PUBLIC_URL:'http://127.0.0.1:4010',SESSION_TRANSPORT:'cookie',TRUST_PROXY:'0',JWT_SECRET:randomBytes(48).toString('hex'),DEMO_PAYMENTS:'true',SMTP_HOST:'',SMTP_PORT:'587',SMTP_USER:'',SMTP_PASS:'',SMTP_FROM:'COMIX <test@e2e.invalid>',RESEND_API_KEY:'test-key-no-real-email',RESEND_FROM:'COMIX <test@e2e.invalid>'});
+// Keep these defined until config trims them; dotenv must not refill real keys.
+Object.assign(process.env,{PAYOS_CLIENT_ID:' ',PAYOS_API_KEY:' ',PAYOS_CHECKSUM_KEY:' ',PAYOS_EXPIRE_MINUTES:'15',GOOGLE_CLIENT_ID:' ',GOOGLE_CLIENT_SECRET:' ',FACEBOOK_APP_ID:' ',FACEBOOK_APP_SECRET:' '});
+const seed=spawn(process.execPath,['backend/dist/seed.js'],{stdio:'inherit',env:process.env,windowsHide:true});
+const [code]=await once(seed,'exit');if(code!==0)throw new Error('E2E seed failed');
+const {connect}=await import('../dist/config.js');await connect();
+const {User,Wallet}=await import('../dist/models.js');
+const bcrypt=await import('bcryptjs');const mongoose=(await import('mongoose')).default;
+await User.init();const admin=await User.create({name:'E2E operator',email:'admin@e2e.invalid',passwordHash:await bcrypt.hash('E2E-Admin!927364',12),role:'admin',verified:true});await Wallet.create({user:admin._id});await mongoose.disconnect();
+const server=spawn(process.execPath,['--import',new URL('./e2e-mail.mjs',import.meta.url).href,'backend/dist/index.js'],{stdio:'inherit',env:process.env,windowsHide:true});
+let closing=false;async function stop(){if(closing)return;closing=true;server.kill();await replica.stop();process.exit(0);}process.on('SIGINT',stop);process.on('SIGTERM',stop);server.on('exit',stop);

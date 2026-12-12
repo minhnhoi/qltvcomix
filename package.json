@@ -1,0 +1,32 @@
+{
+  "name": "comix-rental",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "engines": {
+    "node": "^22.18.0 || >=24.0.0"
+  },
+  "scripts": {
+    "setup": "node setup.js",
+    "dev": "concurrently -k \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "server": "npm run dev --workspace backend",
+    "client": "npm run dev --workspace frontend",
+    "build": "npm run build --workspaces",
+    "start": "npm run start --workspace backend",
+    "db": "npm run db --workspace backend",
+    "seed": "npm run seed --workspace backend",
+    "admin:create": "npm run admin:create --workspace backend",
+    "test": "npm run test --workspace backend",
+    "test:setup": "node --test backend/scripts/setup.test.mjs",
+    "test:e2e": "playwright test --config frontend/playwright.config.ts",
+    "content:import": "npm run content:import --workspace backend"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "concurrently": "^9.2.0"
+  }
+}

@@ -1,0 +1,62 @@
+/* Paper & Forest has two reading-room atmospheres; artwork and printed paper keep their natural colors. */
+:root{color-scheme:light;--theme-hover:#e8eee5;--theme-control-shadow:0 3px 10px rgb(23 62 53 / .04)}
+:root[data-theme=dark]{
+ color-scheme:dark;
+ --paper-50:#172721;--paper-100:#101c18;--paper-200:#20352c;--paper-300:#3d5548;
+ --color-background:#101c18;--color-surface:#172721;--color-raised:#20352c;--color-border:#3d5548;
+ --color-text:#f1efe6;--color-muted:#b6c6b9;--color-primary:#b2d5b0;--color-primary-hover:#d0e8bd;--color-on-primary:#112a20;
+ --color-accent:#ecd9aa;--color-success:#aad6af;--color-danger:#ffa9a9;--color-warning:#e7c58a;
+ --color-mint:#213a2e;--color-peach:#3a2b25;--color-lavender:#2f2c3a;--color-error-surface:#432b2b;
+ --color-copper:#edbb96;--color-copper-soft:#362b22;--color-hero:#10342a;--color-hero-line:#45665a;
+ --button-background:var(--color-primary);--button-text:var(--color-on-primary);--card-background:var(--color-surface);
+ --input-background:#13231c;--input-border:#53695a;--focus-color:#dbd69b;--header-background:rgb(18 34 27 / .96);
+ --ink-950:var(--color-background);--ink-900:var(--color-surface);--ink-850:var(--color-raised);--ink-800:var(--color-raised);--ink-700:var(--color-border);
+ --paper-400:var(--color-muted);--ember-400:var(--color-primary);--ember-300:var(--color-primary-hover);--green-400:var(--color-success);--red-400:var(--color-danger);--gold-400:var(--color-warning);
+ --overlay:rgb(2 10 6 / .78);--shadow-card:0 12px 35px rgb(0 0 0 / .14);--shadow-button:0 6px 16px rgb(0 0 0 / .2);
+ --shadow-book:2px 4px 6px rgb(0 0 0 / .22),10px 18px 28px rgb(0 0 0 / .35);--ux-shadow:rgb(0 0 0 / .3);--ux-shadow-strong:rgb(0 0 0 / .45);
+ --book-desk:#16271f;--theme-hover:#263d30;--theme-control-shadow:0 3px 12px rgb(0 0 0 / .12)
+}
+.theme-selector{position:relative;display:flex;align-items:center;gap:10px;min-height:48px;min-width:0;padding:0 14px;color:var(--color-text);background:var(--color-surface);border:1px solid var(--color-border);border-radius:12px;box-shadow:var(--theme-control-shadow);cursor:pointer;isolation:isolate;transition:background .18s,border-color .18s}
+.theme-selector:hover{background:var(--theme-hover);border-color:var(--color-muted)}
+.theme-selector>svg{flex:none;color:var(--color-primary);pointer-events:none}
+.theme-selector-label{font-size:12px;font-weight:500;white-space:nowrap}
+.theme-selector select{appearance:none;-webkit-appearance:none;min-height:46px;width:auto;min-width:130px;margin-left:auto;padding:11px 23px 11px 12px;font-size:12px;background:transparent;border:0;border-radius:11px;color:var(--color-text);outline-offset:2px}
+.theme-selector option{color:var(--color-text);background:var(--color-surface)}
+.theme-selector:focus-within{outline:2px solid var(--focus-color);outline-offset:3px}
+.theme-selector select:focus-visible{outline:none}
+.theme-selector .theme-selector-chevron{position:absolute;right:15px;color:var(--color-muted)}
+.theme-selector-compact{width:44px;min-width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center;border-radius:12px;box-shadow:none}
+.theme-selector-compact select{position:absolute;inset:0;width:100%;height:100%;min-width:0;min-height:44px;padding:0;opacity:0;cursor:pointer}
+.theme-selector-compact::after{content:'';position:absolute;right:6px;bottom:6px;width:4px;height:4px;border-radius:50%;background:var(--color-copper);pointer-events:none}
+.mobile-theme-setting{border-top:1px solid var(--color-border);padding-top:20px;margin-top:18px}
+.mobile-theme-setting>p{font-size:11px;color:var(--color-muted);margin:11px 2px 0;line-height:1.8}
+html[data-theme=dark] body{background-image:radial-gradient(ellipse at 0 30%,rgb(70 103 67 / .11),transparent 42%),radial-gradient(ellipse at 100% 70%,rgb(142 111 64 / .07),transparent 40%)}
+html[data-theme=dark] .header.scrolled{box-shadow:0 5px 28px rgb(0 0 0 / .25)}
+html[data-theme=dark] .announcement{background:#20382b;color:#eceddf;border-bottom:1px solid #405b48}
+html[data-theme=dark] .library-hero{background:radial-gradient(ellipse at 77% 26%,rgb(93 126 94 / .2),transparent 47%),radial-gradient(ellipse at 8% 115%,rgb(138 120 71 / .08),transparent 50%),linear-gradient(118deg,#0c291f,#173c2c 67%,#122f25)}
+html[data-theme=dark] .library-promise{background:rgb(23 39 33 / .7)}
+html[data-theme=dark] .curation-layout{background:radial-gradient(ellipse at 80% 100%,rgb(111 151 96 / .1),transparent 65%),var(--color-mint)}
+html[data-theme=dark] .vietnamese-genre-banner{border-color:#66523e;background:radial-gradient(ellipse at 100% 0,rgb(169 127 86 / .1),transparent 60%),var(--color-copper-soft)}
+html[data-theme=dark] .collection-new{border-color:var(--color-border)}
+html[data-theme=dark] .collection-new,html[data-theme=dark] .book-title{color:var(--color-text)}
+html[data-theme=dark] .collection-new:hover{box-shadow:0 18px 35px rgb(0 0 0 / .2)}
+html[data-theme=dark] .detail-hero{background:radial-gradient(ellipse at top left,rgb(109 144 93 / .08),transparent 65%),var(--color-mint)}
+html[data-theme=dark] .cover-tag{color:#f7f4e9;background:#173b2e;border:1px solid rgb(219 228 207 / .2)}
+html[data-theme=dark] .cover-tag.green{color:#cbebba;background:#213d28}
+html[data-theme=dark] .cover-cta{color:#102a20;background:#d7e6c8}
+html[data-theme=dark] .rental-box,html[data-theme=dark] .auth-layout{box-shadow:0 16px 45px rgb(0 0 0 / .15)}
+html[data-theme=dark] .footer{background:#0e2118;color:var(--color-text)}
+html[data-theme=dark] .footer .brand>svg{color:var(--color-gold)}
+html[data-theme=dark] .footer .eyebrow{color:var(--color-gold)}
+html[data-theme=dark] .reader.book-reader:not(.text-reader){--color-background:#101c18;--color-text:#f1efe6;background:var(--book-desk);color:var(--color-text)}
+html[data-theme=dark] .reader .reader-toolbar,html[data-theme=dark] .reader .reader-bottom{color:var(--color-text);background:var(--color-surface)}
+html[data-theme=dark] .reader .preview-strip{color:var(--color-text);background:var(--color-mint)}
+html[data-theme=dark] .book-back-cover{background:#173e35;color:var(--book-paper)}
+html[data-theme=dark] :is(.book-leaf-inner,.book-inside-cover,.lifted-page){
+ color-scheme:light;--color-primary:#173e35;--color-primary-hover:#2f6955;--color-text:#29382f;--color-muted:#596350;--color-surface:#fffdf7;--color-raised:#eee9df;--color-border:#d9dccf;--color-background:#fffdf7;--color-mint:#e5ece0;--color-on-primary:#fffdf7;--focus-color:#2f6955;
+ color:var(--book-print)
+}
+html[data-theme=dark] .back-to-top{border-color:#678365;box-shadow:0 5px 20px rgb(0 0 0 / .3)}
+@media(max-width:760px){.header-actions>.theme-selector-compact{width:44px;min-width:44px}.header-actions{gap:4px}.theme-selector-label{font-size:12px}.theme-selector select{font-size:16px;min-width:0}.theme-selector:not(.theme-selector-compact){padding-inline:12px;gap:8px}.theme-selector:not(.theme-selector-compact) select{font-size:13px}}
+@media(max-width:390px){.header-inner{width:calc(100% - 24px);gap:6px}.header-actions{gap:2px}.header-actions>.button.compact,.header-actions>.search-trigger,.header-actions>.wallet-header{display:none}.header-actions>.avatar{width:44px;height:44px;min-width:44px}.brand>svg{width:24px}.brand{gap:7px}.lucian-reading-invite{grid-template-columns:minmax(0,1fr)}.lucian-reading-invite>div{min-width:0}.lucian-reading-invite .u228{width:min(340px,100%)}}
+@media(prefers-reduced-motion:reduce){.theme-selector{transition:none}}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs><pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#233f35" opacity=".07"/></pattern><linearGradient id="spine"><stop stop-color="#000" stop-opacity=".3"/><stop offset=".03" stop-color="#fff" stop-opacity=".12"/><stop offset=".05" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+  <rect width="600" height="900" fill="#c3a569"/><rect width="600" height="900" fill="url(#grain)"/>
+  <rect x="37" y="36" width="526" height="828" fill="none" stroke="#233f35" stroke-opacity=".55"/>
+  <text x="300" y="91" text-anchor="middle" fill="#233f35" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">TỦ SÁCH VIỆT NAM</text>
+  <line x1="250" y1="121" x2="350" y2="121" stroke="#233f35"/>
+  <text x="300" y="178" text-anchor="middle" fill="#233f35" font-family="Georgia,serif" font-size="24">Thạch Lam</text>
+  <text x="300" y="276" text-anchor="middle" fill="#233f35" font-family="Georgia,serif" font-size="48" font-weight="bold">DƯỚI BÓNG</text><text x="300" y="343" text-anchor="middle" fill="#233f35" font-family="Georgia,serif" font-size="48" font-weight="bold">HOÀNG LAN</text>
+  <g transform="translate(300 610)" fill="none" stroke="#233f35" stroke-width="1.4" opacity=".8">
+   <circle r="118" stroke-opacity=".5"/><circle r="106" stroke-opacity=".3"/>
+   <ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(35)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(75)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(115)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(155)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(195)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(235)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(275)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(315)"/><ellipse cx="0" cy="-39" rx="22" ry="67" transform="rotate(355)"/>
+   <circle r="20"/><circle r="12"/>
+  </g>
+  <text x="300" y="802" text-anchor="middle" fill="#233f35" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">COMIX · ẤN BẢN ĐIỆN TỬ</text>
+  <rect width="600" height="900" fill="url(#spine)"/>
+  </svg>

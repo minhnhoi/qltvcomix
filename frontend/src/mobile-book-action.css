@@ -1,0 +1,18 @@
+/* Lucian UX/UI Prompt #221 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#221 */
+.mobile-book-action{display:none;--ux-surface:var(--color-surface);--ux-line:var(--color-border);--ux-shadow-strong:var(--overlay);--ux-ink:var(--color-text);--ux-ink-3:var(--color-muted);--ux-accent:var(--color-primary);--ux-accent-ink:var(--color-on-primary)}
+@media(max-width:760px){
+ .mobile-book-action{display:block;position:fixed;inset:auto 0 0;z-index:45;font-family:var(--font-body);box-sizing:border-box}
+ .mobile-book-action *{box-sizing:border-box}
+ .mobile-book-action .u221-br{position:absolute;left:0;right:0;bottom:0;height:calc(72px + env(safe-area-inset-bottom));padding:12px 14px calc(14px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;background:var(--ux-surface);box-shadow:0 -1px 0 var(--ux-line),0 -18px 30px -20px var(--ux-shadow-strong);transform:translateY(110%);transition:transform .45s cubic-bezier(.3,1.2,.5,1),visibility 0s .45s;overflow:hidden;visibility:hidden}
+ .mobile-book-action.is-bar .u221-br{transform:none;visibility:visible;transition-delay:0s}
+ .mobile-book-action .u221-rw{display:flex;align-items:center;gap:10px;height:46px;transition:opacity .2s}
+ .mobile-book-action .u221-th{flex:none;width:44px;height:44px;border-radius:11px;object-fit:contain;background:var(--ux-surface)}
+ .mobile-book-action .u221-rw>div{flex:1;min-width:0}
+ .mobile-book-action .u221-rw b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:700;line-height:1.5;color:var(--ux-ink)}
+ .mobile-book-action .u221-rw small{font-size:12px;color:var(--ux-ink-3)}
+ .mobile-book-action .u221-by{height:42px;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 18px;border:0;border-radius:12px;background:var(--ux-accent);color:var(--ux-accent-ink);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+ .mobile-book-action :is(a,button):focus-visible{outline:2px solid var(--ux-accent);outline-offset:2px}
+ body:has(.mobile-book-action.is-bar) .back-to-top{bottom:calc(88px + env(safe-area-inset-bottom))}
+ body:has(.mobile-book-action) .footer{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.mobile-book-action .u221-br,.mobile-book-action .u221-rw{transition:none}}

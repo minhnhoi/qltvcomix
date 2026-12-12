@@ -1,0 +1,13 @@
+.payment-provider{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid var(--color-border);border-radius:var(--radius-card);background:var(--color-raised)}
+.payment-provider>div{flex:1}.payment-provider small,.payment-pending-row small{display:block;margin-top:4px;color:var(--color-muted);font-size:.8rem}
+.payment-form .amount-presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.payment-form .amount-presets button{min-height:48px;cursor:pointer}.payment-form .amount-presets button:focus-visible{outline:2px solid var(--focus-color);outline-offset:3px}
+.payment-form .field input{font-variant-numeric:tabular-nums;font-size:1.15rem}.payment-form p{margin:0}
+.payment-total{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:18px 0;border-top:1px solid var(--color-border);border-bottom:1px solid var(--color-border)}
+.payment-total strong{font-size:1.5rem;font-variant-numeric:tabular-nums}.payment-qr{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:12px;background:white}
+.payment-bank{display:grid;gap:10px;margin:0}.payment-bank>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}.payment-bank dt{color:var(--color-muted)}.payment-bank dd{margin:0;overflow-wrap:anywhere;font-weight:600}
+.payment-result{text-align:center;color:var(--color-success);padding:16px 0}.payment-waiting{display:flex;justify-content:center;align-items:center;gap:8px;color:var(--color-muted)}
+.payment-details .button{min-height:48px;white-space:normal;text-align:center}.payment-details p{margin:0}.payment-details .form-error{overflow-wrap:anywhere}
+.payment-pending{margin:0 0 24px;padding:20px;border:1px solid var(--color-border);border-radius:var(--radius-card);background:var(--color-surface)}
+.payment-pending h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-family:var(--font-body);font-size:1rem}.payment-pending-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--color-border)}
+@media(max-width:400px){.payment-total strong{font-size:1.3rem}.payment-bank>div{display:block}.payment-bank dd{margin-top:4px}.payment-pending{padding:16px}}

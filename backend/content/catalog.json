@@ -1,0 +1,343 @@
+[
+  {
+    "title": "Độc dược bay",
+    "originalTitle": "Pepper&Carrot — Episode 01",
+    "slug": "pepper-carrot-01",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "format": "Comic",
+    "description": "Một buổi pha chế yên tĩnh bỗng biến thành cuộc thử nghiệm ngoài dự kiến khi chú mèo Carrot nhúng chân vào.",
+    "introduction": "Tập 1 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2014,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-01.webp",
+    "banner": "/assets/banners/pepper-carrot-01.webp",
+    "price": 32000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "free",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep01_Potion-of-Flight.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": true,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-01/1.webp",
+      "pepper-carrot-01/2.webp",
+      "pepper-carrot-01/3.webp",
+      "pepper-carrot-01/4.webp",
+      "pepper-carrot-01/5.webp"
+    ]
+  },
+  {
+    "title": "Độc dược cầu vồng",
+    "originalTitle": "Pepper&Carrot — Episode 02",
+    "slug": "pepper-carrot-02",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "format": "Comic",
+    "description": "Một chuyến đi mua nguyên liệu, một thí nghiệm rực rỡ và những điều kỳ diệu chẳng theo công thức nào.",
+    "introduction": "Tập 2 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2014,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-02.webp",
+    "banner": "/assets/banners/pepper-carrot-02.webp",
+    "price": 34000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "free",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep02_Rainbow-potions.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": true,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-02/1.webp",
+      "pepper-carrot-02/2.webp",
+      "pepper-carrot-02/3.webp",
+      "pepper-carrot-02/4.webp",
+      "pepper-carrot-02/5.webp",
+      "pepper-carrot-02/6.webp",
+      "pepper-carrot-02/7.webp"
+    ]
+  },
+  {
+    "title": "Nguyên liệu bí mật",
+    "originalTitle": "Pepper&Carrot — Episode 03",
+    "slug": "pepper-carrot-03",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "format": "Comic",
+    "description": "Pepper lên đường tìm nguyên liệu cho công thức mới. Thiên nhiên có những quy tắc riêng dành cho vị khách nhỏ.",
+    "introduction": "Tập 3 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2014,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-03.webp",
+    "banner": "/assets/banners/pepper-carrot-03.webp",
+    "price": 36000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "rentable",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep03_The-secret-ingredients.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": true,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-03/1.webp",
+      "pepper-carrot-03/2.webp",
+      "pepper-carrot-03/3.webp",
+      "pepper-carrot-03/4.webp",
+      "pepper-carrot-03/5.webp",
+      "pepper-carrot-03/6.webp",
+      "pepper-carrot-03/7.webp",
+      "pepper-carrot-03/8.webp",
+      "pepper-carrot-03/9.webp"
+    ]
+  },
+  {
+    "title": "Tia sáng thiên tài",
+    "originalTitle": "Pepper&Carrot — Episode 04",
+    "slug": "pepper-carrot-04",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "format": "Comic",
+    "description": "Đôi khi một ý tưởng tuyệt vời chỉ cần thêm chút phép thuật. Và đôi khi nó còn cần một kế hoạch dự phòng.",
+    "introduction": "Tập 4 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2014,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-04.webp",
+    "banner": "/assets/banners/pepper-carrot-04.webp",
+    "price": 38000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "rentable",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep04_Stroke-of-genius.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": true,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-04/1.webp",
+      "pepper-carrot-04/2.webp",
+      "pepper-carrot-04/3.webp",
+      "pepper-carrot-04/4.webp",
+      "pepper-carrot-04/5.webp",
+      "pepper-carrot-04/6.webp",
+      "pepper-carrot-04/7.webp",
+      "pepper-carrot-04/8.webp"
+    ]
+  },
+  {
+    "title": "Món quà mùa đông",
+    "originalTitle": "Pepper&Carrot — Episode 05",
+    "slug": "pepper-carrot-05",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Slice of Life"
+    ],
+    "format": "Comic",
+    "description": "Giữa tiết trời lạnh, một món quà bất ngờ làm sáng lên căn nhà nhỏ của Pepper và Carrot.",
+    "introduction": "Tập 5 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2014,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-05.webp",
+    "banner": "/assets/banners/pepper-carrot-05.webp",
+    "price": 40000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "rentable",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep05_Special-holiday-episode.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": false,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-05/1.webp",
+      "pepper-carrot-05/2.webp",
+      "pepper-carrot-05/3.webp",
+      "pepper-carrot-05/4.webp",
+      "pepper-carrot-05/5.webp",
+      "pepper-carrot-05/6.webp"
+    ]
+  },
+  {
+    "title": "Cuộc thi độc dược",
+    "originalTitle": "Pepper&Carrot — Episode 06",
+    "slug": "pepper-carrot-06",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "format": "Comic",
+    "description": "Những phù thủy trẻ tụ họp để thử tài. Pepper mang theo công thức của mình cùng một người bạn không chịu đứng yên.",
+    "introduction": "Tập 6 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2015,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-06.webp",
+    "banner": "/assets/banners/pepper-carrot-06.webp",
+    "price": 42000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "rentable",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep06_The-Potion-Contest.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": false,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-06/1.webp",
+      "pepper-carrot-06/2.webp",
+      "pepper-carrot-06/3.webp",
+      "pepper-carrot-06/4.webp",
+      "pepper-carrot-06/5.webp",
+      "pepper-carrot-06/6.webp",
+      "pepper-carrot-06/7.webp",
+      "pepper-carrot-06/8.webp",
+      "pepper-carrot-06/9.webp",
+      "pepper-carrot-06/10.webp",
+      "pepper-carrot-06/11.webp"
+    ]
+  },
+  {
+    "title": "Điều ước",
+    "originalTitle": "Pepper&Carrot — Episode 07",
+    "slug": "pepper-carrot-07",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Drama"
+    ],
+    "format": "Comic",
+    "description": "Một điều ước tưởng chừng đơn giản mở ra những khả năng chẳng ai có thể đoán trước.",
+    "introduction": "Tập 7 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2015,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-07.webp",
+    "banner": "/assets/banners/pepper-carrot-07.webp",
+    "price": 44000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "rentable",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep07_The-Wish.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": false,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-07/1.webp",
+      "pepper-carrot-07/2.webp",
+      "pepper-carrot-07/3.webp",
+      "pepper-carrot-07/4.webp",
+      "pepper-carrot-07/5.webp",
+      "pepper-carrot-07/6.webp",
+      "pepper-carrot-07/7.webp"
+    ]
+  },
+  {
+    "title": "Sinh nhật của Pepper",
+    "originalTitle": "Pepper&Carrot — Episode 08",
+    "slug": "pepper-carrot-08",
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "publisher": "Pepper&Carrot",
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "format": "Comic",
+    "description": "Ngày sinh nhật đến cùng những người bạn và một bất ngờ mang đậm màu sắc xứ Hereva.",
+    "introduction": "Tập 8 trong loạt truyện Pepper&Carrot. Nội dung đọc bằng tiếng Anh; tên và phần giới thiệu tiếng Việt do COMIX biên tập. Tác phẩm được đọc miễn phí tại nguồn. Giá thuê chỉ phục vụ mô phỏng ví và hoàn tiền.",
+    "year": 2015,
+    "status": "completed",
+    "cover": "/assets/covers/pepper-carrot-08.webp",
+    "banner": "/assets/banners/pepper-carrot-08.webp",
+    "price": 46000,
+    "days": 7,
+    "refundRate": 0.8,
+    "penaltyRate": 0.1,
+    "access": "rentable",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.peppercarrot.com/en/webcomic/ep08_Pepper-s-Birthday-Party.html",
+      "attribution": "Art & scenario: David Revoy. English proofreading and Hereva contributors: see original source and credits retained on the final page. Covers/banner cropped and resized; story pages resized to WebP. No story or dialogue changes. Not endorsed by the author.",
+      "verified": true
+    },
+    "featured": false,
+    "hidden": false,
+    "pages": [
+      "pepper-carrot-08/1.webp",
+      "pepper-carrot-08/2.webp",
+      "pepper-carrot-08/3.webp",
+      "pepper-carrot-08/4.webp",
+      "pepper-carrot-08/5.webp",
+      "pepper-carrot-08/6.webp",
+      "pepper-carrot-08/7.webp",
+      "pepper-carrot-08/8.webp"
+    ]
+  }
+]

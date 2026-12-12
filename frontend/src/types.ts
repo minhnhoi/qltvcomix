@@ -1,0 +1,15 @@
+export type User={_id:string;name:string;email:string;role:'user'|'admin';verified:boolean;balance:number};
+export type License={name:string;url:string;source:string;attribution:string;verified:boolean};
+export type Book={_id:string;title:string;originalTitle:string;slug:string;cover:string;banner:string;coverSource?:string;coverNote?:string;author:string;artist:string;publisher:string;genres:string[];format:string;language?:string;previewPages?:number;sourceId?:string;pageCount?:number;description:string;introduction:string;year:number;status:string;chapters:number;rating:number;reviews:number;rentals:number;price:number;days:number;refundRate:number;penaltyRate:number;access:'free'|'rentable'|'external';license:License;featured:boolean;hidden:boolean};
+export type Chapter={_id:string;book:string;number:number;title:string;pageCount:number;kind?:'image'|'text';pages?:string[]};
+export type Review={_id:string;user:{name:string};rating:number;comment:string;createdAt:string};
+export type RentalTiming={_id:string;status:'active'|'returned';startedAt?:string;expiresAt:string;createdAt?:string;returnedAt?:string};
+export type Rental=RentalTiming&{book:Book;price:number;refundBase:number;createdAt:string;refund?:number};
+export type Progress={_id:string;book:Book;chapter:Chapter;page:number;mode:'vertical'|'paged';updatedAt:string};
+export type Purchase={_id:string;book:Book;price:number;demo:boolean;createdAt:string};
+export type Library={purchases?:Purchase[];rentals:Rental[];favorites:Book[];progress:Progress[];counts?:{active:number;returned:number;favorites:number;history:number;purchased:number};page?:number;pages?:number;total?:number};
+export type Ledger={_id:string;user?:User;type:'topup'|'rental'|'refund'|'purchase';amount:number;balanceAfter:number;description:string;createdAt:string;demo:boolean};
+export type Catalog={items:Book[];total:number;page:number;pages:number};
+export type Detail={book:Book;chapters:Chapter[];reviews:Review[];favorite:boolean;readAccess?:{owned:boolean;rental:RentalTiming|null}};
+export type Reader={preview?:boolean;totalPages?:number;rental?:RentalTiming|null;book:Book;chapter:Chapter;chapters:Chapter[];progress?:{chapter:string;page:number;mode:'vertical'|'paged'};pages:{page:number;url:string}[]};
+export type Notice={_id:string;title:string;message:string;read:boolean;createdAt:string};

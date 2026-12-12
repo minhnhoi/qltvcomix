@@ -1,0 +1,378 @@
+{
+  "vi-truyen-kieu": {
+    "provider": "Nhà xuất bản Kim Đồng",
+    "edition": "https://nxbkimdong.com.vn/truyen-kieu-26",
+    "title": "Truyện Kiều",
+    "authors": [
+      "Nguyễn Du"
+    ],
+    "publisher": "Nhà xuất bản Kim Đồng",
+    "isbn": "9786042254960",
+    "relationType": "same-work",
+    "relation": "Bìa ấn bản Truyện Kiều của Nguyễn Du, Nhà xuất bản Kim Đồng. Bản văn và phân trang đọc theo bản chép Wikisource, không phải bản in này.",
+    "source": "https://nxbkimdong.com.vn/truyen-kieu-26",
+    "imageUrl": "https://bizweb.dktcdn.net/100/576/749/products/van-hoc-trong-nha-truong-truyen-kieu.jpg?v=1795610082880",
+    "retrievedAt": "2026-12-11T19:20:04.740Z",
+    "sha256": "f21df06559ad1c54abeda2547403e322c297c48b006aa44aede1b9d773cea851",
+    "sourceSha256": "704cd74ea83cdd79554f8b4561c2e774844b2e252487dda4c87fb9ddf1037b82",
+    "width": 401,
+    "height": 600,
+    "dimensions": {
+      "width": 401,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 800,
+      "height": 1196
+    },
+    "format": "webp",
+    "bytes": 56272,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "dab5c2fd37c01934d859cea96604ad1c8edd9a9690c77df2b253c3a5d6611d71"
+  },
+  "vi-luc-van-tien": {
+    "provider": "Sách Khai Phóng",
+    "edition": "https://www.sachkhaiphong.com/luc-van-tien-truyen-ban-nom-chep-nam-1876-tai-paris-bia-mem-nguyen-dinh-chieu",
+    "title": "Lục Vân Tiên truyện – Bản Nôm chép năm 1876 tại Paris",
+    "authors": [
+      "Nguyễn Đình Chiểu"
+    ],
+    "publisher": "Nhà xuất bản Đại học Sư phạm",
+    "relationType": "same-work",
+    "relation": "Bìa ấn bản Lục Vân Tiên truyện – Bản Nôm chép năm 1876 tại Paris của Nguyễn Đình Chiểu (NXB Đại học Sư phạm, 2025). Đây là ấn bản Nôm có phiên âm; bản đọc COMIX dùng bản Quốc ngữ từ Wikisource, không phải bản in này.",
+    "source": "https://www.sachkhaiphong.com/luc-van-tien-truyen-ban-nom-chep-nam-1876-tai-paris-bia-mem-nguyen-dinh-chieu",
+    "imageUrl": "https://bizweb.dktcdn.net/100/490/462/products/1739703212.jpg?v=1739705264790",
+    "retrievedAt": "2026-12-11T19:20:04.819Z",
+    "sha256": "4013be6cbb018998031c1d632dee64cde55d4baebf76e6b3b0af18df6fd94bc0",
+    "sourceSha256": "30873cdf06c713dabab96e4454ff653253e195a5e99eb29280750fd37e94fbff",
+    "width": 305,
+    "height": 415,
+    "dimensions": {
+      "width": 305,
+      "height": 415
+    },
+    "sourceDimensions": {
+      "width": 305,
+      "height": 415
+    },
+    "format": "webp",
+    "bytes": 12064,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "cbaa5b24af039d57d3647e249fe2da1e3e1281d9578f94eda52c2038c13a1138"
+  },
+  "vi-hai-dua-tre": {
+    "provider": "Nhà sách Phương Nam",
+    "edition": "https://nhasachphuongnam.com/products/hai-dua-tre-1080",
+    "title": "Hai đứa trẻ – Tủ sách Văn học Việt Nam trong nhà trường",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Hai đứa trẻ của Thạch Lam, tủ sách Văn học Việt Nam trong nhà trường (NXB Văn Học, 2026, 180 trang). COMIX chỉ cung cấp truyện ngắn Hai đứa trẻ từ Wikisource, không phải toàn bộ tập sách.",
+    "source": "https://nhasachphuongnam.com/products/hai-dua-tre-1080",
+    "imageUrl": "https://cdn.hstatic.net/products/200001055148/hai-dua-tre-893523001080-1_d8f309d248f54712a3b15fe5d1eaf28e.png",
+    "retrievedAt": "2026-12-11T19:20:05.168Z",
+    "sha256": "0f1ef20def69a70026a45b83e15805e8d889f3498fb0ab5a7211799329c4c2f6",
+    "sourceSha256": "d6d6b07b180672dbf46837b0bf3bb54e1294fda3533422f3760e00e5f459acbd",
+    "width": 600,
+    "height": 600,
+    "dimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 800,
+      "height": 800
+    },
+    "format": "webp",
+    "bytes": 84766,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "0d647754ec5b1e3d003909694ed63f7020c9b45a95d1b93252403bff101265f9"
+  },
+  "vi-gio-lanh-dau-mua": {
+    "provider": "Nhà xuất bản Kim Đồng",
+    "edition": "https://nxbkimdong.com.vn/gio-lanh-dau-mua-26",
+    "title": "Gió lạnh đầu mùa",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Kim Đồng",
+    "isbn": "9786042106702",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Gió lạnh đầu mùa của Thạch Lam, tủ sách Văn học trong nhà trường (NXB Kim Đồng, 204 trang). COMIX chỉ cung cấp truyện ngắn cùng tên từ Wikisource, không phải toàn bộ tập sách.",
+    "source": "https://nxbkimdong.com.vn/gio-lanh-dau-mua-26",
+    "imageUrl": "https://bizweb.dktcdn.net/100/576/749/products/tu-sach-van-hoc-trong-nha-truong-gio-lanh-dau-mua-tb-2025-565c7840ffe54685874f426a6d57bd9f-4f9e16f5-43e7-4fd2-b6d2-9b6d87546f4b.jpg?v=1784695388927",
+    "retrievedAt": "2026-12-11T19:20:05.326Z",
+    "sha256": "618ef6cb3d988ea6ee0b1c063fb4ffc0a5c65bf008cdef8531af5386fbe65f0e",
+    "sourceSha256": "74dbd419ee12db58305a405723a56121acaf88b1ae7079968247175ee362dc0c",
+    "width": 411,
+    "height": 600,
+    "dimensions": {
+      "width": 411,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 800,
+      "height": 1169
+    },
+    "format": "webp",
+    "bytes": 79384,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "73ec68ff19acef93fb2a0067100aeb514c84e59ce9fa36c151b2d40cdc106089"
+  },
+  "vi-duoi-bong-hoang-lan": {
+    "provider": "Nhà sách Phương Nam",
+    "edition": "https://nhasachphuongnam.com/products/hai-dua-tre",
+    "title": "Hai đứa trẻ",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tuyển tập Hai đứa trẻ của Thạch Lam (NXB Văn Học). Nhà sách liệt kê Dưới bóng hoàng lan trong tập này; COMIX chỉ cung cấp truyện ngắn Dưới bóng hoàng lan từ Wikisource, không phải toàn bộ tuyển tập.",
+    "metadataNote": "Trang nhà sách ghi mã hàng 9786043077940 nhưng tên tệp ảnh là 9786043943078; không gán ISBN vì chưa đối chiếu được hai mã với bản in.",
+    "source": "https://nhasachphuongnam.com/products/hai-dua-tre",
+    "imageUrl": "https://cdn.hstatic.net/products/200001055148/9786043943078_1_e106fb398e2f48288410c6be5d020d77_1502c3c984b745769a9f6ee1af5a480a.jpg",
+    "retrievedAt": "2026-12-11T19:20:05.695Z",
+    "sha256": "d2a22dae7b6ede14171b660d08092166a13e471ecd06b4904308fcf8bd0e5e29",
+    "sourceSha256": "f73f584ac03606e911b0f934afd4f35f5288ed6dbe40a629955a8893bb931642",
+    "width": 600,
+    "height": 600,
+    "dimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "format": "webp",
+    "bytes": 64010,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "989e440d0931d98e25dbe83a0c51f75493762631adda68f387b012e91388ccdf"
+  },
+  "vi-nha-me-le": {
+    "provider": "Nhà sách Phương Nam",
+    "edition": "https://nhasachphuongnam.com/products/tuyen-tap-thach-lam-0002",
+    "title": "Tuyển tập Thạch Lam",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa Tuyển tập Thạch Lam (NXB Văn Học, Minh Long, 2025). Nhà sách liệt kê Nhà mẹ Lê trong tuyển tập; COMIX chỉ cung cấp truyện ngắn Nhà mẹ Lê từ Wikisource, không phải toàn bộ tuyển tập.",
+    "source": "https://nhasachphuongnam.com/products/tuyen-tap-thach-lam-0002",
+    "imageUrl": "https://cdn.hstatic.net/products/200001055148/tuyen-tap-thach-lam-893623810002-1_a0ef6ec723a946bfb973be7cc4a6838c.png",
+    "retrievedAt": "2026-12-11T19:20:05.897Z",
+    "sha256": "171c6219ce95332fb757c1a2d9284297b94ccfcfe537b86b37571652ba20c1b4",
+    "sourceSha256": "8d19394c99d4724dcb72f0158214f54d58a8a871dc060073fe1034da60b1e9a7",
+    "width": 600,
+    "height": 600,
+    "dimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 800,
+      "height": 800
+    },
+    "format": "webp",
+    "bytes": 52230,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "e5f7333fd560413378e6f70ab1a6bfc3a0a2161fcb11be7489017fed039da4c1"
+  },
+  "vi-co-hang-xen": {
+    "provider": "Nhà sách Phương Nam",
+    "edition": "https://nhasachphuongnam.com/products/danh-tac-viet-nam-truyen-ngan-thach-lam",
+    "title": "Danh tác Việt Nam – Truyện ngắn Thạch Lam",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Danh tác Việt Nam – Truyện ngắn Thạch Lam. Lời giới thiệu của nhà sách nêu truyện Cô hàng xén; COMIX chỉ cung cấp truyện ngắn đó từ Wikisource, không phải toàn bộ tuyển tập.",
+    "source": "https://nhasachphuongnam.com/products/danh-tac-viet-nam-truyen-ngan-thach-lam",
+    "imageUrl": "https://cdn.hstatic.net/products/200001055148/danh-tac-viet-nam-truyen-ngan-thach-lam_1c009a58f15a4492b1523d9305235381.jpg",
+    "retrievedAt": "2026-12-11T19:20:06.033Z",
+    "sha256": "aa4f1f13c976491426a62f758bccd735f4f0edc57d59c4fd59738db81fbc0682",
+    "sourceSha256": "b5fe871243635784341d5ea3e59eedea3274720ce9e0678c536e3b91b9675bbf",
+    "width": 371,
+    "height": 600,
+    "dimensions": {
+      "width": 371,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 557,
+      "height": 900
+    },
+    "format": "webp",
+    "bytes": 82556,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "ab4022628152b67192b0a88152eceb9f8f2026954d1312ab3c4ea23738f7b00e"
+  },
+  "vi-soi-toc": {
+    "provider": "Nhã Nam",
+    "edition": "https://nhanam.vn/soi-toc-danh-tac-bia-cung-125-000",
+    "title": "Sợi tóc – Việt Nam danh tác (bìa cứng)",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhã Nam (đơn vị phát hành)",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Sợi tóc của Thạch Lam, bản bìa cứng Việt Nam danh tác do Nhã Nam phát hành. Trang nguồn liệt kê năm truyện, trong đó có Sợi tóc; COMIX chỉ cung cấp truyện ngắn cùng tên từ Wikisource, không phải toàn bộ tập sách.",
+    "source": "https://nhanam.vn/soi-toc-danh-tac-bia-cung-125-000",
+    "imageUrl": "https://bizweb.dktcdn.net/100/625/048/products/53-4323e575-2365-47ff-988c-d5a72229ea97.webp?v=1791450757123",
+    "retrievedAt": "2026-12-11T19:20:06.105Z",
+    "sha256": "7b89587b1d9c01ecc96d3ceb4667f35c0399ed2274db25b9a8352327aed12b5c",
+    "sourceSha256": "8dc6ec7f7854b65f41ba13a4b375665a915c53b867c4495f2f085acb31818b0e",
+    "width": 600,
+    "height": 600,
+    "dimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "format": "webp",
+    "bytes": 35292,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "3a1df6ab8416b0d008b81886970c71a81fe67f5f6136e1be5725ff8b02501505"
+  },
+  "vi-mot-con-gian": {
+    "provider": "Nhà sách Phương Nam",
+    "edition": "https://nhasachphuongnam.com/products/hai-dua-tre-1",
+    "title": "Danh tác Việt Nam – Hai đứa trẻ",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Danh tác Việt Nam – Hai đứa trẻ của Thạch Lam (NXB Văn Học, 2025, 166 trang). Nhà sách liệt kê Một cơn giận trong tập này; COMIX chỉ cung cấp truyện ngắn Một cơn giận từ Wikisource, không phải toàn bộ tuyển tập.",
+    "source": "https://nhasachphuongnam.com/products/hai-dua-tre-1",
+    "imageUrl": "https://cdn.hstatic.net/products/200001055148/b_a-hai-_a-tr__b71b39c10a054fcda06fa620934f5774.jpg",
+    "retrievedAt": "2026-12-11T19:20:06.186Z",
+    "sha256": "15173128374424b63367f508072c5bbb7573b4ee09554567a218d68f912c5dcd",
+    "sourceSha256": "f3ef108042de9b4f7ab2a04762d5a7c999193062688ccc8605d3d483ed56797b",
+    "width": 600,
+    "height": 600,
+    "dimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 600,
+      "height": 600
+    },
+    "format": "webp",
+    "bytes": 41596,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "2a3ce69ca55d9940bdbdbe61416021a1d6d1a9018fedf1c2544fa3af262e9358"
+  },
+  "vi-doi": {
+    "provider": "Nhã Nam",
+    "edition": "https://nhanam.vn/gio-dau-mua-danh-tac-tb-58-000",
+    "title": "Gió đầu mùa – Việt Nam danh tác",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Hội Nhà Văn / Nhã Nam",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Gió đầu mùa của Thạch Lam, bản Việt Nam danh tác do Nhã Nam phát hành. Đói là truyện trong tập Gió đầu mùa; COMIX chỉ cung cấp truyện ngắn Đói từ Wikisource, không phải toàn bộ tập sách.",
+    "source": "https://nhanam.vn/gio-dau-mua-danh-tac-tb-58-000",
+    "imageUrl": "https://bizweb.dktcdn.net/100/625/048/products/giodaumua.webp?v=1791542653803",
+    "retrievedAt": "2026-12-11T19:20:06.380Z",
+    "sha256": "428d1680693ff438a526f6c72b14480fdc223806edba1b0070cafbaf87910754",
+    "sourceSha256": "932d9a961d7dc38804937561037d6af01e651f12564934deb097abd4bd8474da",
+    "width": 412,
+    "height": 600,
+    "dimensions": {
+      "width": 412,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 703,
+      "height": 1024
+    },
+    "format": "webp",
+    "bytes": 80646,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "521404b94035c6d3f436696c88998f9e77e64fe361867f8222473286b300a5de"
+  },
+  "vi-tro-ve": {
+    "provider": "Sách Khai Phóng",
+    "edition": "https://www.sachkhaiphong.com/gio-lanh-dau-mua-tap-truyen-ngan-thach-lam",
+    "title": "Gió lạnh đầu mùa – Tập truyện ngắn",
+    "authors": [
+      "Thạch Lam"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "relationType": "collection-containing-story",
+    "relation": "Bìa tập Gió lạnh đầu mùa – Tập truyện ngắn của Thạch Lam (NXB Văn Học, 2023, 220 trang). Trang nguồn liệt kê Trở về trong tập này; COMIX chỉ cung cấp truyện ngắn Trở về từ Wikisource, không phải toàn bộ tuyển tập.",
+    "source": "https://www.sachkhaiphong.com/gio-lanh-dau-mua-tap-truyen-ngan-thach-lam",
+    "imageUrl": "https://bizweb.dktcdn.net/100/490/462/products/1702574248.jpg?v=1702574329357",
+    "retrievedAt": "2026-12-11T19:20:06.455Z",
+    "sha256": "93ebe60245f44ee003bc31f1189e6bf4a431cd05adec6c31e34e3db6be5872cb",
+    "sourceSha256": "2f968614c216710ba5f3b6ec814910c30bc4b4c4e0875307a73a0d0e28089bf4",
+    "width": 305,
+    "height": 447,
+    "dimensions": {
+      "width": 305,
+      "height": 447
+    },
+    "sourceDimensions": {
+      "width": 305,
+      "height": 447
+    },
+    "format": "webp",
+    "bytes": 17062,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "c8b913652189b4fa2f9ca3243b75b84cb20703a180704daaec635d1bab404754"
+  },
+  "vi-song-chet-mac-bay": {
+    "provider": "Momo Bookstore (Mua Bán Sách Cũ)",
+    "edition": "https://muabansachcu.vn/products/tac-pham-chon-loc-pham-duy-ton",
+    "title": "Tác phẩm chọn lọc Phạm Duy Tốn",
+    "authors": [
+      "Phạm Duy Tốn"
+    ],
+    "publisher": "Nhà xuất bản Văn Học",
+    "year": 2002,
+    "relationType": "collection-containing-story",
+    "relation": "Ảnh bìa tuyển tập Tác phẩm chọn lọc Phạm Duy Tốn (NXB Văn Học, 2002) từ Momo Bookstore. Trang nhà sách xác nhận tập này có Sống chết mặc bay; COMIX chỉ cung cấp truyện ngắn Sống chết mặc bay từ Wikisource, không phải toàn bộ tuyển tập.",
+    "source": "https://muabansachcu.vn/products/tac-pham-chon-loc-pham-duy-ton",
+    "imageUrl": "https://cdn.hstatic.net/products/200000481913/8145164c-b3f0-4c9b-a2eb-e97949383719_c1a6192f1e1a4c93967a036074083f9f_1024x1024.jpg",
+    "retrievedAt": "2026-12-11T19:33:22.300Z",
+    "sha256": "04a6aa6c0a62c54ee6bce2b3d01faed9c4f57a34c909f0cf3acae227571d96b5",
+    "sourceSha256": "44329759dc31bd56ce5ab8a6aab17e6509bd1b9b939b2915e17dae64abaa6a85",
+    "width": 450,
+    "height": 600,
+    "dimensions": {
+      "width": 450,
+      "height": 600
+    },
+    "sourceDimensions": {
+      "width": 768,
+      "height": 1024
+    },
+    "format": "webp",
+    "bytes": 49854,
+    "rights": "Ảnh bìa ấn bản thương mại từ trang giới thiệu sách công khai; quyền đối với ảnh chụp và thiết kế bìa thuộc các chủ sở hữu tương ứng. Không áp dụng phạm vi công cộng hay giấy phép CC BY-SA của bản văn cho ảnh bìa.",
+    "processing": "Giữ toàn bộ ảnh chụp mặt trước và tỷ lệ gốc; thu nhỏ tối đa 600 px mỗi chiều, không phóng lớn; WebP chất lượng 88.",
+    "sourcePageSha256": "38faeda9b5f20cc5c1fd5b57c9ab71895ae8cf2f5769c7767d105fcc8b034df8"
+  }
+}

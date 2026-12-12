@@ -1,0 +1,17 @@
+import readline from 'node:readline/promises';
+import { stdin,stdout } from 'node:process';
+import bcrypt from 'bcryptjs';
+import mongoose from 'mongoose';
+import { connect } from './config.js';
+import { User,Wallet,Audit } from './models.js';
+import { email,password } from './helpers.js';
+const rl=readline.createInterface({input:stdin,output:stdout});
+const adminEmail=email.parse(await rl.question('Email admin (tài khoản mới): '));
+const name=await rl.question('Tên hiển thị: ');
+rl.close();
+stdout.write('Mật khẩu (ẩn, ít nhất 12 ký tự, hoa/thường/số/ký tự đặc biệt): ');
+const secret=await new Promise<string>(resolve=>{if(!stdin.isTTY)throw new Error('Cần terminal tương tác để ẩn mật khẩu.');stdin.setRawMode(true);stdin.resume();let value='';const handler=(chunk:Buffer)=>{for(const character of chunk.toString()){if(character==='\r'||character==='\n'){stdin.setRawMode(false);stdin.pause();stdin.off('data',handler);stdout.write('\n');resolve(value);return;}if(character==='\u0003')process.exit(130);if(character==='\u007f'||character==='\b')value=value.slice(0,-1);else value+=character;}};stdin.on('data',handler);});
+password.parse(secret);await connect();await User.init();await Wallet.init();
+if(await User.exists({email:adminEmail}))throw new Error('Email đã tồn tại; lệnh không tự nâng quyền tài khoản.');
+await mongoose.connection.transaction(async session=>{const [user]=await User.create([{name:name.trim()||'Administrator',email:adminEmail,passwordHash:await bcrypt.hash(secret,12),role:'admin',verified:true}],{session});await Wallet.create([{user:user._id}],{session});await Audit.create([{actor:user._id,action:'admin.bootstrap'}],{session});});
+console.log('Đã tạo admin, số dư 0.');await mongoose.disconnect();

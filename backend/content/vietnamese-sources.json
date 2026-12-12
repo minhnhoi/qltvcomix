@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "vi-truyen-kieu",
+    "title": "Truyện Kiều",
+    "author": "Nguyễn Du",
+    "death": 1820,
+    "format": "Poetry",
+    "source": "Truyện Kiều",
+    "description": "Truyện thơ lục bát kể cuộc đời Thúy Kiều, với những suy tư về tài năng, thân phận và lòng hiếu nghĩa.",
+    "revisions": [
+      {
+        "title": "Truyện Kiều",
+        "revision": 206607,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=206607",
+        "htmlSha256": "42ccf5cdf486b5ffbfc703ec2e6f130ac830df72e3aa9f208ab298db6c8af6a9"
+      }
+    ],
+    "sha256": "afe322edf7375f9cbe32b7d3e4d173cc086343a3370129ea45ed38b0c4095a0e",
+    "characters": 107456,
+    "retrievedAt": "2026-12-01T12:28:46.362Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ANguy%E1%BB%85n_Du",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-luc-van-tien",
+    "title": "Lục Vân Tiên",
+    "author": "Nguyễn Đình Chiểu",
+    "death": 1888,
+    "format": "Poetry",
+    "source": "Lục Vân Tiên (bản Quốc ngữ 2082 câu)",
+    "parts": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "description": "Truyện thơ Nôm về Lục Vân Tiên và Kiều Nguyệt Nga, đề cao lòng nhân nghĩa và tinh thần cứu người gặp nạn.",
+    "revisions": [
+      {
+        "title": "Lục Vân Tiên (bản Quốc ngữ 2082 câu)/I",
+        "revision": 38436,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=38436",
+        "htmlSha256": "2913c53fb947de635d5b223c8f5e4bbde6bef0551417e08bf2b7567de70abb0a"
+      },
+      {
+        "title": "Lục Vân Tiên (bản Quốc ngữ 2082 câu)/II",
+        "revision": 200781,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=200781",
+        "htmlSha256": "89f3938ed6ddc1ad64da1908cd024f1c2cb743c3259ca0cc566ed402f28b63b9"
+      },
+      {
+        "title": "Lục Vân Tiên (bản Quốc ngữ 2082 câu)/III",
+        "revision": 55235,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=55235",
+        "htmlSha256": "6a7746e6b336044611782908f3c23bc5c4fc92bb00e8f0ce9170017a764b0013"
+      },
+      {
+        "title": "Lục Vân Tiên (bản Quốc ngữ 2082 câu)/IV",
+        "revision": 38439,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=38439",
+        "htmlSha256": "dd3a5f399a0fd633601a34ef3420045ac15633154ad578d5c0a83e53394d01c8"
+      }
+    ],
+    "sha256": "8a94c0973d4a0604fd267df368d18e41e3a57f8ff89421e1342787fc27de7881",
+    "characters": 69112,
+    "retrievedAt": "2026-12-01T12:28:57.303Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/L%E1%BB%A5c_V%C3%A2n_Ti%C3%AAn_(b%E1%BA%A3n_Qu%E1%BB%91c_ng%E1%BB%AF_2082_c%C3%A2u)",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ANguy%E1%BB%85n_%C4%90%C3%ACnh_Chi%E1%BB%83u",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-song-chet-mac-bay",
+    "title": "Sống chết mặc bay",
+    "author": "Phạm Duy Tốn",
+    "death": 1924,
+    "source": "Sống chết mặc bay",
+    "year": 1918,
+    "description": "Giữa một đêm mưa lũ, dân phu chống chọi giữ đê trong khi viên quan phụ mẫu mải mê đánh tổ tôm.",
+    "revisions": [
+      {
+        "title": "Sống chết mặc bay",
+        "revision": 203701,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=203701",
+        "htmlSha256": "de4527ed7e4eb58822e84fe3e699930d327fef8296ea8ea5791b410fd8a8d6b4"
+      }
+    ],
+    "sha256": "d3f27c87b9969a11ca3bd638aef04bfb513e7af2a0dfcc74dcc9a63439b2e9fb",
+    "characters": 5895,
+    "retrievedAt": "2026-12-01T12:28:59.495Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/S%E1%BB%91ng_ch%E1%BA%BFt_m%E1%BA%B7c_bay",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3APh%E1%BA%A1m_Duy_T%E1%BB%91n",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-hai-dua-tre",
+    "title": "Hai đứa trẻ",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Hai đứa trẻ",
+    "year": 1938,
+    "description": "Một phố huyện nghèo khi chiều buông, hai chị em Liên và An đợi chuyến tàu đêm mang theo ánh sáng của một thế giới khác.",
+    "revisions": [
+      {
+        "title": "Hai đứa trẻ",
+        "revision": 205784,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=205784",
+        "htmlSha256": "ce15fe973449431b1e81705bb050699d09b5f9552c4b87ee9886c6c649ab4ce4"
+      }
+    ],
+    "sha256": "4575eb7665613e7ddbdced1841169c515e0e5c1867123c19145dcf4897a87c51",
+    "characters": 12691,
+    "retrievedAt": "2026-12-01T12:29:01.954Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/Hai_%C4%91%E1%BB%A9a_tr%E1%BA%BB",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-gio-lanh-dau-mua",
+    "title": "Gió lạnh đầu mùa",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Gió lạnh đầu mùa",
+    "year": 1937,
+    "description": "Trong buổi gió rét đầu mùa, hai chị em Sơn đem chiếc áo bông cũ cho một em bé nghèo, mở ra câu chuyện về tình thương.",
+    "revisions": [
+      {
+        "title": "Gió lạnh đầu mùa",
+        "revision": 206673,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=206673",
+        "htmlSha256": "a8c67ed9f24294102e6910f82f7f6dc75407da3ed3fc187174fe129d7df80634"
+      }
+    ],
+    "sha256": "39f2c3e4ed01748e044b2b5db13828c050534b1957058bfc3bac8ecf401c0633",
+    "characters": 8351,
+    "retrievedAt": "2026-12-01T12:29:04.162Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/Gi%C3%B3_l%E1%BA%A1nh_%C4%91%E1%BA%A7u_m%C3%B9a",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-duoi-bong-hoang-lan",
+    "title": "Dưới bóng hoàng lan",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Dưới bóng hoàng lan",
+    "description": "Thanh trở về ngôi nhà của bà, gặp lại Nga và những cảm xúc dịu dàng dưới bóng cây hoàng lan quen thuộc.",
+    "revisions": [
+      {
+        "title": "Dưới bóng hoàng lan",
+        "revision": 205716,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=205716",
+        "htmlSha256": "7e4e216797dcc60b494afd785d88d929649970ebd239cf0bb1aebcd0e2465cf2"
+      }
+    ],
+    "sha256": "b319ebd5b039f9d4be2fd91ddd6c1dda6f0d4361cbe3580435e4ccdd3bfef996",
+    "characters": 9334,
+    "retrievedAt": "2026-12-01T12:29:06.362Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/D%C6%B0%E1%BB%9Bi_b%C3%B3ng_ho%C3%A0ng_lan",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-nha-me-le",
+    "title": "Nhà mẹ Lê",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Nhà mẹ Lê",
+    "description": "Câu chuyện về một người mẹ nghèo cùng những đứa con nơi phố chợ, khắc họa cảnh mưu sinh và tình mẫu tử.",
+    "revisions": [
+      {
+        "title": "Nhà mẹ Lê",
+        "revision": 203168,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=203168",
+        "htmlSha256": "03f6178f7af2132b8c6e00f35e2b0b8eb5ede7e28cf2b5f310254f283b135608"
+      }
+    ],
+    "sha256": "f4693a64bee8b60e99e88546a068bdd27a4065a962282777a4703d834c8d816d",
+    "characters": 9740,
+    "retrievedAt": "2026-12-01T12:29:08.613Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/Nh%C3%A0_m%E1%BA%B9_L%C3%AA",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-co-hang-xen",
+    "title": "Cô hàng xén",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Cô hàng xén",
+    "description": "Theo bước cô Tâm với gánh hàng xén, câu chuyện kể về những hy sinh lặng lẽ của người phụ nữ cho gia đình.",
+    "revisions": [
+      {
+        "title": "Cô hàng xén",
+        "revision": 106593,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=106593",
+        "htmlSha256": "ed3894f3662c69c29d65bcd83c0300905fa127b55fa0996f27ea92bec20cf5fd"
+      }
+    ],
+    "sha256": "c1f82dee522917136d01f76665ec2616b88bdf6df5b934c09bcf4290f689410e",
+    "characters": 21654,
+    "retrievedAt": "2026-12-01T12:29:11.073Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/C%C3%B4_h%C3%A0ng_x%C3%A9n",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-soi-toc",
+    "title": "Sợi tóc",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Sợi tóc (truyện ngắn)",
+    "year": 1942,
+    "description": "Một chiếc ví để quên và một phút do dự khiến nhân vật tự nhìn lại ranh giới mong manh giữa sự ngay thẳng và cám dỗ.",
+    "revisions": [
+      {
+        "title": "Sợi tóc (truyện ngắn)",
+        "revision": 204927,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=204927",
+        "htmlSha256": "5fe4743562aab0beb7b5617edf5b365df5bc3d4c022479f6a1f83143315c655c"
+      }
+    ],
+    "sha256": "b7bdd1b7fffdc4d3e9cb443770c9f24522aa238b989a5591a05d8faad70e6b87",
+    "characters": 12374,
+    "retrievedAt": "2026-12-01T12:29:13.287Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/S%E1%BB%A3i_t%C3%B3c_(truy%E1%BB%87n_ng%E1%BA%AFn)",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-mot-con-gian",
+    "title": "Một cơn giận",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Một cơn giận",
+    "description": "Một phút nóng giận với người phu xe trở thành ký ức day dứt, đặt ra câu hỏi về trách nhiệm với những người yếu thế.",
+    "revisions": [
+      {
+        "title": "Một cơn giận",
+        "revision": 16617,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=16617",
+        "htmlSha256": "3ecb12f45f7aa3e1b7747a49cab98d2c3266749e56c04d818720ba238b672d5f"
+      }
+    ],
+    "sha256": "62002f0f114881ae24db05249d05c930032e310ace7ee14d6cdcb68e615ca0a2",
+    "characters": 9148,
+    "retrievedAt": "2026-12-01T12:29:15.506Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/M%E1%BB%99t_c%C6%A1n_gi%E1%BA%ADn",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-doi",
+    "title": "Đói",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Đói",
+    "description": "Trong một căn phòng nghèo, cơn đói và cuộc mưu sinh đẩy đôi vợ chồng trẻ vào những giằng xé giữa lòng tự trọng và sự sống.",
+    "revisions": [
+      {
+        "title": "Đói",
+        "revision": 203254,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=203254",
+        "htmlSha256": "643f428b09eaa282f96aa1b5a39eecfff073fb1b464f70d79fc58636a01ab2fb"
+      }
+    ],
+    "sha256": "1c19a9aec69abda15f728fa8fc4dfe772196ed8f76c1e9a02a6b440407152d95",
+    "characters": 14099,
+    "retrievedAt": "2026-12-01T12:29:17.941Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/%C4%90%C3%B3i",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  },
+  {
+    "slug": "vi-tro-ve",
+    "title": "Trở về",
+    "author": "Thạch Lam",
+    "death": 1942,
+    "source": "Trở về",
+    "description": "Một lần trở lại quê nhà phơi bày khoảng cách giữa cuộc sống đã đổi thay của người con và người mẹ vẫn chờ mong.",
+    "revisions": [
+      {
+        "title": "Trở về",
+        "revision": 16595,
+        "url": "https://vi.wikisource.org/w/index.php?oldid=16595",
+        "htmlSha256": "d08fa66a83d231dcf5e16b82561a430ce2fa7c6e07fd44dd535ecc2048640a83"
+      }
+    ],
+    "sha256": "a7e6cf25830504c07e27f13e1aa70735ffa3a14fb8e50b2c04d559ddad3ea328",
+    "characters": 9512,
+    "retrievedAt": "2026-12-01T12:29:20.166Z",
+    "sourceUrl": "https://vi.wikisource.org/wiki/Tr%E1%BB%9F_v%E1%BB%81",
+    "authorSource": "https://vi.wikisource.org/wiki/T%C3%A1c_gia%3ATh%E1%BA%A1ch_Lam",
+    "originalRights": "Public domain; author died before 1948",
+    "transcriptionLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Removed website navigation, headers, line numbers and footnote markers; normalized whitespace; reflowed into app pages. No rewriting or generated prose."
+  }
+]
