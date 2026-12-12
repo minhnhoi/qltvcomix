@@ -9,27 +9,27 @@ Yêu cầu Node.js 22.18+ hoặc 24+ kèm npm.
 ```sh
 node setup.js
 ```
-
+1.
 ![alt text](images/image.png)
-
+2.
 ![alt text](images/image-1.png)
-
+3.
 ![alt text](images/image-2.png)
-
+4.
 ![alt text](images/image-3.png)
-
+5.
 ![alt text](images/image-4.png)
-
+6.
 ![alt text](images/image-7.png)
-
+7.
 ![alt text](images/image-8.png)
-
+8.
 ![alt text](images/image-9.png)
-
+9.
 ![alt text](images/image-5.png)
-
+10.
 ![alt text](images/image-6.png)
-
+11.
 ![alt text](images/image-10.png)
 
 
